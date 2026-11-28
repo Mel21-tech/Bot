@@ -1,7 +1,7 @@
 {
  "version": 2,
  "debut": "2026-10-18T07:20:33.263693+00:00",
- "capital": 433.4265080179389,
+ "capital": 524.7839407692367,
  "positions": [
   {
    "id": "682705",
@@ -180,38 +180,6 @@
    "ouverture": "2026-11-25T04:17:23.672309+00:00"
   },
   {
-   "id": "3580995",
-   "event": "848347",
-   "question": "Will Su Chiao-hui win the next New Taipei Mayor election?",
-   "regles": "Taiwanese local elections are scheduled to be held on November 28, 2026.\n\nThis market will resolve according to the candidate who becomes the next Mayor of New Taipei as a result of this election.\n\nTemporary, interim, or placeholder Mayors appointed before the election will not be considered.\n\nIf the result of this election isn't known, or no candidate has been elected, by June 30, 2027, 11:59 PM ET, the market will resolve to \"Other\".\n\nThis market will resolve based on the results of the elections as indicated by a consensus of credible reporting. If there is ambiguity, this market will resolve based solely on the official results as reported by the Taiwanese government, specifically the Central Election Commission (https://db.cec.gov.tw/).",
-   "p_yes": 0.685,
-   "fin": "2026-11-29T04:59:00+00:00",
-   "slug": "will-su-chiao-hui-win-the-next-new-taipei-mayor-election-20260813125857202",
-   "cote": "NO",
-   "prix": 0.325,
-   "mise": 9.92,
-   "p_ia": 0.42,
-   "categorie": "Outsider",
-   "raison": "Les sondages récents sont très serrés (Su +3 % puis Lee +3,6 %) et l’électorat de New Taipei penche historiquement vers le KMT, ce qui rend la victoire de Su incertaine mais plausible.",
-   "ouverture": "2026-11-26T08:22:55.764198+00:00"
-  },
-  {
-   "id": "3581450",
-   "event": "848409",
-   "question": "Will Lai Jui-lung win the next Kaohsiung Mayor election?",
-   "regles": "Taiwanese local elections are scheduled to be held on November 28, 2026.\n\nThis market will resolve according to the candidate who becomes the next Mayor of Kaohsiung as a result of this election.\n\nTemporary, interim, or placeholder Mayors appointed before the election will not be considered.\n\nIf the result of this election isn't known, or no candidate has been elected, by June 30, 2027, 11:59 PM ET, the market will resolve to \"Other\".\n\nThis market will resolve based on the results of the elections as indicated by a consensus of credible reporting. If there is ambiguity, this market will resolve based solely on the official results as reported by the Taiwanese government, specifically the Central Election Commission (https://db.cec.gov.tw/).",
-   "p_yes": 0.805,
-   "fin": "2026-11-29T04:59:00+00:00",
-   "slug": "will-lai-jui-lung-win-the-next-kaohsiung-mayor-election-20260813125857602",
-   "cote": "YES",
-   "prix": 0.815,
-   "mise": 49.58,
-   "p_ia": 0.88,
-   "categorie": "Sûr",
-   "raison": "Lai Jui-lung mène les sondages de 7 à 26 points et le DPP domine traditionnellement Kaohsiung, rendant sa victoire très probable【9†L33-L38】【9†L53-L55】【10†L33-L36】",
-   "ouverture": "2026-11-27T02:12:51.712540+00:00"
-  },
-  {
    "id": "7023983",
    "event": "1382473",
    "question": "Will it be confirmed that a software or configuration error caused the FAA's nationwide ground stop on November 13?",
@@ -226,22 +194,6 @@
    "categorie": "Sûr",
    "raison": "Les communiqués officiels attribuent l'arrêt à un problème de données sur un routeur hérité, pas à une erreur logicielle ou de configuration.",
    "ouverture": "2026-11-27T02:13:52.528456+00:00"
-  },
-  {
-   "id": "3581102",
-   "event": "848370",
-   "question": "Will Huang Shih-chieh win the next Taoyuan Mayor election?",
-   "regles": "Taiwanese local elections are scheduled to be held on November 28, 2026.\n\nThis market will resolve according to the candidate who becomes the next Mayor of Taoyuan as a result of this election.\n\nTemporary, interim, or placeholder Mayors appointed before the election will not be considered.\n\nIf the result of this election isn't known, or no candidate has been elected, by June 30, 2027, 11:59 PM ET, the market will resolve to \"Other\".\n\nThis market will resolve based on the results of the elections as indicated by a consensus of credible reporting. If there is ambiguity, this market will resolve based solely on the official results as reported by the Taiwanese government, specifically the Central Election Commission (https://db.cec.gov.tw/).",
-   "p_yes": 0.088,
-   "fin": "2026-11-29T04:59:00+00:00",
-   "slug": "will-huang-shih-chieh-win-the-next-taoyuan-mayor-election-20260813125857302",
-   "cote": "YES",
-   "prix": 0.098,
-   "mise": 8.74,
-   "p_ia": 0.18,
-   "categorie": "Outsider",
-   "raison": "Les derniers sondages montrent un avantage modéré de Chang (environ 6 points) avec une marge d’erreur de quelques points, ce qui laisse une petite mais non négligeable chance que Huang l’emporte.",
-   "ouverture": "2026-11-27T19:59:22.409392+00:00"
   }
  ],
  "historique": [
@@ -1023,6 +975,63 @@
    "resultat": 1.0,
    "pnl": -30.33,
    "cloture": "2026-11-27T10:54:33.760416+00:00"
+  },
+  {
+   "id": "3580995",
+   "event": "848347",
+   "question": "Will Su Chiao-hui win the next New Taipei Mayor election?",
+   "regles": "Taiwanese local elections are scheduled to be held on November 28, 2026.\n\nThis market will resolve according to the candidate who becomes the next Mayor of New Taipei as a result of this election.\n\nTemporary, interim, or placeholder Mayors appointed before the election will not be considered.\n\nIf the result of this election isn't known, or no candidate has been elected, by June 30, 2027, 11:59 PM ET, the market will resolve to \"Other\".\n\nThis market will resolve based on the results of the elections as indicated by a consensus of credible reporting. If there is ambiguity, this market will resolve based solely on the official results as reported by the Taiwanese government, specifically the Central Election Commission (https://db.cec.gov.tw/).",
+   "p_yes": 0.685,
+   "fin": "2026-11-29T04:59:00+00:00",
+   "slug": "will-su-chiao-hui-win-the-next-new-taipei-mayor-election-20260813125857202",
+   "cote": "NO",
+   "prix": 0.325,
+   "mise": 9.92,
+   "p_ia": 0.42,
+   "categorie": "Outsider",
+   "raison": "Les sondages récents sont très serrés (Su +3 % puis Lee +3,6 %) et l’électorat de New Taipei penche historiquement vers le KMT, ce qui rend la victoire de Su incertaine mais plausible.",
+   "ouverture": "2026-11-26T08:22:55.764198+00:00",
+   "resultat": 0.0,
+   "pnl": 20.6,
+   "cloture": "2026-11-28T20:07:22.724733+00:00"
+  },
+  {
+   "id": "3581450",
+   "event": "848409",
+   "question": "Will Lai Jui-lung win the next Kaohsiung Mayor election?",
+   "regles": "Taiwanese local elections are scheduled to be held on November 28, 2026.\n\nThis market will resolve according to the candidate who becomes the next Mayor of Kaohsiung as a result of this election.\n\nTemporary, interim, or placeholder Mayors appointed before the election will not be considered.\n\nIf the result of this election isn't known, or no candidate has been elected, by June 30, 2027, 11:59 PM ET, the market will resolve to \"Other\".\n\nThis market will resolve based on the results of the elections as indicated by a consensus of credible reporting. If there is ambiguity, this market will resolve based solely on the official results as reported by the Taiwanese government, specifically the Central Election Commission (https://db.cec.gov.tw/).",
+   "p_yes": 0.805,
+   "fin": "2026-11-29T04:59:00+00:00",
+   "slug": "will-lai-jui-lung-win-the-next-kaohsiung-mayor-election-20260813125857602",
+   "cote": "YES",
+   "prix": 0.815,
+   "mise": 49.58,
+   "p_ia": 0.88,
+   "categorie": "Sûr",
+   "raison": "Lai Jui-lung mène les sondages de 7 à 26 points et le DPP domine traditionnellement Kaohsiung, rendant sa victoire très probable【9†L33-L38】【9†L53-L55】【10†L33-L36】",
+   "ouverture": "2026-11-27T02:12:51.712540+00:00",
+   "resultat": 1.0,
+   "pnl": 11.25,
+   "cloture": "2026-11-28T20:07:22.880216+00:00"
+  },
+  {
+   "id": "3581102",
+   "event": "848370",
+   "question": "Will Huang Shih-chieh win the next Taoyuan Mayor election?",
+   "regles": "Taiwanese local elections are scheduled to be held on November 28, 2026.\n\nThis market will resolve according to the candidate who becomes the next Mayor of Taoyuan as a result of this election.\n\nTemporary, interim, or placeholder Mayors appointed before the election will not be considered.\n\nIf the result of this election isn't known, or no candidate has been elected, by June 30, 2027, 11:59 PM ET, the market will resolve to \"Other\".\n\nThis market will resolve based on the results of the elections as indicated by a consensus of credible reporting. If there is ambiguity, this market will resolve based solely on the official results as reported by the Taiwanese government, specifically the Central Election Commission (https://db.cec.gov.tw/).",
+   "p_yes": 0.088,
+   "fin": "2026-11-29T04:59:00+00:00",
+   "slug": "will-huang-shih-chieh-win-the-next-taoyuan-mayor-election-20260813125857302",
+   "cote": "YES",
+   "prix": 0.098,
+   "mise": 8.74,
+   "p_ia": 0.18,
+   "categorie": "Outsider",
+   "raison": "Les derniers sondages montrent un avantage modéré de Chang (environ 6 points) avec une marge d’erreur de quelques points, ce qui laisse une petite mais non négligeable chance que Huang l’emporte.",
+   "ouverture": "2026-11-27T19:59:22.409392+00:00",
+   "resultat": 0.0,
+   "pnl": -8.74,
+   "cloture": "2026-11-28T20:07:23.083478+00:00"
   }
  ],
  "predictions": [
@@ -3475,7 +3484,8 @@
    "p_yes": 0.425,
    "fin": "2026-11-28T15:00:00+00:00",
    "date": "2026-11-27T19:59:42.862669+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "3581101",
@@ -3493,6 +3503,15 @@
    "p_yes": 0.93,
    "fin": "2026-11-29T04:59:00+00:00",
    "date": "2026-11-28T11:51:15.662808+00:00",
+   "recherche": true
+  },
+  {
+   "id": "7353144",
+   "question": "Will FK Zemun vs. FK Radnicki 1923 Kragujevac end in a draw?",
+   "p_ia": 0.86,
+   "p_yes": 0.365,
+   "fin": "2026-11-30T13:00:00+00:00",
+   "date": "2026-11-28T20:07:32.551584+00:00",
    "recherche": true
   }
  ]

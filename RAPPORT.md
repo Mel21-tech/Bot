@@ -1,42 +1,41 @@
 # 📊 Rapport du bot (argent FICTIF)
-_Version 2 · départ le 18/10/2026 · mis à jour le 28/11/2026 11:51 UTC_
+_Version 2 · départ le 18/10/2026 · mis à jour le 28/11/2026 20:07 UTC_
 
 ## 💰 Résumé
 
 | | |
 |---|---|
-| **Capital total** | **961.36 $** (-3.9 %) |
-| Disponible | 433.43 $ |
-| Engagé | 527.93 $ sur 15 positions |
-| Trades clôturés | 41 · gagnés 20 (49 %) |
-| Gains/pertes réalisés | -38.64 $ |
+| **Capital total** | **984.47 $** (-1.6 %) |
+| Disponible | 524.78 $ |
+| Engagé | 459.69 $ sur 12 positions |
+| Trades clôturés | 44 · gagnés 22 (50 %) |
+| Gains/pertes réalisés | -15.53 $ |
 
 ## 📈 Rentabilité par catégorie
 
 | Catégorie | Clôturés | Gagnés | Misé | Gain/perte | ROI | En cours |
 |---|---|---|---|---|---|---|
-| 🛡️ Sûr | 12 | 12 (100 %) | 592.69 $ | +102.02 $ | +17.2 % | 9 (432 $) |
+| 🛡️ Sûr | 13 | 13 (100 %) | 642.27 $ | +113.27 $ | +17.6 % | 8 (382 $) |
 | ⚖️ Équilibré | 14 | 6 (43 %) | 368.98 $ | -24.87 $ | -6.7 % | 2 (57 $) |
-| 🎲 Outsider | 15 | 2 (13 %) | 211.57 $ | -115.79 $ | -54.7 % | 4 (39 $) |
+| 🎲 Outsider | 17 | 3 (18 %) | 230.23 $ | -103.93 $ | -45.1 % | 2 (20 $) |
 
 _🛡️ Sûr = on achète le favori (prix ≥ 0,70), mise max 5 % du capital · ⚖️ Équilibré = 0,35 à 0,70, mise max 3 % · 🎲 Outsider = prix < 0,35, rapporte gros mais gagne rarement, mise 0,5 à 1 % (et 20 % du capital au total)._
 
 ## 🧠 L'IA bat-elle le marché ?
 
-Prédictions résolues : **192** · Score Brier IA **0.2596** vs marché **0.1409** (plus bas = meilleur)
+Prédictions résolues : **193** · Score Brier IA **0.2590** vs marché **0.1411** (plus bas = meilleur)
 
 ❌ Le marché est plus précis que l'IA. Pas d'edge pour l'instant.
 
 ## 📂 Positions ouvertes
 
-### 🛡️ Sûr (9)
+### 🛡️ Sûr (8)
 
 | Marché | Fin | Pari | Prix | Mise | Gain si ✅ | IA (YES) | Marché (YES) |
 |---|---|---|---|---|---|---|---|
 | Will Benjamin Netanyahu be the next Prime Minister of Israel? | 28/10 | NO | 0.73 | 50.00 $ | +18.03 $ | 12% | 28% |
 | Will Zoran Janković win the 2026 Ljubljana mayoral election? | 16/11 | YES | 0.75 | 31.03 $ | +10.34 $ | 78% | 74% |
 | Will the Democratic Progressive Party (DPP) win the most head of local | 29/11 | NO | 0.78 | 49.58 $ | +14.23 $ | 15% | 23% |
-| Will Lai Jui-lung win the next Kaohsiung Mayor election? | 29/11 | YES | 0.81 | 49.58 $ | +11.25 $ | 88% | 80% |
 | Russia x Ukraine energy ceasefire agreement by November 30, 2026? | 30/11 | NO | 0.84 | 51.18 $ | +9.39 $ | 7% | 16% |
 | Iran full airspace closure by November 30, 2026? | 01/12 | NO | 0.80 | 50.55 $ | +12.64 $ | 15% | 21% |
 | Will Anthropic have the best AI model at the end of November 2026? | 01/12 | NO | 0.80 | 50.07 $ | +12.52 $ | 7% | 21% |
@@ -50,12 +49,10 @@ Prédictions résolues : **192** · Score Brier IA **0.2596** vs marché **0.140
 | Will Aleksandar Vučić be the next Prime Minister of Serbia? | 25/10 | YES | 0.67 | 30.11 $ | +14.70 $ | 78% | 66% |
 | US x Iran Effective Ceasefire by November 22? | 22/11 | YES | 0.49 | 27.26 $ | +27.81 $ | 55% | 48% |
 
-### 🎲 Outsider (4)
+### 🎲 Outsider (2)
 
 | Marché | Fin | Pari | Prix | Mise | Gain si ✅ | IA (YES) | Marché (YES) |
 |---|---|---|---|---|---|---|---|
-| Will Su Chiao-hui win the next New Taipei Mayor election? | 29/11 | NO | 0.33 | 9.92 $ | +20.60 $ | 42% | 68% |
-| Will Huang Shih-chieh win the next Taoyuan Mayor election? | 29/11 | YES | 0.10 | 8.74 $ | +80.44 $ | 18% | 9% |
 | Howard Lutnick out as Secretary of Commerce by November 30? | 01/12 | YES | 0.12 | 10.34 $ | +75.83 $ | 27% | 11% |
 | Marco Rubio out as Secretary of State by November 30, 2026? | 01/12 | YES | 0.05 | 9.92 $ | +205.73 $ | 28% | 4% |
 
@@ -63,6 +60,9 @@ Prédictions résolues : **192** · Score Brier IA **0.2596** vs marché **0.140
 
 | | Marché | Cat. | Pari | Mise | Gain/perte |
 |---|---|---|---|---|---|
+| ❌ | Will Huang Shih-chieh win the next Taoyuan Mayor election? | 🎲 | YES | 8.74 $ | -8.74 $ |
+| ✅ | Will Lai Jui-lung win the next Kaohsiung Mayor election? | 🛡️ | YES | 49.58 $ | +11.25 $ |
+| ✅ | Will Su Chiao-hui win the next New Taipei Mayor election? | 🎲 | NO | 9.92 $ | +20.60 $ |
 | ❌ | Will National Party win the most seats in the New Zealand House of Rep | ⚖️ | NO | 30.33 $ | -30.33 $ |
 | ❌ | Will Anthropic IPO by November 30, 2026? | 🎲 | NO | 10.11 $ | -10.11 $ |
 | ❌ | Israel x Iran ceasefire continues through November 18? | 🎲 | NO | 10.34 $ | -10.34 $ |
@@ -75,6 +75,3 @@ Prédictions résolues : **192** · Score Brier IA **0.2596** vs marché **0.140
 | ✅ | Will Paris Saint-Germain FC win on 2026-11-07? | 🛡️ | YES | 50.55 $ | +7.22 $ |
 | ❌ | Will Dplus KIA win Worlds 2026? | 🎲 | YES | 10.35 $ | -10.35 $ |
 | ❌ | Israel x Iran ceasefire continues through November 2? | 🎲 | NO | 10.79 $ | -10.79 $ |
-| ❌ | Will the Democratic Party win the NC-09 House seat? | ⚖️ | NO | 3.28 $ | -3.28 $ |
-| ✅ | Will Republicans win Iowa and Kansas, and lose Alaska, Maine, Michigan | 🛡️ | NO | 53.76 $ | +8.39 $ |
-| ❌ | 2026 Balance of Power: D Senate, D House | ⚖️ | NO | 26.42 $ | -26.42 $ |
