@@ -1,13 +1,13 @@
 # 📊 Rapport du bot (argent FICTIF)
-_Version 2 · départ le 18/10/2026 · mis à jour le 30/11/2026 01:28 UTC_
+_Version 2 · départ le 18/10/2026 · mis à jour le 30/11/2026 11:39 UTC_
 
 ## 💰 Résumé
 
 | | |
 |---|---|
 | **Capital total** | **953.44 $** (-4.7 %) |
-| Disponible | 496.18 $ |
-| Engagé | 457.26 $ sur 12 positions |
+| Disponible | 448.51 $ |
+| Engagé | 504.93 $ sur 13 positions |
 | Trades clôturés | 45 · gagnés 22 (49 %) |
 | Gains/pertes réalisés | -46.56 $ |
 
@@ -15,7 +15,7 @@ _Version 2 · départ le 18/10/2026 · mis à jour le 30/11/2026 01:28 UTC_
 
 | Catégorie | Clôturés | Gagnés | Misé | Gain/perte | ROI | En cours |
 |---|---|---|---|---|---|---|
-| 🛡️ Sûr | 14 | 13 (93 %) | 673.30 $ | +82.24 $ | +12.2 % | 7 (351 $) |
+| 🛡️ Sûr | 14 | 13 (93 %) | 673.30 $ | +82.24 $ | +12.2 % | 8 (399 $) |
 | ⚖️ Équilibré | 14 | 6 (43 %) | 368.98 $ | -24.87 $ | -6.7 % | 3 (86 $) |
 | 🎲 Outsider | 17 | 3 (18 %) | 230.23 $ | -103.93 $ | -45.1 % | 2 (20 $) |
 
@@ -23,13 +23,13 @@ _🛡️ Sûr = on achète le favori (prix ≥ 0,70), mise max 5 % du capital ·
 
 ## 🧠 L'IA bat-elle le marché ?
 
-Prédictions résolues : **206** · Score Brier IA **0.2624** vs marché **0.1451** (plus bas = meilleur)
+Prédictions résolues : **208** · Score Brier IA **0.2606** vs marché **0.1444** (plus bas = meilleur)
 
 ❌ Le marché est plus précis que l'IA. Pas d'edge pour l'instant.
 
 ## 📂 Positions ouvertes
 
-### 🛡️ Sûr (7)
+### 🛡️ Sûr (8)
 
 | Marché | Fin | Pari | Prix | Mise | Gain si ✅ | IA (YES) | Marché (YES) |
 |---|---|---|---|---|---|---|---|
@@ -39,6 +39,7 @@ Prédictions résolues : **206** · Score Brier IA **0.2624** vs marché **0.145
 | Iran full airspace closure by November 30, 2026? | 01/12 | NO | 0.80 | 50.55 $ | +12.64 $ | 15% | 21% |
 | Will Anthropic have the best AI model at the end of November 2026? | 01/12 | NO | 0.80 | 50.07 $ | +12.52 $ | 7% | 21% |
 | Will it be confirmed that a software or configuration error caused the | 01/12 | NO | 0.74 | 49.58 $ | +17.78 $ | 8% | 27% |
+| Will India win? | 03/12 | NO | 0.95 | 47.67 $ | +2.56 $ | 2% | 6% |
 | Another Fed rate hike in 2026? | 10/12 | YES | 0.83 | 50.07 $ | +9.89 $ | 88% | 82% |
 
 ### ⚖️ Équilibré (3)

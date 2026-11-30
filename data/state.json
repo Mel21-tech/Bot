@@ -1,7 +1,7 @@
 {
  "version": 2,
  "debut": "2026-10-18T07:20:33.263693+00:00",
- "capital": 496.18394076923664,
+ "capital": 448.5139407692366,
  "positions": [
   {
    "id": "682705",
@@ -194,6 +194,22 @@
    "categorie": "Équilibré",
    "raison": "Les négociations sont avancées, le mandat d’Eisenkot expire le 6 décembre et il vise déjà une investiture le 3 décembre, ce qui rend très probable une formation de gouvernement avant le 15 décembre.",
    "ouverture": "2026-11-30T01:28:01.915786+00:00"
+  },
+  {
+   "id": "7294261",
+   "event": "1449902",
+   "question": "Will India win?",
+   "regles": "In the upcoming Test Match cricket match between New Zealand and India, originally scheduled for Thursday, November 26, 2026 at 5:00 PM ET (as of creation of the first market related to the event):\n\nDLS/DRS, over-rate penalties, forfeit/walkover, or any other on-field ruling that leads the competition to declare a winner are treated as ordinary wins.\n\nIf the match ends tied and the playing conditions provide an on-field tiebreak (e.g., Super Over), the winner determined by that tiebreak will be used for resolution. If the match ends tied and no on-field tiebreak is used or available under the playing conditions (e.g., group-stage ODI with no Super Over), the market will resolve to draw.\n\nIf this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the following no-result provisions apply. If the match is canceled, does not start by Saturday, November 28, 2026, 11:59 PM ET, or is abandoned with no official result by that time, the market will resolve to draw. If the match otherwise is completed without a winner, the market will resolve to draw.\n\nThe primary resolution source for this market is the official statistics of the event as recognized by the governing body or event organizers. However, if the governing body or event organizers have not published final match statistics within 2 hours after the event's conclusion, a consensus of credible reporting may be used instead.\n",
+   "p_yes": 0.061,
+   "fin": "2026-12-03T22:00:00+00:00",
+   "slug": "crint-nzl-ind-2026-11-26-ind",
+   "cote": "NO",
+   "prix": 0.949,
+   "mise": 47.67,
+   "p_ia": 0.02,
+   "categorie": "Sûr",
+   "raison": "Le match 2e test Inde vs Nouvelle-Zélande s'est terminé par un match nul selon le résumé officiel d'ESPN, donc la victoire de l'Inde est très improbable.",
+   "ouverture": "2026-11-30T11:39:11.150041+00:00"
   }
  ],
  "historique": [
@@ -3468,7 +3484,8 @@
    "p_yes": 0.265,
    "fin": "2026-11-30T04:59:00+00:00",
    "date": "2026-11-26T19:03:44.387662+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "3581450",
@@ -3496,7 +3513,8 @@
    "p_yes": 0.745,
    "fin": "2026-11-30T04:59:00+00:00",
    "date": "2026-11-27T02:14:15.709962+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 1.0
   },
   {
    "id": "3581102",
@@ -3562,6 +3580,15 @@
    "p_yes": 0.685,
    "fin": "2026-12-16T04:59:00+00:00",
    "date": "2026-11-30T01:28:01.915526+00:00",
+   "recherche": true
+  },
+  {
+   "id": "7294261",
+   "question": "Will India win?",
+   "p_ia": 0.02,
+   "p_yes": 0.061,
+   "fin": "2026-12-03T22:00:00+00:00",
+   "date": "2026-11-30T11:39:11.149861+00:00",
    "recherche": true
   }
  ]
