@@ -1,7 +1,7 @@
 {
  "version": 2,
  "debut": "2026-10-18T07:20:33.263693+00:00",
- "capital": 524.7839407692367,
+ "capital": 496.18394076923664,
  "positions": [
   {
    "id": "682705",
@@ -116,22 +116,6 @@
    "ouverture": "2026-11-11T22:01:04.441087+00:00"
   },
   {
-   "id": "5420002",
-   "event": "1151056",
-   "question": "Will Zoran Janković win the 2026 Ljubljana mayoral election?",
-   "regles": "The next Ljubljana mayoral election is scheduled to be held on November 15, 2026, to elect the mayor of the City Municipality of Ljubljana, Slovenia (župan Mestne občine Ljubljana). If no candidate wins a majority of valid votes in the first round, a runoff between the two leading candidates is scheduled for November 29, 2026.\n\nThis market will resolve according to the candidate who becomes the next mayor of Ljubljana as a result of this election.\n\nTemporary, interim, or placeholder mayors will not be considered.\n\nIf the result of this election isn't known by May 31, 2027, 11:59 PM ET, this market will resolve to \"Other\".\n\nThis market will resolve based on the result of the election, as indicated by a consensus of credible reporting. If there is ambiguity, this market will resolve based solely on the official results as declared by the Municipal Election Commission of the City Municipality of Ljubljana (Občinska volilna komisija Mestne občine Ljubljana) and published by the State Election Commission (Državna volilna komisija, DVK) (https://www.dvk-rs.si/).",
-   "p_yes": 0.74,
-   "fin": "2026-11-16T04:59:00+00:00",
-   "slug": "will-zoran-jankovic-win-the-2026-ljubljana-mayoral-election",
-   "cote": "YES",
-   "prix": 0.75,
-   "mise": 31.03,
-   "p_ia": 0.78,
-   "categorie": "Sûr",
-   "raison": "Les derniers sondages (Valicon, Ninamedia) montrent Zoran Janković avec ~33 % contre ~23 % pour Luka Mesec et un avantage hypothétique de 54 %‑45 % en second tour, rendant très probable sa victoire.",
-   "ouverture": "2026-11-14T04:01:20.950416+00:00"
-  },
-  {
    "id": "6999655",
    "event": "326604",
    "question": "Howard Lutnick out as Secretary of Commerce by November 30?",
@@ -194,6 +178,22 @@
    "categorie": "Sûr",
    "raison": "Les communiqués officiels attribuent l'arrêt à un problème de données sur un routeur hérité, pas à une erreur logicielle ou de configuration.",
    "ouverture": "2026-11-27T02:13:52.528456+00:00"
+  },
+  {
+   "id": "6935423",
+   "event": "1266253",
+   "question": "Next Israeli government formed by December 15, 2026?",
+   "regles": "This market will resolve to \"Yes\" if a new Government of Israel is officially sworn in by the specified date, 11:59 PM ET. Otherwise, this market will resolve to “No.”\n\nTo qualify, a newly formed government, headed by a Prime Minister and composed of appointed ministers must be sworn in before the Knesset within this market's timeframe.\n\nOnly a government formed as a result of the 2026 Knesset election or any subsequent election will qualify. Caretaker or transitional governments, including the outgoing government continuing to serve in a caretaker capacity, will not count.\n\nThe primary resolution source for this market will be official information from the Government of Israel or the Knesset; however, a consensus of credible reporting may also be used.",
+   "p_yes": 0.685,
+   "fin": "2026-12-16T04:59:00+00:00",
+   "slug": "next-israeli-government-formed-by-december-15-2026",
+   "cote": "YES",
+   "prix": 0.695,
+   "mise": 28.6,
+   "p_ia": 0.78,
+   "categorie": "Équilibré",
+   "raison": "Les négociations sont avancées, le mandat d’Eisenkot expire le 6 décembre et il vise déjà une investiture le 3 décembre, ce qui rend très probable une formation de gouvernement avant le 15 décembre.",
+   "ouverture": "2026-11-30T01:28:01.915786+00:00"
   }
  ],
  "historique": [
@@ -1032,6 +1032,25 @@
    "resultat": 0.0,
    "pnl": -8.74,
    "cloture": "2026-11-28T20:07:23.083478+00:00"
+  },
+  {
+   "id": "5420002",
+   "event": "1151056",
+   "question": "Will Zoran Janković win the 2026 Ljubljana mayoral election?",
+   "regles": "The next Ljubljana mayoral election is scheduled to be held on November 15, 2026, to elect the mayor of the City Municipality of Ljubljana, Slovenia (župan Mestne občine Ljubljana). If no candidate wins a majority of valid votes in the first round, a runoff between the two leading candidates is scheduled for November 29, 2026.\n\nThis market will resolve according to the candidate who becomes the next mayor of Ljubljana as a result of this election.\n\nTemporary, interim, or placeholder mayors will not be considered.\n\nIf the result of this election isn't known by May 31, 2027, 11:59 PM ET, this market will resolve to \"Other\".\n\nThis market will resolve based on the result of the election, as indicated by a consensus of credible reporting. If there is ambiguity, this market will resolve based solely on the official results as declared by the Municipal Election Commission of the City Municipality of Ljubljana (Občinska volilna komisija Mestne občine Ljubljana) and published by the State Election Commission (Državna volilna komisija, DVK) (https://www.dvk-rs.si/).",
+   "p_yes": 0.74,
+   "fin": "2026-11-16T04:59:00+00:00",
+   "slug": "will-zoran-jankovic-win-the-2026-ljubljana-mayoral-election",
+   "cote": "YES",
+   "prix": 0.75,
+   "mise": 31.03,
+   "p_ia": 0.78,
+   "categorie": "Sûr",
+   "raison": "Les derniers sondages (Valicon, Ninamedia) montrent Zoran Janković avec ~33 % contre ~23 % pour Luka Mesec et un avantage hypothétique de 54 %‑45 % en second tour, rendant très probable sa victoire.",
+   "ouverture": "2026-11-14T04:01:20.950416+00:00",
+   "resultat": 0.0,
+   "pnl": -31.03,
+   "cloture": "2026-11-30T01:26:42.691742+00:00"
   }
  ],
  "predictions": [
@@ -3230,7 +3249,8 @@
    "p_yes": 0.74,
    "fin": "2026-11-16T04:59:00+00:00",
    "date": "2026-11-14T04:01:20.950232+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "7023859",
@@ -3524,6 +3544,24 @@
    "p_yes": 0.365,
    "fin": "2026-11-30T13:00:00+00:00",
    "date": "2026-11-28T20:07:32.551584+00:00",
+   "recherche": true
+  },
+  {
+   "id": "7433721",
+   "question": "Exact Score: Any Other Score?",
+   "p_ia": 0.62,
+   "p_yes": 0.25,
+   "fin": "2026-12-08T20:00:00+00:00",
+   "date": "2026-11-30T01:26:54.014907+00:00",
+   "recherche": true
+  },
+  {
+   "id": "6935423",
+   "question": "Next Israeli government formed by December 15, 2026?",
+   "p_ia": 0.78,
+   "p_yes": 0.685,
+   "fin": "2026-12-16T04:59:00+00:00",
+   "date": "2026-11-30T01:28:01.915526+00:00",
    "recherche": true
   }
  ]
