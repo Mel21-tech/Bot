@@ -1,7 +1,7 @@
 {
  "version": 2,
  "debut": "2026-10-18T07:20:33.263693+00:00",
- "capital": 571.6694881065147,
+ "capital": 660.0054415128463,
  "positions": [
   {
    "id": "682705",
@@ -84,22 +84,6 @@
    "ouverture": "2026-11-10T05:01:22.637222+00:00"
   },
   {
-   "id": "6999655",
-   "event": "326604",
-   "question": "Howard Lutnick out as Secretary of Commerce by November 30?",
-   "regles": "This market will resolve to “Yes” if Howard Lutnick ceases to be the US Secretary of Commerce for any period of time between market creation and November 30, 2026, 11:59 PM ET. Otherwise, this market will resolve to “No”.\n\nAn announcement of Lutnick's resignation/removal before this market's end date will immediately resolve this market to \"Yes\", regardless of when the announced resignation/removal goes into effect.\n\nThe resolution source for this market will be official information from the Trump administration however a consensus of credible reporting may also be used.",
-   "p_yes": 0.11,
-   "fin": "2026-12-01T04:59:00+00:00",
-   "slug": "howard-lutnick-out-as-secretary-of-commerce-by-november-30",
-   "cote": "YES",
-   "prix": 0.12,
-   "mise": 10.34,
-   "p_ia": 0.27,
-   "categorie": "Outsider",
-   "raison": "Des pressions politiques et un scandale Nvidia intensifient les discussions d'éviction, mais la loyauté de Lutnick envers Trump et l'absence de décision définitive rendent la probabilité d'un départ avant le 30 novembre 2026 modérée.",
-   "ouverture": "2026-11-16T11:24:00.488652+00:00"
-  },
-  {
    "id": "814613",
    "event": "96786",
    "question": "Will the Democratic Progressive Party (DPP) win the most head of local government elections in the 2026 Taiwan local elections?",
@@ -114,38 +98,6 @@
    "categorie": "Sûr",
    "raison": "Les sondages récents montrent le DPP en tête seulement dans quelques localités du sud et à Taoyuan, tandis que le KMT domine la plupart des grandes villes du nord et plusieurs comtés, et le DPP n’a remporté que 5 postes sur 22 en 2022 ; il est donc peu probable qu’il obtienne la majorité des 22 chefs locaux en 2026.",
    "ouverture": "2026-11-21T23:20:13.269437+00:00"
-  },
-  {
-   "id": "6723100",
-   "event": "1320942",
-   "question": "Marco Rubio out as Secretary of State by November 30, 2026?",
-   "regles": "This market will resolve to “Yes” if Marco Rubio ceases to be U.S. Secretary of State for any period of time between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to “No”.\n\nAn announcement of Marco Rubio's resignation/removal by this market's end date will immediately resolve this market to \"Yes\", regardless of when the announced resignation/removal goes into effect.\n\nThe resolution source for this market will be official information from Marco Rubio and the U.S. government; however, a consensus of credible reporting may also be used.",
-   "p_yes": 0.0365,
-   "fin": "2026-12-01T04:59:00+00:00",
-   "slug": "marco-rubio-out-as-secretary-of-state-by-november-30-2026",
-   "cote": "YES",
-   "prix": 0.046,
-   "mise": 9.92,
-   "p_ia": 0.28,
-   "categorie": "Outsider",
-   "raison": "Des rumeurs de démission après les élections de mi-mandat, mais aucune confirmation officielle, donc probabilité modérée.",
-   "ouverture": "2026-11-25T04:17:23.672309+00:00"
-  },
-  {
-   "id": "7023983",
-   "event": "1382473",
-   "question": "Will it be confirmed that a software or configuration error caused the FAA's nationwide ground stop on November 13?",
-   "regles": "This market will resolve according to the cause or causes to which the U.S. government officially attributes the FAA's nationwide ground stop on November 13, 2026, between market creation and November 30, 2026, 11:59 PM ET.\n\nEach market will resolve to \"Yes\" if the U.S. government officially attributes the ground stop to the listed cause within this timeframe. Otherwise, this market will resolve to \"No\". More than one market may resolve to \"Yes\".\n\nThe ground stop refers to the nationwide departure ground stop the Federal Aviation Administration (FAA) issued on November 13, 2026. A cause qualifies if it is attributed as a cause of the ground stop or of the radio, radar, communications, or other system outage behind it.\n\nThe listed causes are defined as follows:\nEquipment or system failure: a malfunction of hardware, software, power, or telecommunications equipment used by the FAA or its contractors, including one set off by maintenance work or accidental damage. A cyberattack, jamming, or sabotage is not a failure.\nMaintenance or upgrade work: planned maintenance, an upgrade, a configuration change, or a cutover on an FAA or contractor system.\nCable cut or physical damage: accidental damage to a cable, line, antenna, or other physical equipment, including by construction work or weather.\nSoftware or configuration error: a fault in software, or a wrong setting or configuration, in an FAA or contractor system, including one introduced by an update or upgrade.\nTelecom carrier or ",
-   "p_yes": 0.2745,
-   "fin": "2026-12-01T04:59:00+00:00",
-   "slug": "faa-ground-stop-cause-software-or-configuration-error",
-   "cote": "NO",
-   "prix": 0.736,
-   "mise": 49.58,
-   "p_ia": 0.08,
-   "categorie": "Sûr",
-   "raison": "Les communiqués officiels attribuent l'arrêt à un problème de données sur un routeur hérité, pas à une erreur logicielle ou de configuration.",
-   "ouverture": "2026-11-27T02:13:52.528456+00:00"
   },
   {
    "id": "6935423",
@@ -164,20 +116,20 @@
    "ouverture": "2026-11-30T01:28:01.915786+00:00"
   },
   {
-   "id": "7294261",
-   "event": "1449902",
-   "question": "Will India win?",
-   "regles": "In the upcoming Test Match cricket match between New Zealand and India, originally scheduled for Thursday, November 26, 2026 at 5:00 PM ET (as of creation of the first market related to the event):\n\nDLS/DRS, over-rate penalties, forfeit/walkover, or any other on-field ruling that leads the competition to declare a winner are treated as ordinary wins.\n\nIf the match ends tied and the playing conditions provide an on-field tiebreak (e.g., Super Over), the winner determined by that tiebreak will be used for resolution. If the match ends tied and no on-field tiebreak is used or available under the playing conditions (e.g., group-stage ODI with no Super Over), the market will resolve to draw.\n\nIf this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the following no-result provisions apply. If the match is canceled, does not start by Saturday, November 28, 2026, 11:59 PM ET, or is abandoned with no official result by that time, the market will resolve to draw. If the match otherwise is completed without a winner, the market will resolve to draw.\n\nThe primary resolution source for this market is the official statistics of the event as recognized by the governing body or event organizers. However, if the governing body or event organizers have not published final match statistics within 2 hours after the event's conclusion, a consensus of credible reporting may be used instead.\n",
-   "p_yes": 0.061,
-   "fin": "2026-12-03T22:00:00+00:00",
-   "slug": "crint-nzl-ind-2026-11-26-ind",
+   "id": "7323752",
+   "event": "1454544",
+   "question": "Will Nottingham Forest FC win on 2026-12-02?",
+   "regles": "In the upcoming Premier League game between Hull City AFC and Nottingham Forest FC, originally scheduled for Wednesday, December 2, 2026 at 2:30 PM ET (as of creation of the first market related to the event):\nIf Nottingham Forest FC wins, this market will resolve to \"Yes\".\nOtherwise, this market will resolve to \"No\".\nIf this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the following no-result provisions apply. If the game is canceled, does not start by Friday, December 4, 2026, 11:59 PM ET, or is abandoned with no official result by that time, this market will resolve to \"No\".\nThe following abandonment rules apply only when this market's outcome was not already definitively determined under its rules before abandonment. If the game is abandoned, this market will resolve according to the official ruling of the governing body or event organizers on the abandoned game. If a result is awarded by Friday, December 4, 2026, 11:59 PM ET that determines this market's outcome, this market will resolve based on the awarded result, regardless of the score as played. If no such result is awarded and the result as played at the time of abandonment is declared to stand by Friday, December 4, 2026, 11:59 PM ET, this market will resolve based on the game as played. If the game is replayed or resumed from the point of abandonment and has an official result by Friday, December 4, 2026, 11:5",
+   "p_yes": 0.475,
+   "fin": "2026-12-02T19:30:00+00:00",
+   "slug": "epl-hul-not-2026-12-02-not",
    "cote": "NO",
-   "prix": 0.949,
-   "mise": 47.67,
-   "p_ia": 0.02,
-   "categorie": "Sûr",
-   "raison": "Le match 2e test Inde vs Nouvelle-Zélande s'est terminé par un match nul selon le résumé officiel d'ESPN, donc la victoire de l'Inde est très improbable.",
-   "ouverture": "2026-11-30T11:39:11.150041+00:00"
+   "prix": 0.535,
+   "mise": 29.26,
+   "p_ia": 0.22,
+   "categorie": "Équilibré",
+   "raison": "Forest est en mauvaise forme à l'extérieur et Hull connaît une bonne dynamique, ce qui rend peu probable une victoire de Nottingham Forest",
+   "ouverture": "2026-12-01T19:22:00.624320+00:00"
   }
  ],
  "historique": [
@@ -1073,6 +1025,82 @@
    "resultat": 0.0,
    "pnl": 9.39,
    "cloture": "2026-12-01T02:10:24.768000+00:00"
+  },
+  {
+   "id": "6999655",
+   "event": "326604",
+   "question": "Howard Lutnick out as Secretary of Commerce by November 30?",
+   "regles": "This market will resolve to “Yes” if Howard Lutnick ceases to be the US Secretary of Commerce for any period of time between market creation and November 30, 2026, 11:59 PM ET. Otherwise, this market will resolve to “No”.\n\nAn announcement of Lutnick's resignation/removal before this market's end date will immediately resolve this market to \"Yes\", regardless of when the announced resignation/removal goes into effect.\n\nThe resolution source for this market will be official information from the Trump administration however a consensus of credible reporting may also be used.",
+   "p_yes": 0.11,
+   "fin": "2026-12-01T04:59:00+00:00",
+   "slug": "howard-lutnick-out-as-secretary-of-commerce-by-november-30",
+   "cote": "YES",
+   "prix": 0.12,
+   "mise": 10.34,
+   "p_ia": 0.27,
+   "categorie": "Outsider",
+   "raison": "Des pressions politiques et un scandale Nvidia intensifient les discussions d'éviction, mais la loyauté de Lutnick envers Trump et l'absence de décision définitive rendent la probabilité d'un départ avant le 30 novembre 2026 modérée.",
+   "ouverture": "2026-11-16T11:24:00.488652+00:00",
+   "resultat": 0.0,
+   "pnl": -10.34,
+   "cloture": "2026-12-01T19:21:29.948221+00:00"
+  },
+  {
+   "id": "6723100",
+   "event": "1320942",
+   "question": "Marco Rubio out as Secretary of State by November 30, 2026?",
+   "regles": "This market will resolve to “Yes” if Marco Rubio ceases to be U.S. Secretary of State for any period of time between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to “No”.\n\nAn announcement of Marco Rubio's resignation/removal by this market's end date will immediately resolve this market to \"Yes\", regardless of when the announced resignation/removal goes into effect.\n\nThe resolution source for this market will be official information from Marco Rubio and the U.S. government; however, a consensus of credible reporting may also be used.",
+   "p_yes": 0.0365,
+   "fin": "2026-12-01T04:59:00+00:00",
+   "slug": "marco-rubio-out-as-secretary-of-state-by-november-30-2026",
+   "cote": "YES",
+   "prix": 0.046,
+   "mise": 9.92,
+   "p_ia": 0.28,
+   "categorie": "Outsider",
+   "raison": "Des rumeurs de démission après les élections de mi-mandat, mais aucune confirmation officielle, donc probabilité modérée.",
+   "ouverture": "2026-11-25T04:17:23.672309+00:00",
+   "resultat": 0.0,
+   "pnl": -9.92,
+   "cloture": "2026-12-01T19:21:30.154869+00:00"
+  },
+  {
+   "id": "7023983",
+   "event": "1382473",
+   "question": "Will it be confirmed that a software or configuration error caused the FAA's nationwide ground stop on November 13?",
+   "regles": "This market will resolve according to the cause or causes to which the U.S. government officially attributes the FAA's nationwide ground stop on November 13, 2026, between market creation and November 30, 2026, 11:59 PM ET.\n\nEach market will resolve to \"Yes\" if the U.S. government officially attributes the ground stop to the listed cause within this timeframe. Otherwise, this market will resolve to \"No\". More than one market may resolve to \"Yes\".\n\nThe ground stop refers to the nationwide departure ground stop the Federal Aviation Administration (FAA) issued on November 13, 2026. A cause qualifies if it is attributed as a cause of the ground stop or of the radio, radar, communications, or other system outage behind it.\n\nThe listed causes are defined as follows:\nEquipment or system failure: a malfunction of hardware, software, power, or telecommunications equipment used by the FAA or its contractors, including one set off by maintenance work or accidental damage. A cyberattack, jamming, or sabotage is not a failure.\nMaintenance or upgrade work: planned maintenance, an upgrade, a configuration change, or a cutover on an FAA or contractor system.\nCable cut or physical damage: accidental damage to a cable, line, antenna, or other physical equipment, including by construction work or weather.\nSoftware or configuration error: a fault in software, or a wrong setting or configuration, in an FAA or contractor system, including one introduced by an update or upgrade.\nTelecom carrier or ",
+   "p_yes": 0.2745,
+   "fin": "2026-12-01T04:59:00+00:00",
+   "slug": "faa-ground-stop-cause-software-or-configuration-error",
+   "cote": "NO",
+   "prix": 0.736,
+   "mise": 49.58,
+   "p_ia": 0.08,
+   "categorie": "Sûr",
+   "raison": "Les communiqués officiels attribuent l'arrêt à un problème de données sur un routeur hérité, pas à une erreur logicielle ou de configuration.",
+   "ouverture": "2026-11-27T02:13:52.528456+00:00",
+   "resultat": 0.0,
+   "pnl": 17.78,
+   "cloture": "2026-12-01T19:21:30.322973+00:00"
+  },
+  {
+   "id": "7294261",
+   "event": "1449902",
+   "question": "Will India win?",
+   "regles": "In the upcoming Test Match cricket match between New Zealand and India, originally scheduled for Thursday, November 26, 2026 at 5:00 PM ET (as of creation of the first market related to the event):\n\nDLS/DRS, over-rate penalties, forfeit/walkover, or any other on-field ruling that leads the competition to declare a winner are treated as ordinary wins.\n\nIf the match ends tied and the playing conditions provide an on-field tiebreak (e.g., Super Over), the winner determined by that tiebreak will be used for resolution. If the match ends tied and no on-field tiebreak is used or available under the playing conditions (e.g., group-stage ODI with no Super Over), the market will resolve to draw.\n\nIf this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the following no-result provisions apply. If the match is canceled, does not start by Saturday, November 28, 2026, 11:59 PM ET, or is abandoned with no official result by that time, the market will resolve to draw. If the match otherwise is completed without a winner, the market will resolve to draw.\n\nThe primary resolution source for this market is the official statistics of the event as recognized by the governing body or event organizers. However, if the governing body or event organizers have not published final match statistics within 2 hours after the event's conclusion, a consensus of credible reporting may be used instead.\n",
+   "p_yes": 0.061,
+   "fin": "2026-12-03T22:00:00+00:00",
+   "slug": "crint-nzl-ind-2026-11-26-ind",
+   "cote": "NO",
+   "prix": 0.949,
+   "mise": 47.67,
+   "p_ia": 0.02,
+   "categorie": "Sûr",
+   "raison": "Le match 2e test Inde vs Nouvelle-Zélande s'est terminé par un match nul selon le résumé officiel d'ESPN, donc la victoire de l'Inde est très improbable.",
+   "ouverture": "2026-11-30T11:39:11.150041+00:00",
+   "resultat": 0.0,
+   "pnl": 2.56,
+   "cloture": "2026-12-01T19:21:30.547201+00:00"
   }
  ],
  "predictions": [
@@ -2487,7 +2515,8 @@
    "p_yes": 0.27,
    "fin": "2026-12-01T04:59:00+00:00",
    "date": "2026-11-01T22:01:17.405057+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "4397033",
@@ -2745,7 +2774,8 @@
    "p_yes": 0.033,
    "fin": "2026-12-01T04:59:00+00:00",
    "date": "2026-11-04T23:01:22.699900+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "3580932",
@@ -2782,7 +2812,8 @@
    "p_yes": 0.415,
    "fin": "2026-12-01T04:59:00+00:00",
    "date": "2026-11-05T06:01:06.725204+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "6667468",
@@ -2811,7 +2842,8 @@
    "p_yes": 0.0305,
    "fin": "2026-12-01T04:59:00+00:00",
    "date": "2026-11-05T18:01:14.142086+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "6667467",
@@ -2879,7 +2911,8 @@
    "p_yes": 0.785,
    "fin": "2026-12-01T04:59:00+00:00",
    "date": "2026-11-07T05:01:18.044779+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 1.0
   },
   {
    "id": "2116493",
@@ -2918,7 +2951,8 @@
    "p_yes": 0.435,
    "fin": "2026-12-01T04:59:00+00:00",
    "date": "2026-11-07T20:02:33.206439+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "6241992",
@@ -2996,7 +3030,8 @@
    "p_yes": 0.165,
    "fin": "2026-12-01T04:59:00+00:00",
    "date": "2026-11-09T04:01:03.981611+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "6513007",
@@ -3052,7 +3087,8 @@
    "p_yes": 0.155,
    "fin": "2026-12-01T04:59:00+00:00",
    "date": "2026-11-09T07:01:28.589229+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "3215007",
@@ -3127,7 +3163,8 @@
    "p_yes": 0.21,
    "fin": "2026-12-01T04:59:00+00:00",
    "date": "2026-11-10T17:52:26.365646+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "6361794",
@@ -3235,7 +3272,8 @@
    "p_yes": 0.825,
    "fin": "2026-12-01T04:59:00+00:00",
    "date": "2026-11-12T02:01:11.659491+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 1.0
   },
   {
    "id": "6908164",
@@ -3254,7 +3292,8 @@
    "p_yes": 0.0305,
    "fin": "2026-12-01T04:59:00+00:00",
    "date": "2026-11-13T20:01:12.679139+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 1.0
   },
   {
    "id": "7023187",
@@ -3263,7 +3302,8 @@
    "p_yes": 0.035,
    "fin": "2026-12-01T04:59:00+00:00",
    "date": "2026-11-14T01:01:15.177529+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "5420002",
@@ -3282,7 +3322,8 @@
    "p_yes": 0.0365,
    "fin": "2026-12-01T04:59:00+00:00",
    "date": "2026-11-14T05:02:22.149583+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "5971398",
@@ -3291,7 +3332,8 @@
    "p_yes": 0.83,
    "fin": "2026-12-01T04:59:00+00:00",
    "date": "2026-11-14T06:01:11.057230+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 1.0
   },
   {
    "id": "7023737",
@@ -3300,7 +3342,8 @@
    "p_yes": 0.031,
    "fin": "2026-12-01T04:59:00+00:00",
    "date": "2026-11-14T06:01:25.063730+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "6574852",
@@ -3339,7 +3382,8 @@
    "p_yes": 0.11,
    "fin": "2026-12-01T04:59:00+00:00",
    "date": "2026-11-16T11:24:00.488495+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "6908163",
@@ -3434,7 +3478,8 @@
    "p_yes": 0.9225,
    "fin": "2026-12-01T04:59:00+00:00",
    "date": "2026-11-24T10:57:35.390949+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 1.0
   },
   {
    "id": "6757359",
@@ -3453,7 +3498,8 @@
    "p_yes": 0.0365,
    "fin": "2026-12-01T04:59:00+00:00",
    "date": "2026-11-25T04:17:23.672162+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "6976265",
@@ -3511,7 +3557,8 @@
    "p_yes": 0.2745,
    "fin": "2026-12-01T04:59:00+00:00",
    "date": "2026-11-27T02:13:52.528274+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "5336561",
@@ -3606,6 +3653,15 @@
    "p_yes": 0.0575,
    "fin": "2026-12-31T00:00:00+00:00",
    "date": "2026-12-01T02:10:53.093773+00:00",
+   "recherche": true
+  },
+  {
+   "id": "7323752",
+   "question": "Will Nottingham Forest FC win on 2026-12-02?",
+   "p_ia": 0.22,
+   "p_yes": 0.475,
+   "fin": "2026-12-02T19:30:00+00:00",
+   "date": "2026-12-01T19:22:00.624153+00:00",
    "recherche": true
   }
  ]
