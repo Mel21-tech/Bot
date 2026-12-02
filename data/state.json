@@ -1,7 +1,7 @@
 {
  "version": 2,
  "debut": "2026-10-18T07:20:33.263693+00:00",
- "capital": 660.0054415128463,
+ "capital": 713.6329415128464,
  "positions": [
   {
    "id": "682705",
@@ -34,22 +34,6 @@
    "categorie": "Équilibré",
    "raison": "Les sondages récents de 2026 montrent le parti de Vučić (SNS) menant avec 44‑48 % des voix, suffisantes pour former une coalition majoritaire et permettre à Vučić d’être nommé Premier avant le 30 juin 2028.",
    "ouverture": "2026-10-21T22:01:14.075248+00:00"
-  },
-  {
-   "id": "6281141",
-   "event": "634802",
-   "question": "Iran full airspace closure by November 30, 2026?",
-   "regles": "This market will resolve to “Yes” if Iran initiates a general closure of its airspace, that is not solely due to weather conditions, between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to “No”.\n\nA “general closure” refers to a cancellation or suspension of aviation which is generally applicable to all commercial flights transiting Iranian airspace (“Tehran FIR”). A qualifying closure must apply generally to all of Iran or the Tehran FIR; limited cancellations, delays, or partial closures will not qualify. A closure which applies generally to commercial aviation across Iranian airspace, with limited exceptions for certain categories of flights, however, will qualify (e.g. exceptions for certain flights pre-approved by the Iranian Civil Aviation Authority may be permitted).\n\nQualifying previous examples include the February 28, 2026 total closure of Iranian airspace (https://www.iranintl.com/en/202602289115) and the January 2026 total closure of Iranian airspace except to international flights with express governmental permission (https://www.reuters.com/world/middle-east/iran-shuts-airspace-most-flights-flightradar24-says-2026-01-14/). Non-qualifying examples include the January 27, 2026 partial closure of Iranian airspace around the Strait of Hormuz (https://www.aa.com.tr/en/middle-east/iran-issues-airspace-notice-for-military-drills-near-strait-of-hormuz/3812508), the April 2024 closure of Iran’s western airspace (https://www.reut",
-   "p_yes": 0.21,
-   "fin": "2026-12-01T04:59:00+00:00",
-   "slug": "iran-full-airspace-closure-by-november-30-2026",
-   "cote": "NO",
-   "prix": 0.8,
-   "mise": 50.55,
-   "p_ia": 0.15,
-   "categorie": "Sûr",
-   "raison": "Après les attaques américaines de septembre, l'Iran a nié toute fermeture et les avis de sécurité (CZIB) restent en vigueur sans suspension totale, rendant improbable une fermeture générale avant le 30 novembre",
-   "ouverture": "2026-11-06T22:01:23.520676+00:00"
   },
   {
    "id": "6831495",
@@ -130,6 +114,22 @@
    "categorie": "Équilibré",
    "raison": "Forest est en mauvaise forme à l'extérieur et Hull connaît une bonne dynamique, ce qui rend peu probable une victoire de Nottingham Forest",
    "ouverture": "2026-12-01T19:22:00.624320+00:00"
+  },
+  {
+   "id": "7287077",
+   "event": "1448088",
+   "question": "Jensen Huang announced resignation or removal again by December 31, 2026?",
+   "regles": "On November 23, 2026, NVIDIA announced that its Board of Directors had reinstated Jensen Huang as President, Chief Executive Officer, and a member of the Board, effective immediately.\n\nThis market will resolve to “Yes” if Jensen Huang’s departure through resignation or removal as CEO of NVIDIA is officially announced between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to “No”.\n\nAnnouncements made before this market’s creation, including NVIDIA’s November 12, 2026 announcement of Jensen Huang’s resignation, will not qualify.\n\nThe departure will be considered to be announced when Jensen Huang, NVIDIA, or their authorized representatives publicly and definitively announce that Huang has resigned or been removed, or will resign or be removed, as CEO of NVIDIA. Such an announcement will qualify regardless of when the specified person formally leaves the position; resignation includes retiring or stepping down as CEO, including to take another role at NVIDIA, and removal includes dismissal or termination by NVIDIA’s Board of Directors.\n\nOnly announcements which are framed as announcing a departure through resignation or removal intended to be effective within 18 months of the date of the announcement will qualify (e.g., neither “I will leave office in 2 years,” nor “I will not be in office forever,” would qualify).\n\nAnnouncements of temporary leaves of absence, dated suspensions, indefinite suspensions, administrative leaves, or other te",
+   "p_yes": 0.049,
+   "fin": "2027-01-01T04:59:00+00:00",
+   "slug": "jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
+   "cote": "YES",
+   "prix": 0.059,
+   "mise": 9.56,
+   "p_ia": 0.15,
+   "categorie": "Outsider",
+   "raison": "les tensions politiques et de sécurité persistent, mais la récente réaffirmation du conseil et la visibilité publique de Huang rendent une nouvelle démission ou révocation d'ici fin décembre peu probable",
+   "ouverture": "2026-12-02T16:10:34.535434+00:00"
   }
  ],
  "historique": [
@@ -1101,6 +1101,25 @@
    "resultat": 0.0,
    "pnl": 2.56,
    "cloture": "2026-12-01T19:21:30.547201+00:00"
+  },
+  {
+   "id": "6281141",
+   "event": "634802",
+   "question": "Iran full airspace closure by November 30, 2026?",
+   "regles": "This market will resolve to “Yes” if Iran initiates a general closure of its airspace, that is not solely due to weather conditions, between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to “No”.\n\nA “general closure” refers to a cancellation or suspension of aviation which is generally applicable to all commercial flights transiting Iranian airspace (“Tehran FIR”). A qualifying closure must apply generally to all of Iran or the Tehran FIR; limited cancellations, delays, or partial closures will not qualify. A closure which applies generally to commercial aviation across Iranian airspace, with limited exceptions for certain categories of flights, however, will qualify (e.g. exceptions for certain flights pre-approved by the Iranian Civil Aviation Authority may be permitted).\n\nQualifying previous examples include the February 28, 2026 total closure of Iranian airspace (https://www.iranintl.com/en/202602289115) and the January 2026 total closure of Iranian airspace except to international flights with express governmental permission (https://www.reuters.com/world/middle-east/iran-shuts-airspace-most-flights-flightradar24-says-2026-01-14/). Non-qualifying examples include the January 27, 2026 partial closure of Iranian airspace around the Strait of Hormuz (https://www.aa.com.tr/en/middle-east/iran-issues-airspace-notice-for-military-drills-near-strait-of-hormuz/3812508), the April 2024 closure of Iran’s western airspace (https://www.reut",
+   "p_yes": 0.21,
+   "fin": "2026-12-01T04:59:00+00:00",
+   "slug": "iran-full-airspace-closure-by-november-30-2026",
+   "cote": "NO",
+   "prix": 0.8,
+   "mise": 50.55,
+   "p_ia": 0.15,
+   "categorie": "Sûr",
+   "raison": "Après les attaques américaines de septembre, l'Iran a nié toute fermeture et les avis de sécurité (CZIB) restent en vigueur sans suspension totale, rendant improbable une fermeture générale avant le 30 novembre",
+   "ouverture": "2026-11-06T22:01:23.520676+00:00",
+   "resultat": 0.0,
+   "pnl": 12.64,
+   "cloture": "2026-12-02T16:09:41.215340+00:00"
   }
  ],
  "predictions": [
@@ -2882,7 +2901,8 @@
    "p_yes": 0.21,
    "fin": "2026-12-01T04:59:00+00:00",
    "date": "2026-11-06T22:01:23.520406+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "6171537",
@@ -3662,6 +3682,60 @@
    "p_yes": 0.475,
    "fin": "2026-12-02T19:30:00+00:00",
    "date": "2026-12-01T19:22:00.624153+00:00",
+   "recherche": true
+  },
+  {
+   "id": "3399468",
+   "question": "Israel x Iran ceasefire continues through December 31?",
+   "p_ia": 0.15,
+   "p_yes": 0.785,
+   "fin": "2026-12-31T20:29:00+00:00",
+   "date": "2026-12-02T16:10:03.914939+00:00",
+   "recherche": true
+  },
+  {
+   "id": "7287077",
+   "question": "Jensen Huang announced resignation or removal again by December 31, 2026?",
+   "p_ia": 0.15,
+   "p_yes": 0.049,
+   "fin": "2027-01-01T04:59:00+00:00",
+   "date": "2026-12-02T16:10:34.535252+00:00",
+   "recherche": true
+  },
+  {
+   "id": "6975336",
+   "question": "Kimberly Powell announced resignation or removal by December 31, 2026?",
+   "p_ia": 0.25,
+   "p_yes": 0.25,
+   "fin": "2027-01-01T04:59:00+00:00",
+   "date": "2026-12-02T16:10:49.719140+00:00",
+   "recherche": true
+  },
+  {
+   "id": "7492178",
+   "question": "Kim Jong Un visits China by December 31, 2026?",
+   "p_ia": 0.99,
+   "p_yes": 0.0315,
+   "fin": "2027-01-01T04:59:00+00:00",
+   "date": "2026-12-02T16:11:07.102435+00:00",
+   "recherche": true
+  },
+  {
+   "id": "3128886",
+   "question": "US announces end of Iranian blockade by December 31, 2026?",
+   "p_ia": 0.99,
+   "p_yes": 0.077,
+   "fin": "2027-01-01T04:59:00+00:00",
+   "date": "2026-12-02T16:11:24.191588+00:00",
+   "recherche": true
+  },
+  {
+   "id": "1535973",
+   "question": "Iran leadership change by December 31, 2026?",
+   "p_ia": 0.04,
+   "p_yes": 0.045,
+   "fin": "2027-01-01T04:59:00+00:00",
+   "date": "2026-12-02T16:12:01.901372+00:00",
    "recherche": true
   }
  ]
