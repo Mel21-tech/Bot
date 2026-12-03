@@ -1,7 +1,7 @@
 {
  "version": 2,
  "debut": "2026-10-18T07:20:33.263693+00:00",
- "capital": 713.6329415128464,
+ "capital": 758.1845302978932,
  "positions": [
   {
    "id": "682705",
@@ -100,22 +100,6 @@
    "ouverture": "2026-11-30T01:28:01.915786+00:00"
   },
   {
-   "id": "7323752",
-   "event": "1454544",
-   "question": "Will Nottingham Forest FC win on 2026-12-02?",
-   "regles": "In the upcoming Premier League game between Hull City AFC and Nottingham Forest FC, originally scheduled for Wednesday, December 2, 2026 at 2:30 PM ET (as of creation of the first market related to the event):\nIf Nottingham Forest FC wins, this market will resolve to \"Yes\".\nOtherwise, this market will resolve to \"No\".\nIf this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the following no-result provisions apply. If the game is canceled, does not start by Friday, December 4, 2026, 11:59 PM ET, or is abandoned with no official result by that time, this market will resolve to \"No\".\nThe following abandonment rules apply only when this market's outcome was not already definitively determined under its rules before abandonment. If the game is abandoned, this market will resolve according to the official ruling of the governing body or event organizers on the abandoned game. If a result is awarded by Friday, December 4, 2026, 11:59 PM ET that determines this market's outcome, this market will resolve based on the awarded result, regardless of the score as played. If no such result is awarded and the result as played at the time of abandonment is declared to stand by Friday, December 4, 2026, 11:59 PM ET, this market will resolve based on the game as played. If the game is replayed or resumed from the point of abandonment and has an official result by Friday, December 4, 2026, 11:5",
-   "p_yes": 0.475,
-   "fin": "2026-12-02T19:30:00+00:00",
-   "slug": "epl-hul-not-2026-12-02-not",
-   "cote": "NO",
-   "prix": 0.535,
-   "mise": 29.26,
-   "p_ia": 0.22,
-   "categorie": "Équilibré",
-   "raison": "Forest est en mauvaise forme à l'extérieur et Hull connaît une bonne dynamique, ce qui rend peu probable une victoire de Nottingham Forest",
-   "ouverture": "2026-12-01T19:22:00.624320+00:00"
-  },
-  {
    "id": "7287077",
    "event": "1448088",
    "question": "Jensen Huang announced resignation or removal again by December 31, 2026?",
@@ -130,6 +114,22 @@
    "categorie": "Outsider",
    "raison": "les tensions politiques et de sécurité persistent, mais la récente réaffirmation du conseil et la visibilité publique de Huang rendent une nouvelle démission ou révocation d'ici fin décembre peu probable",
    "ouverture": "2026-12-02T16:10:34.535434+00:00"
+  },
+  {
+   "id": "665374",
+   "event": "73130",
+   "question": "Will the U.S. invade Iran before 2027?",
+   "regles": "This market will resolve to \"Yes\" if the United States commences a military offensive intended to establish control over any portion of Iran by December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nFor the purposes of this market, land de facto controlled by Iran or the United States as of November 4, 2025 12:00 PM ET, will be considered the sovereign territory of that country.\n\nThe resolution source for this market will be a consensus of credible sources.",
+   "p_yes": 0.0325,
+   "fin": "2027-01-01T04:59:00+00:00",
+   "slug": "will-the-us-invade-iran-before-2027",
+   "cote": "YES",
+   "prix": 0.043,
+   "mise": 10.14,
+   "p_ia": 0.15,
+   "categorie": "Outsider",
+   "raison": "Des préparatifs de combats terrestres ont été signalés en mars 2026, mais aucune approbation définitive du président n’est confirmée et les précédents montrent surtout des frappes aériennes limitées, rendant une invasion complète peu probable.",
+   "ouverture": "2026-12-03T18:12:52.463566+00:00"
   }
  ],
  "historique": [
@@ -1120,6 +1120,25 @@
    "resultat": 0.0,
    "pnl": 12.64,
    "cloture": "2026-12-02T16:09:41.215340+00:00"
+  },
+  {
+   "id": "7323752",
+   "event": "1454544",
+   "question": "Will Nottingham Forest FC win on 2026-12-02?",
+   "regles": "In the upcoming Premier League game between Hull City AFC and Nottingham Forest FC, originally scheduled for Wednesday, December 2, 2026 at 2:30 PM ET (as of creation of the first market related to the event):\nIf Nottingham Forest FC wins, this market will resolve to \"Yes\".\nOtherwise, this market will resolve to \"No\".\nIf this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the following no-result provisions apply. If the game is canceled, does not start by Friday, December 4, 2026, 11:59 PM ET, or is abandoned with no official result by that time, this market will resolve to \"No\".\nThe following abandonment rules apply only when this market's outcome was not already definitively determined under its rules before abandonment. If the game is abandoned, this market will resolve according to the official ruling of the governing body or event organizers on the abandoned game. If a result is awarded by Friday, December 4, 2026, 11:59 PM ET that determines this market's outcome, this market will resolve based on the awarded result, regardless of the score as played. If no such result is awarded and the result as played at the time of abandonment is declared to stand by Friday, December 4, 2026, 11:59 PM ET, this market will resolve based on the game as played. If the game is replayed or resumed from the point of abandonment and has an official result by Friday, December 4, 2026, 11:5",
+   "p_yes": 0.475,
+   "fin": "2026-12-02T19:30:00+00:00",
+   "slug": "epl-hul-not-2026-12-02-not",
+   "cote": "NO",
+   "prix": 0.535,
+   "mise": 29.26,
+   "p_ia": 0.22,
+   "categorie": "Équilibré",
+   "raison": "Forest est en mauvaise forme à l'extérieur et Hull connaît une bonne dynamique, ce qui rend peu probable une victoire de Nottingham Forest",
+   "ouverture": "2026-12-01T19:22:00.624320+00:00",
+   "resultat": 0.0,
+   "pnl": 25.43,
+   "cloture": "2026-12-03T18:12:33.290586+00:00"
   }
  ],
  "predictions": [
@@ -2813,7 +2832,8 @@
    "p_yes": 0.2,
    "fin": "2026-12-01T04:59:00+00:00",
    "date": "2026-11-05T05:01:11.100326+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "3902370",
@@ -2822,7 +2842,8 @@
    "p_yes": 0.6,
    "fin": "2026-11-30T20:29:00+00:00",
    "date": "2026-11-05T05:01:55.035921+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 1.0
   },
   {
    "id": "6667469",
@@ -3682,7 +3703,8 @@
    "p_yes": 0.475,
    "fin": "2026-12-02T19:30:00+00:00",
    "date": "2026-12-01T19:22:00.624153+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "3399468",
@@ -3736,6 +3758,33 @@
    "p_yes": 0.045,
    "fin": "2027-01-01T04:59:00+00:00",
    "date": "2026-12-02T16:12:01.901372+00:00",
+   "recherche": true
+  },
+  {
+   "id": "665374",
+   "question": "Will the U.S. invade Iran before 2027?",
+   "p_ia": 0.15,
+   "p_yes": 0.0325,
+   "fin": "2027-01-01T04:59:00+00:00",
+   "date": "2026-12-03T18:12:52.463346+00:00",
+   "recherche": true
+  },
+  {
+   "id": "7503285",
+   "question": "Israel x Iran ceasefire continues through December 6?",
+   "p_ia": 0.01,
+   "p_yes": 0.9635,
+   "fin": "2026-12-07T04:59:00+00:00",
+   "date": "2026-12-03T18:13:18.353943+00:00",
+   "recherche": true
+  },
+  {
+   "id": "3128768",
+   "question": "Iran full airspace closure by December 31?",
+   "p_ia": 0.07,
+   "p_yes": 0.075,
+   "fin": "2027-01-01T04:59:00+00:00",
+   "date": "2026-12-03T18:13:36.788951+00:00",
    "recherche": true
   }
  ]
