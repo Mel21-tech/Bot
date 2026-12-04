@@ -3244,7 +3244,8 @@
    "p_yes": 0.69,
    "fin": "2026-12-01T04:59:00+00:00",
    "date": "2026-11-11T07:01:14.709980+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "6947935",
@@ -3501,7 +3502,8 @@
    "p_yes": 0.9695,
    "fin": "2026-12-04T04:59:00+00:00",
    "date": "2026-11-22T06:52:38.953950+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 1.0
   },
   {
    "id": "6684984",
@@ -3685,7 +3687,8 @@
    "p_yes": 0.061,
    "fin": "2026-12-03T22:00:00+00:00",
    "date": "2026-11-30T11:39:11.149861+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "2363842",
@@ -3785,6 +3788,33 @@
    "p_yes": 0.075,
    "fin": "2027-01-01T04:59:00+00:00",
    "date": "2026-12-03T18:13:36.788951+00:00",
+   "recherche": true
+  },
+  {
+   "id": "6977084",
+   "question": "Will Jensen Huang be arrested by December 31, 2026?",
+   "p_ia": 0.07,
+   "p_yes": 0.0765,
+   "fin": "2027-01-01T04:59:00+00:00",
+   "date": "2026-12-04T09:42:40.561244+00:00",
+   "recherche": true
+  },
+  {
+   "id": "1105742",
+   "question": "Will Delcy Rodríguez be the leader of Venezuela end of 2026?",
+   "p_ia": 0.07,
+   "p_yes": 0.065,
+   "fin": "2027-01-01T04:59:00+00:00",
+   "date": "2026-12-04T09:43:06.052210+00:00",
+   "recherche": true
+  },
+  {
+   "id": "1796706",
+   "question": "Howard Lutnick out as Secretary of Commerce by December 31?",
+   "p_ia": 0.2,
+   "p_yes": 0.145,
+   "fin": "2027-01-01T04:59:00+00:00",
+   "date": "2026-12-04T09:44:05.123416+00:00",
    "recherche": true
   }
  ]

@@ -1,5 +1,5 @@
 # 📊 Rapport du bot (argent FICTIF)
-_Version 2 · départ le 18/10/2026 · mis à jour le 03/12/2026 18:13 UTC_
+_Version 2 · départ le 18/10/2026 · mis à jour le 04/12/2026 09:44 UTC_
 
 ## 💰 Résumé
 
@@ -23,7 +23,7 @@ _🛡️ Sûr = on achète le favori (prix ≥ 0,70), mise max 5 % du capital ·
 
 ## 🧠 L'IA bat-elle le marché ?
 
-Prédictions résolues : **233** · Score Brier IA **0.2653** vs marché **0.1388** (plus bas = meilleur)
+Prédictions résolues : **236** · Score Brier IA **0.2661** vs marché **0.1391** (plus bas = meilleur)
 
 ❌ Le marché est plus précis que l'IA. Pas d'edge pour l'instant.
 
