@@ -3551,7 +3551,8 @@
    "p_yes": 0.134,
    "fin": "2026-11-29T04:59:00+00:00",
    "date": "2026-11-25T23:38:45.347707+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "3580995",
@@ -3815,6 +3816,15 @@
    "p_yes": 0.145,
    "fin": "2027-01-01T04:59:00+00:00",
    "date": "2026-12-04T09:44:05.123416+00:00",
+   "recherche": true
+  },
+  {
+   "id": "4713962",
+   "question": "Russia military action against an EU country by December 31, 2026?",
+   "p_ia": 0.95,
+   "p_yes": 0.285,
+   "fin": "2027-01-01T04:59:00+00:00",
+   "date": "2026-12-04T19:06:34.159075+00:00",
    "recherche": true
   }
  ]
