@@ -1,13 +1,13 @@
 # 📊 Rapport du bot (argent FICTIF)
-_Version 2 · départ le 18/10/2026 · mis à jour le 04/12/2026 19:06 UTC_
+_Version 2 · départ le 18/10/2026 · mis à jour le 05/12/2026 01:49 UTC_
 
 ## 💰 Résumé
 
 | | |
 |---|---|
 | **Capital total** | **1013.50 $** (+1.4 %) |
-| Disponible | 758.18 $ |
-| Engagé | 255.32 $ sur 8 positions |
+| Disponible | 707.50 $ |
+| Engagé | 306.00 $ sur 9 positions |
 | Trades clôturés | 53 · gagnés 28 (53 %) |
 | Gains/pertes réalisés | +13.50 $ |
 
@@ -15,7 +15,7 @@ _Version 2 · départ le 18/10/2026 · mis à jour le 04/12/2026 19:06 UTC_
 
 | Catégorie | Clôturés | Gagnés | Misé | Gain/perte | ROI | En cours |
 |---|---|---|---|---|---|---|
-| 🛡️ Sûr | 19 | 18 (95 %) | 922.35 $ | +137.13 $ | +14.9 % | 3 (150 $) |
+| 🛡️ Sûr | 19 | 18 (95 %) | 922.35 $ | +137.13 $ | +14.9 % | 4 (200 $) |
 | ⚖️ Équilibré | 15 | 7 (47 %) | 398.24 $ | +0.56 $ | +0.1 % | 3 (86 $) |
 | 🎲 Outsider | 19 | 3 (16 %) | 250.49 $ | -124.19 $ | -49.6 % | 2 (20 $) |
 
@@ -29,12 +29,13 @@ Prédictions résolues : **237** · Score Brier IA **0.2651** vs marché **0.138
 
 ## 📂 Positions ouvertes
 
-### 🛡️ Sûr (3)
+### 🛡️ Sûr (4)
 
 | Marché | Fin | Pari | Prix | Mise | Gain si ✅ | IA (YES) | Marché (YES) |
 |---|---|---|---|---|---|---|---|
 | Will Benjamin Netanyahu be the next Prime Minister of Israel? | 28/10 | NO | 0.73 | 50.00 $ | +18.03 $ | 12% | 28% |
 | Will the Democratic Progressive Party (DPP) win the most head of local | 29/11 | NO | 0.78 | 49.58 $ | +14.23 $ | 15% | 23% |
+| Will FC Barcelona win on 2026-12-05? | 05/12 | YES | 0.84 | 50.68 $ | +9.30 $ | 88% | 84% |
 | Another Fed rate hike in 2026? | 10/12 | YES | 0.83 | 50.07 $ | +9.89 $ | 88% | 82% |
 
 ### ⚖️ Équilibré (3)
