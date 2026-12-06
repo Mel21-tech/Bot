@@ -1,7 +1,7 @@
 {
  "version": 2,
  "debut": "2026-10-18T07:20:33.263693+00:00",
- "capital": 707.5045302978932,
+ "capital": 767.48086165884,
  "positions": [
   {
    "id": "682705",
@@ -130,22 +130,6 @@
    "categorie": "Outsider",
    "raison": "Des préparatifs de combats terrestres ont été signalés en mars 2026, mais aucune approbation définitive du président n’est confirmée et les précédents montrent surtout des frappes aériennes limitées, rendant une invasion complète peu probable.",
    "ouverture": "2026-12-03T18:12:52.463566+00:00"
-  },
-  {
-   "id": "7401045",
-   "event": "1469683",
-   "question": "Will FC Barcelona win on 2026-12-05?",
-   "regles": "In the upcoming La Liga game between FC Barcelona and RC Celta de Vigo, originally scheduled for Saturday, December 5, 2026 at 3:00 PM ET (as of creation of the first market related to the event):\nIf FC Barcelona wins, this market will resolve to \"Yes\".\nOtherwise, this market will resolve to \"No\".\nIf this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the following no-result provisions apply. If the game is canceled, does not start by Monday, December 7, 2026, 11:59 PM ET, or is abandoned with no official result by that time, this market will resolve to \"No\".\nThe following abandonment rules apply only when this market's outcome was not already definitively determined under its rules before abandonment. If the game is abandoned, this market will resolve according to the official ruling of the governing body or event organizers on the abandoned game. If a result is awarded by Monday, December 7, 2026, 11:59 PM ET that determines this market's outcome, this market will resolve based on the awarded result, regardless of the score as played. If no such result is awarded and the result as played at the time of abandonment is declared to stand by Monday, December 7, 2026, 11:59 PM ET, this market will resolve based on the game as played. If the game is replayed or resumed from the point of abandonment and has an official result by Monday, December 7, 2026, 11:59 PM ET, this market ",
-   "p_yes": 0.835,
-   "fin": "2026-12-05T20:00:00+00:00",
-   "slug": "lal-bar-cel-2026-12-05-bar",
-   "cote": "YES",
-   "prix": 0.845,
-   "mise": 50.68,
-   "p_ia": 0.88,
-   "categorie": "Sûr",
-   "raison": "Barcelone domine le classement (14‑0‑1, 42 pts) et marque près de 4 buts par match contre une défense de Celta vulnérable, rendant la victoire à domicile très probable.",
-   "ouverture": "2026-12-05T01:49:47.101409+00:00"
   }
  ],
  "historique": [
@@ -1155,6 +1139,25 @@
    "resultat": 0.0,
    "pnl": 25.43,
    "cloture": "2026-12-03T18:12:33.290586+00:00"
+  },
+  {
+   "id": "7401045",
+   "event": "1469683",
+   "question": "Will FC Barcelona win on 2026-12-05?",
+   "regles": "In the upcoming La Liga game between FC Barcelona and RC Celta de Vigo, originally scheduled for Saturday, December 5, 2026 at 3:00 PM ET (as of creation of the first market related to the event):\nIf FC Barcelona wins, this market will resolve to \"Yes\".\nOtherwise, this market will resolve to \"No\".\nIf this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the following no-result provisions apply. If the game is canceled, does not start by Monday, December 7, 2026, 11:59 PM ET, or is abandoned with no official result by that time, this market will resolve to \"No\".\nThe following abandonment rules apply only when this market's outcome was not already definitively determined under its rules before abandonment. If the game is abandoned, this market will resolve according to the official ruling of the governing body or event organizers on the abandoned game. If a result is awarded by Monday, December 7, 2026, 11:59 PM ET that determines this market's outcome, this market will resolve based on the awarded result, regardless of the score as played. If no such result is awarded and the result as played at the time of abandonment is declared to stand by Monday, December 7, 2026, 11:59 PM ET, this market will resolve based on the game as played. If the game is replayed or resumed from the point of abandonment and has an official result by Monday, December 7, 2026, 11:59 PM ET, this market ",
+   "p_yes": 0.835,
+   "fin": "2026-12-05T20:00:00+00:00",
+   "slug": "lal-bar-cel-2026-12-05-bar",
+   "cote": "YES",
+   "prix": 0.845,
+   "mise": 50.68,
+   "p_ia": 0.88,
+   "categorie": "Sûr",
+   "raison": "Barcelone domine le classement (14‑0‑1, 42 pts) et marque près de 4 buts par match contre une défense de Celta vulnérable, rendant la victoire à domicile très probable.",
+   "ouverture": "2026-12-05T01:49:47.101409+00:00",
+   "resultat": 1.0,
+   "pnl": 9.3,
+   "cloture": "2026-12-06T01:01:25.238689+00:00"
   }
  ],
  "predictions": [
@@ -3850,7 +3853,8 @@
    "p_yes": 0.835,
    "fin": "2026-12-05T20:00:00+00:00",
    "date": "2026-12-05T01:49:47.101227+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 1.0
   }
  ]
 }

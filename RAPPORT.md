@@ -1,21 +1,21 @@
 # 📊 Rapport du bot (argent FICTIF)
-_Version 2 · départ le 18/10/2026 · mis à jour le 05/12/2026 19:16 UTC_
+_Version 2 · départ le 18/10/2026 · mis à jour le 06/12/2026 01:01 UTC_
 
 ## 💰 Résumé
 
 | | |
 |---|---|
-| **Capital total** | **1013.50 $** (+1.4 %) |
-| Disponible | 707.50 $ |
-| Engagé | 306.00 $ sur 9 positions |
-| Trades clôturés | 53 · gagnés 28 (53 %) |
-| Gains/pertes réalisés | +13.50 $ |
+| **Capital total** | **1022.80 $** (+2.3 %) |
+| Disponible | 767.48 $ |
+| Engagé | 255.32 $ sur 8 positions |
+| Trades clôturés | 54 · gagnés 29 (54 %) |
+| Gains/pertes réalisés | +22.80 $ |
 
 ## 📈 Rentabilité par catégorie
 
 | Catégorie | Clôturés | Gagnés | Misé | Gain/perte | ROI | En cours |
 |---|---|---|---|---|---|---|
-| 🛡️ Sûr | 19 | 18 (95 %) | 922.35 $ | +137.13 $ | +14.9 % | 4 (200 $) |
+| 🛡️ Sûr | 20 | 19 (95 %) | 973.03 $ | +146.43 $ | +15.0 % | 3 (150 $) |
 | ⚖️ Équilibré | 15 | 7 (47 %) | 398.24 $ | +0.56 $ | +0.1 % | 3 (86 $) |
 | 🎲 Outsider | 19 | 3 (16 %) | 250.49 $ | -124.19 $ | -49.6 % | 2 (20 $) |
 
@@ -23,19 +23,18 @@ _🛡️ Sûr = on achète le favori (prix ≥ 0,70), mise max 5 % du capital ·
 
 ## 🧠 L'IA bat-elle le marché ?
 
-Prédictions résolues : **237** · Score Brier IA **0.2651** vs marché **0.1386** (plus bas = meilleur)
+Prédictions résolues : **238** · Score Brier IA **0.2641** vs marché **0.1381** (plus bas = meilleur)
 
 ❌ Le marché est plus précis que l'IA. Pas d'edge pour l'instant.
 
 ## 📂 Positions ouvertes
 
-### 🛡️ Sûr (4)
+### 🛡️ Sûr (3)
 
 | Marché | Fin | Pari | Prix | Mise | Gain si ✅ | IA (YES) | Marché (YES) |
 |---|---|---|---|---|---|---|---|
 | Will Benjamin Netanyahu be the next Prime Minister of Israel? | 28/10 | NO | 0.73 | 50.00 $ | +18.03 $ | 12% | 28% |
 | Will the Democratic Progressive Party (DPP) win the most head of local | 29/11 | NO | 0.78 | 49.58 $ | +14.23 $ | 15% | 23% |
-| Will FC Barcelona win on 2026-12-05? | 05/12 | YES | 0.84 | 50.68 $ | +9.30 $ | 88% | 84% |
 | Another Fed rate hike in 2026? | 10/12 | YES | 0.83 | 50.07 $ | +9.89 $ | 88% | 82% |
 
 ### ⚖️ Équilibré (3)
@@ -57,6 +56,7 @@ Prédictions résolues : **237** · Score Brier IA **0.2651** vs marché **0.138
 
 | | Marché | Cat. | Pari | Mise | Gain/perte |
 |---|---|---|---|---|---|
+| ✅ | Will FC Barcelona win on 2026-12-05? | 🛡️ | YES | 50.68 $ | +9.30 $ |
 | ✅ | Will Nottingham Forest FC win on 2026-12-02? | ⚖️ | NO | 29.26 $ | +25.43 $ |
 | ✅ | Iran full airspace closure by November 30, 2026? | 🛡️ | NO | 50.55 $ | +12.64 $ |
 | ✅ | Will India win? | 🛡️ | NO | 47.67 $ | +2.56 $ |
@@ -71,4 +71,3 @@ Prédictions résolues : **237** · Score Brier IA **0.2651** vs marché **0.138
 | ✅ | Will Su Chiao-hui win the next New Taipei Mayor election? | 🎲 | NO | 9.92 $ | +20.60 $ |
 | ❌ | Will National Party win the most seats in the New Zealand House of Rep | ⚖️ | NO | 30.33 $ | -30.33 $ |
 | ❌ | Will Anthropic IPO by November 30, 2026? | 🎲 | NO | 10.11 $ | -10.11 $ |
-| ❌ | Israel x Iran ceasefire continues through November 18? | 🎲 | NO | 10.34 $ | -10.34 $ |
