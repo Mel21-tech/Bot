@@ -1,7 +1,7 @@
 {
  "version": 2,
  "debut": "2026-10-18T07:20:33.263693+00:00",
- "capital": 767.48086165884,
+ "capital": 757.25086165884,
  "positions": [
   {
    "id": "682705",
@@ -130,6 +130,22 @@
    "categorie": "Outsider",
    "raison": "Des préparatifs de combats terrestres ont été signalés en mars 2026, mais aucune approbation définitive du président n’est confirmée et les précédents montrent surtout des frappes aériennes limitées, rendant une invasion complète peu probable.",
    "ouverture": "2026-12-03T18:12:52.463566+00:00"
+  },
+  {
+   "id": "6684992",
+   "event": "1314910",
+   "question": "Will FUT Win the PGL Major Singapore 2026?",
+   "regles": "This market will resolve according to the winner of the PGL Major Singapore 2026, currently scheduled for November 24, 2026 to December 13, 2026.\n\nIf this tournament is postponed after January 12, 2027, 11:59 PM ET, canceled, or a winner has not been declared within this timeframe, this market will resolve to \"Other.\"\n\nIf multiple teams are declared winner, this market will resolve in favor of the team whose listed team name comes first alphabetically.\n\nThe resolution source for this market will be HLTV (https://www.hltv.org/events/8302/pgl-major-singapore-2026); however, a consensus of credible reporting may also be used.",
+   "p_yes": 0.1475,
+   "fin": "2026-12-15T04:59:00+00:00",
+   "slug": "will-fut-win-the-pgl-major-singapore-2026-1793811600000",
+   "cote": "YES",
+   "prix": 0.158,
+   "mise": 10.23,
+   "p_ia": 0.35,
+   "categorie": "Outsider",
+   "raison": "FUT a déjà battu G2 et Spirit, mais devra affronter des équipes de haut niveau, donc probabilité modérée",
+   "ouverture": "2026-12-06T08:55:20.749178+00:00"
   }
  ],
  "historique": [
@@ -3855,6 +3871,15 @@
    "date": "2026-12-05T01:49:47.101227+00:00",
    "recherche": true,
    "resultat": 1.0
+  },
+  {
+   "id": "6684992",
+   "question": "Will FUT Win the PGL Major Singapore 2026?",
+   "p_ia": 0.35,
+   "p_yes": 0.1475,
+   "fin": "2026-12-15T04:59:00+00:00",
+   "date": "2026-12-06T08:55:20.749031+00:00",
+   "recherche": true
   }
  ]
 }

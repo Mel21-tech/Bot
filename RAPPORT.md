@@ -1,13 +1,13 @@
 # 📊 Rapport du bot (argent FICTIF)
-_Version 2 · départ le 18/10/2026 · mis à jour le 06/12/2026 01:01 UTC_
+_Version 2 · départ le 18/10/2026 · mis à jour le 06/12/2026 08:55 UTC_
 
 ## 💰 Résumé
 
 | | |
 |---|---|
 | **Capital total** | **1022.80 $** (+2.3 %) |
-| Disponible | 767.48 $ |
-| Engagé | 255.32 $ sur 8 positions |
+| Disponible | 757.25 $ |
+| Engagé | 265.55 $ sur 9 positions |
 | Trades clôturés | 54 · gagnés 29 (54 %) |
 | Gains/pertes réalisés | +22.80 $ |
 
@@ -17,7 +17,7 @@ _Version 2 · départ le 18/10/2026 · mis à jour le 06/12/2026 01:01 UTC_
 |---|---|---|---|---|---|---|
 | 🛡️ Sûr | 20 | 19 (95 %) | 973.03 $ | +146.43 $ | +15.0 % | 3 (150 $) |
 | ⚖️ Équilibré | 15 | 7 (47 %) | 398.24 $ | +0.56 $ | +0.1 % | 3 (86 $) |
-| 🎲 Outsider | 19 | 3 (16 %) | 250.49 $ | -124.19 $ | -49.6 % | 2 (20 $) |
+| 🎲 Outsider | 19 | 3 (16 %) | 250.49 $ | -124.19 $ | -49.6 % | 3 (30 $) |
 
 _🛡️ Sûr = on achète le favori (prix ≥ 0,70), mise max 5 % du capital · ⚖️ Équilibré = 0,35 à 0,70, mise max 3 % · 🎲 Outsider = prix < 0,35, rapporte gros mais gagne rarement, mise 0,5 à 1 % (et 20 % du capital au total)._
 
@@ -45,10 +45,11 @@ Prédictions résolues : **238** · Score Brier IA **0.2641** vs marché **0.138
 | US x Iran Effective Ceasefire by November 22? | 22/11 | YES | 0.49 | 27.26 $ | +27.81 $ | 55% | 48% |
 | Next Israeli government formed by December 15, 2026? | 16/12 | YES | 0.69 | 28.60 $ | +12.55 $ | 78% | 68% |
 
-### 🎲 Outsider (2)
+### 🎲 Outsider (3)
 
 | Marché | Fin | Pari | Prix | Mise | Gain si ✅ | IA (YES) | Marché (YES) |
 |---|---|---|---|---|---|---|---|
+| Will FUT Win the PGL Major Singapore 2026? | 15/12 | YES | 0.16 | 10.23 $ | +54.52 $ | 35% | 15% |
 | Jensen Huang announced resignation or removal again by December 31, 20 | 01/01 | YES | 0.06 | 9.56 $ | +152.47 $ | 15% | 5% |
 | Will the U.S. invade Iran before 2027? | 01/01 | YES | 0.04 | 10.14 $ | +225.67 $ | 15% | 3% |
 
