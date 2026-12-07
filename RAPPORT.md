@@ -1,29 +1,29 @@
 # 📊 Rapport du bot (argent FICTIF)
-_Version 2 · départ le 18/10/2026 · mis à jour le 07/12/2026 00:16 UTC_
+_Version 2 · départ le 18/10/2026 · mis à jour le 07/12/2026 08:33 UTC_
 
 ## 💰 Résumé
 
 | | |
 |---|---|
-| **Capital total** | **1022.80 $** (+2.3 %) |
+| **Capital total** | **995.54 $** (-0.4 %) |
 | Disponible | 757.25 $ |
-| Engagé | 265.55 $ sur 9 positions |
-| Trades clôturés | 54 · gagnés 29 (54 %) |
-| Gains/pertes réalisés | +22.80 $ |
+| Engagé | 238.29 $ sur 8 positions |
+| Trades clôturés | 55 · gagnés 29 (53 %) |
+| Gains/pertes réalisés | -4.46 $ |
 
 ## 📈 Rentabilité par catégorie
 
 | Catégorie | Clôturés | Gagnés | Misé | Gain/perte | ROI | En cours |
 |---|---|---|---|---|---|---|
 | 🛡️ Sûr | 20 | 19 (95 %) | 973.03 $ | +146.43 $ | +15.0 % | 3 (150 $) |
-| ⚖️ Équilibré | 15 | 7 (47 %) | 398.24 $ | +0.56 $ | +0.1 % | 3 (86 $) |
+| ⚖️ Équilibré | 16 | 7 (44 %) | 425.50 $ | -26.70 $ | -6.3 % | 2 (59 $) |
 | 🎲 Outsider | 19 | 3 (16 %) | 250.49 $ | -124.19 $ | -49.6 % | 3 (30 $) |
 
 _🛡️ Sûr = on achète le favori (prix ≥ 0,70), mise max 5 % du capital · ⚖️ Équilibré = 0,35 à 0,70, mise max 3 % · 🎲 Outsider = prix < 0,35, rapporte gros mais gagne rarement, mise 0,5 à 1 % (et 20 % du capital au total)._
 
 ## 🧠 L'IA bat-elle le marché ?
 
-Prédictions résolues : **238** · Score Brier IA **0.2641** vs marché **0.1381** (plus bas = meilleur)
+Prédictions résolues : **239** · Score Brier IA **0.2643** vs marché **0.1385** (plus bas = meilleur)
 
 ❌ Le marché est plus précis que l'IA. Pas d'edge pour l'instant.
 
@@ -37,12 +37,11 @@ Prédictions résolues : **238** · Score Brier IA **0.2641** vs marché **0.138
 | Will the Democratic Progressive Party (DPP) win the most head of local | 29/11 | NO | 0.78 | 49.58 $ | +14.23 $ | 15% | 23% |
 | Another Fed rate hike in 2026? | 10/12 | YES | 0.83 | 50.07 $ | +9.89 $ | 88% | 82% |
 
-### ⚖️ Équilibré (3)
+### ⚖️ Équilibré (2)
 
 | Marché | Fin | Pari | Prix | Mise | Gain si ✅ | IA (YES) | Marché (YES) |
 |---|---|---|---|---|---|---|---|
 | Will Aleksandar Vučić be the next Prime Minister of Serbia? | 25/10 | YES | 0.67 | 30.11 $ | +14.70 $ | 78% | 66% |
-| US x Iran Effective Ceasefire by November 22? | 22/11 | YES | 0.49 | 27.26 $ | +27.81 $ | 55% | 48% |
 | Next Israeli government formed by December 15, 2026? | 16/12 | YES | 0.69 | 28.60 $ | +12.55 $ | 78% | 68% |
 
 ### 🎲 Outsider (3)
@@ -57,6 +56,7 @@ Prédictions résolues : **238** · Score Brier IA **0.2641** vs marché **0.138
 
 | | Marché | Cat. | Pari | Mise | Gain/perte |
 |---|---|---|---|---|---|
+| ❌ | US x Iran Effective Ceasefire by November 22? | ⚖️ | YES | 27.26 $ | -27.26 $ |
 | ✅ | Will FC Barcelona win on 2026-12-05? | 🛡️ | YES | 50.68 $ | +9.30 $ |
 | ✅ | Will Nottingham Forest FC win on 2026-12-02? | ⚖️ | NO | 29.26 $ | +25.43 $ |
 | ✅ | Iran full airspace closure by November 30, 2026? | 🛡️ | NO | 50.55 $ | +12.64 $ |
@@ -71,4 +71,3 @@ Prédictions résolues : **238** · Score Brier IA **0.2641** vs marché **0.138
 | ✅ | Will Lai Jui-lung win the next Kaohsiung Mayor election? | 🛡️ | YES | 49.58 $ | +11.25 $ |
 | ✅ | Will Su Chiao-hui win the next New Taipei Mayor election? | 🎲 | NO | 9.92 $ | +20.60 $ |
 | ❌ | Will National Party win the most seats in the New Zealand House of Rep | ⚖️ | NO | 30.33 $ | -30.33 $ |
-| ❌ | Will Anthropic IPO by November 30, 2026? | 🎲 | NO | 10.11 $ | -10.11 $ |
