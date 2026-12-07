@@ -3920,6 +3920,24 @@
    "fin": "2027-01-01T04:59:00+00:00",
    "date": "2026-12-07T08:33:41.636228+00:00",
    "recherche": true
+  },
+  {
+   "id": "6684985",
+   "question": "Will Vitality Win the PGL Major Singapore 2026?",
+   "p_ia": 0.35,
+   "p_yes": 0.345,
+   "fin": "2026-12-15T04:59:00+00:00",
+   "date": "2026-12-07T22:54:59.415977+00:00",
+   "recherche": true
+  },
+  {
+   "id": "7324450",
+   "question": "Will Gukesh Dommaraju vs. Javokhir Sindarov end in a draw on 2026-12-08?",
+   "p_ia": 0.55,
+   "p_yes": 0.595,
+   "fin": "2026-12-15T14:00:00+00:00",
+   "date": "2026-12-07T22:55:21.950927+00:00",
+   "recherche": true
   }
  ]
 }
