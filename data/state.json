@@ -3938,6 +3938,24 @@
    "fin": "2026-12-15T14:00:00+00:00",
    "date": "2026-12-07T22:55:21.950927+00:00",
    "recherche": true
+  },
+  {
+   "id": "6364436",
+   "question": "Government shutdown by December 12?",
+   "p_ia": 0.3,
+   "p_yes": 0.305,
+   "fin": "2026-12-13T04:59:00+00:00",
+   "date": "2026-12-08T08:15:51.176400+00:00",
+   "recherche": true
+  },
+  {
+   "id": "7555704",
+   "question": "Will FK Livyi Bereh vs. FK Dynamo Kyiv end in a draw?",
+   "p_ia": 0.18,
+   "p_yes": 0.967,
+   "fin": "2026-12-12T11:00:00+00:00",
+   "date": "2026-12-08T08:16:15.764249+00:00",
+   "recherche": true
   }
  ]
 }
