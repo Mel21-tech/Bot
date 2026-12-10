@@ -1,13 +1,13 @@
 # 📊 Rapport du bot (argent FICTIF)
-_Version 2 · départ le 18/10/2026 · mis à jour le 09/12/2026 21:06 UTC_
+_Version 2 · départ le 18/10/2026 · mis à jour le 10/12/2026 09:43 UTC_
 
 ## 💰 Résumé
 
 | | |
 |---|---|
 | **Capital total** | **1005.43 $** (+0.5 %) |
-| Disponible | 787.05 $ |
-| Engagé | 218.38 $ sur 8 positions |
+| Disponible | 686.51 $ |
+| Engagé | 318.92 $ sur 10 positions |
 | Trades clôturés | 56 · gagnés 30 (54 %) |
 | Gains/pertes réalisés | +5.43 $ |
 
@@ -15,7 +15,7 @@ _Version 2 · départ le 18/10/2026 · mis à jour le 09/12/2026 21:06 UTC_
 
 | Catégorie | Clôturés | Gagnés | Misé | Gain/perte | ROI | En cours |
 |---|---|---|---|---|---|---|
-| 🛡️ Sûr | 21 | 20 (95 %) | 1023.10 $ | +156.32 $ | +15.3 % | 2 (100 $) |
+| 🛡️ Sûr | 21 | 20 (95 %) | 1023.10 $ | +156.32 $ | +15.3 % | 4 (200 $) |
 | ⚖️ Équilibré | 16 | 7 (44 %) | 425.50 $ | -26.70 $ | -6.3 % | 3 (89 $) |
 | 🎲 Outsider | 19 | 3 (16 %) | 250.49 $ | -124.19 $ | -49.6 % | 3 (30 $) |
 
@@ -23,18 +23,20 @@ _🛡️ Sûr = on achète le favori (prix ≥ 0,70), mise max 5 % du capital ·
 
 ## 🧠 L'IA bat-elle le marché ?
 
-Prédictions résolues : **241** · Score Brier IA **0.2637** vs marché **0.1376** (plus bas = meilleur)
+Prédictions résolues : **247** · Score Brier IA **0.2635** vs marché **0.1365** (plus bas = meilleur)
 
 ❌ Le marché est plus précis que l'IA. Pas d'edge pour l'instant.
 
 ## 📂 Positions ouvertes
 
-### 🛡️ Sûr (2)
+### 🛡️ Sûr (4)
 
 | Marché | Fin | Pari | Prix | Mise | Gain si ✅ | IA (YES) | Marché (YES) |
 |---|---|---|---|---|---|---|---|
 | Will Benjamin Netanyahu be the next Prime Minister of Israel? | 28/10 | NO | 0.73 | 50.00 $ | +18.03 $ | 12% | 28% |
 | Will the Democratic Progressive Party (DPP) win the most head of local | 29/11 | NO | 0.78 | 49.58 $ | +14.23 $ | 15% | 23% |
+| Will Abdul El-Sayed be TIME Person of the Year 2026? | 01/01 | NO | 0.88 | 50.27 $ | +6.85 $ | 7% | 13% |
+| Will Nicolás Maduro be the leader of Venezuela end of 2026? | 01/01 | YES | 0.96 | 50.27 $ | +2.26 $ | 99% | 95% |
 
 ### ⚖️ Équilibré (3)
 

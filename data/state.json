@@ -1,7 +1,7 @@
 {
  "version": 2,
  "debut": "2026-10-18T07:20:33.263693+00:00",
- "capital": 787.0549335151275,
+ "capital": 686.5149335151275,
  "positions": [
   {
    "id": "682705",
@@ -130,6 +130,38 @@
    "categorie": "Équilibré",
    "raison": "Avengers : Doomsday n’a que deux semaines avant la fin de l'année pour dépasser les ~964 M$ déjà accumulés par Spider‑Man : Brand New Day, ce qui est très improbable.",
    "ouverture": "2026-12-09T21:04:53.520780+00:00"
+  },
+  {
+   "id": "6723714",
+   "event": "528018",
+   "question": "Will Abdul El-Sayed be TIME Person of the Year 2026?",
+   "regles": "This market will resolve to “Yes” if the listed person, group, entity, or thing is TIME Person of the Year for 2026. Otherwise, this market will resolve to “No”.\n\nA listed option will be considered TIME Person of the Year if they/it are explicitly named as Person of the Year. \n\nAdditionally, the following rules apply:\n\nIf multiple people are explicitly named person of the year, both people will be considered TIME Person of the Year.\n\nIf the TIME Person of the Year is a concept, group or thing, a person may still be considered Person of the Year if they are also explicitly named person of the year, or if they are directly associated with the concept, group or thing named as person of the Year and are pictured on any official TIME cover announcing the Person of the Year. For example, in 2025 when TIME Person of the Year was “Architects of AI” the option for Sam Altman would have resolved to “Yes” as he was associated with the concept and is pictured on the Cover. However, if Sam Altman were Person of the Year, and ChatGPT was shown on the cover, this would not qualify for ChatGPT because ChatGPT is not a person.\n\nIf the TIME Person of the Year is a specific concept, group, entity, or thing (e.g. artificial intelligence), listed concepts or entities will be considered Person of the Year only if they are synonymous with the announced TIME Person of the Year. For example, if ChatGPT were Person of the Year, options for AI or LLMs would resolve to “No” because, while they are conce",
+   "p_yes": 0.13,
+   "fin": "2027-01-01T04:59:00+00:00",
+   "slug": "will-abdul-el-sayed-be-time-person-of-the-year-2026",
+   "cote": "NO",
+   "prix": 0.88,
+   "mise": 50.27,
+   "p_ia": 0.07,
+   "categorie": "Sûr",
+   "raison": "Les marchés montraient Zohran Mamdani à 82 % et Abdul El‑Sayed à 34 % avant l’annonce du 10 décembre, et les tendances historiques indiquent que le favori dominant remporte généralement le titre, rendant improbable qu'Abdul El‑Sayed soit nommé Person of the Year.",
+   "ouverture": "2026-12-10T09:42:30.655572+00:00"
+  },
+  {
+   "id": "1105744",
+   "event": "143443",
+   "question": "Will Nicolás Maduro be the leader of Venezuela end of 2026?",
+   "regles": "This market will resolve to the individual who officially holds the position of the head of state of Venezuela on Dec 31, 2026 at 12 PM ET.\n\nFor the purposes of this market, \"officially holds\" refers to the individual that was formally appointed, confirmed (if confirmation is required), and sworn in as the head of state of Venezuela or otherwise confirmed by official government information as being the head of state of Venezuela. \n\nIf the Venezuelan government does not clearly state who is the head of state, the market will resolve to the individual who is listed as the Head of State by the UN (see: https://www.un.org/dgacm/en/content/protocol/hshgnfa).  \n\nIn the event that more than one official head of state is listed by the Venezuelan  government, this market will resolve to the individual who is listed as having primary status. If no distinction is made, the market will resolve to the individual who first assumed the position. \n\nIf no individual holds the position this market will resolve to “No Head of State”. \n\nThe following do NOT constitute \"officially holding\" the role: nominated, announced, or designated as the head of state of Venezuela but appointment not yet effective; appointed with an effective date after Dec 31, 2026; previously served as the head of state of Venezuela but term has expired, resigned, or been terminated before Dec 31, 2026; serving as the head of state of Venezuela in a consultant, contractor, or unofficial capacity; named as successor or heir ",
+   "p_yes": 0.9465,
+   "fin": "2027-01-01T04:59:00+00:00",
+   "slug": "will-nicols-maduro-be-the-leader-of-venezuela-end-of-2026",
+   "cote": "YES",
+   "prix": 0.957,
+   "mise": 50.27,
+   "p_ia": 0.99,
+   "categorie": "Sûr",
+   "raison": "Aucune source fiable indique un changement de président ; Maduro reste officiellement chef d'État jusqu'en 2026.",
+   "ouverture": "2026-12-10T09:42:39.280024+00:00"
   }
  ],
  "historique": [
@@ -3197,7 +3229,8 @@
    "p_yes": 0.185,
    "fin": "2026-12-09T23:59:00+00:00",
    "date": "2026-11-10T00:01:12.228322+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "3215008",
@@ -3206,7 +3239,8 @@
    "p_yes": 0.795,
    "fin": "2026-12-09T23:59:00+00:00",
    "date": "2026-11-10T01:01:18.813479+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 1.0
   },
   {
    "id": "6882874",
@@ -3235,7 +3269,8 @@
    "p_yes": 0.825,
    "fin": "2026-12-10T04:59:00+00:00",
    "date": "2026-11-10T05:01:22.637001+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 1.0
   },
   {
    "id": "6415332",
@@ -3254,7 +3289,8 @@
    "p_yes": 0.031,
    "fin": "2026-12-09T23:59:00+00:00",
    "date": "2026-11-10T09:53:35.071282+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "4664660",
@@ -3840,7 +3876,8 @@
    "p_yes": 0.9635,
    "fin": "2026-12-07T04:59:00+00:00",
    "date": "2026-12-03T18:13:18.353943+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 1.0
   },
   {
    "id": "3128768",
@@ -3985,7 +4022,8 @@
    "p_yes": 0.335,
    "fin": "2026-12-09T20:00:00+00:00",
    "date": "2026-12-09T05:50:28.095265+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 1.0
   },
   {
    "id": "678416",
@@ -4003,6 +4041,33 @@
    "p_yes": 0.895,
    "fin": "2026-12-31T00:00:00+00:00",
    "date": "2026-12-09T21:06:24.554341+00:00",
+   "recherche": true
+  },
+  {
+   "id": "6723714",
+   "question": "Will Abdul El-Sayed be TIME Person of the Year 2026?",
+   "p_ia": 0.07,
+   "p_yes": 0.13,
+   "fin": "2027-01-01T04:59:00+00:00",
+   "date": "2026-12-10T09:42:30.655379+00:00",
+   "recherche": true
+  },
+  {
+   "id": "1105744",
+   "question": "Will Nicolás Maduro be the leader of Venezuela end of 2026?",
+   "p_ia": 0.99,
+   "p_yes": 0.9465,
+   "fin": "2027-01-01T04:59:00+00:00",
+   "date": "2026-12-10T09:42:39.279844+00:00",
+   "recherche": true
+  },
+  {
+   "id": "3344896",
+   "question": "Will Grand Theft Auto VI win Game of the Year at the 2026 Game Awards?",
+   "p_ia": 0.97,
+   "p_yes": 0.968,
+   "fin": "2027-01-01T04:59:00+00:00",
+   "date": "2026-12-10T09:43:18.092938+00:00",
    "recherche": true
   }
  ]
