@@ -1,24 +1,8 @@
 {
  "version": 2,
  "debut": "2026-10-18T07:20:33.263693+00:00",
- "capital": 686.5149335151275,
+ "capital": 852.8182235361719,
  "positions": [
-  {
-   "id": "682705",
-   "event": "81557",
-   "question": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
-   "regles": "Legislative elections are schedule to be held in Israel on October 27, 2026. \n\nThis market will resolve to the next individual who is officially appointed and sworn in as Prime Minister of Israel following the 2026 parliamentary election. If an election is called early, this market will immediately resolve to the individual who is officially appointed and sworn in after that election.\n\nTo count for resolution, the individual must be formally sworn in. Any interim or caretaker Prime Minister will not count toward the resolution of this market.\n\nIf no such Prime Minister is sworn in by December 31, 2027, 11:59 PM ET, this market will resolve to “Other”.\n\nThe primary resolution source for this market will be official information from the Government of Israel; however, a consensus of credible reporting may also be used.",
-   "p_yes": 0.275,
-   "fin": "2026-10-28T03:59:00+00:00",
-   "slug": "will-benjamin-netanyahu-be-the-next-prime-minister-of-israel",
-   "cote": "NO",
-   "prix": 0.735,
-   "mise": 50.0,
-   "p_ia": 0.12,
-   "categorie": "Sûr",
-   "raison": "Les sondages d’octobre montrent l’opposition de Gadi Eisenkot en avance sur Likud, et les analystes prévoient que Netanyahu ne pourra pas former une majorité, rendant son accession au poste de Premier ministre très improbable.",
-   "ouverture": "2026-10-18T07:22:11.984958+00:00"
-  },
   {
    "id": "2757891",
    "event": "655483",
@@ -50,22 +34,6 @@
    "categorie": "Sûr",
    "raison": "Les sondages récents montrent le DPP en tête seulement dans quelques localités du sud et à Taoyuan, tandis que le KMT domine la plupart des grandes villes du nord et plusieurs comtés, et le DPP n’a remporté que 5 postes sur 22 en 2022 ; il est donc peu probable qu’il obtienne la majorité des 22 chefs locaux en 2026.",
    "ouverture": "2026-11-21T23:20:13.269437+00:00"
-  },
-  {
-   "id": "6935423",
-   "event": "1266253",
-   "question": "Next Israeli government formed by December 15, 2026?",
-   "regles": "This market will resolve to \"Yes\" if a new Government of Israel is officially sworn in by the specified date, 11:59 PM ET. Otherwise, this market will resolve to “No.”\n\nTo qualify, a newly formed government, headed by a Prime Minister and composed of appointed ministers must be sworn in before the Knesset within this market's timeframe.\n\nOnly a government formed as a result of the 2026 Knesset election or any subsequent election will qualify. Caretaker or transitional governments, including the outgoing government continuing to serve in a caretaker capacity, will not count.\n\nThe primary resolution source for this market will be official information from the Government of Israel or the Knesset; however, a consensus of credible reporting may also be used.",
-   "p_yes": 0.685,
-   "fin": "2026-12-16T04:59:00+00:00",
-   "slug": "next-israeli-government-formed-by-december-15-2026",
-   "cote": "YES",
-   "prix": 0.695,
-   "mise": 28.6,
-   "p_ia": 0.78,
-   "categorie": "Équilibré",
-   "raison": "Les négociations sont avancées, le mandat d’Eisenkot expire le 6 décembre et il vise déjà une investiture le 3 décembre, ce qui rend très probable une formation de gouvernement avant le 15 décembre.",
-   "ouverture": "2026-11-30T01:28:01.915786+00:00"
   },
   {
    "id": "7287077",
@@ -100,22 +68,6 @@
    "ouverture": "2026-12-03T18:12:52.463566+00:00"
   },
   {
-   "id": "6684992",
-   "event": "1314910",
-   "question": "Will FUT Win the PGL Major Singapore 2026?",
-   "regles": "This market will resolve according to the winner of the PGL Major Singapore 2026, currently scheduled for November 24, 2026 to December 13, 2026.\n\nIf this tournament is postponed after January 12, 2027, 11:59 PM ET, canceled, or a winner has not been declared within this timeframe, this market will resolve to \"Other.\"\n\nIf multiple teams are declared winner, this market will resolve in favor of the team whose listed team name comes first alphabetically.\n\nThe resolution source for this market will be HLTV (https://www.hltv.org/events/8302/pgl-major-singapore-2026); however, a consensus of credible reporting may also be used.",
-   "p_yes": 0.1475,
-   "fin": "2026-12-15T04:59:00+00:00",
-   "slug": "will-fut-win-the-pgl-major-singapore-2026-1793811600000",
-   "cote": "YES",
-   "prix": 0.158,
-   "mise": 10.23,
-   "p_ia": 0.35,
-   "categorie": "Outsider",
-   "raison": "FUT a déjà battu G2 et Spirit, mais devra affronter des équipes de haut niveau, donc probabilité modérée",
-   "ouverture": "2026-12-06T08:55:20.749178+00:00"
-  },
-  {
    "id": "678416",
    "event": "79831",
    "question": "Will Avengers: Doomsday be the top grossing movie of 2026?",
@@ -130,22 +82,6 @@
    "categorie": "Équilibré",
    "raison": "Avengers : Doomsday n’a que deux semaines avant la fin de l'année pour dépasser les ~964 M$ déjà accumulés par Spider‑Man : Brand New Day, ce qui est très improbable.",
    "ouverture": "2026-12-09T21:04:53.520780+00:00"
-  },
-  {
-   "id": "6723714",
-   "event": "528018",
-   "question": "Will Abdul El-Sayed be TIME Person of the Year 2026?",
-   "regles": "This market will resolve to “Yes” if the listed person, group, entity, or thing is TIME Person of the Year for 2026. Otherwise, this market will resolve to “No”.\n\nA listed option will be considered TIME Person of the Year if they/it are explicitly named as Person of the Year. \n\nAdditionally, the following rules apply:\n\nIf multiple people are explicitly named person of the year, both people will be considered TIME Person of the Year.\n\nIf the TIME Person of the Year is a concept, group or thing, a person may still be considered Person of the Year if they are also explicitly named person of the year, or if they are directly associated with the concept, group or thing named as person of the Year and are pictured on any official TIME cover announcing the Person of the Year. For example, in 2025 when TIME Person of the Year was “Architects of AI” the option for Sam Altman would have resolved to “Yes” as he was associated with the concept and is pictured on the Cover. However, if Sam Altman were Person of the Year, and ChatGPT was shown on the cover, this would not qualify for ChatGPT because ChatGPT is not a person.\n\nIf the TIME Person of the Year is a specific concept, group, entity, or thing (e.g. artificial intelligence), listed concepts or entities will be considered Person of the Year only if they are synonymous with the announced TIME Person of the Year. For example, if ChatGPT were Person of the Year, options for AI or LLMs would resolve to “No” because, while they are conce",
-   "p_yes": 0.13,
-   "fin": "2027-01-01T04:59:00+00:00",
-   "slug": "will-abdul-el-sayed-be-time-person-of-the-year-2026",
-   "cote": "NO",
-   "prix": 0.88,
-   "mise": 50.27,
-   "p_ia": 0.07,
-   "categorie": "Sûr",
-   "raison": "Les marchés montraient Zohran Mamdani à 82 % et Abdul El‑Sayed à 34 % avant l’annonce du 10 décembre, et les tendances historiques indiquent que le favori dominant remporte généralement le titre, rendant improbable qu'Abdul El‑Sayed soit nommé Person of the Year.",
-   "ouverture": "2026-12-10T09:42:30.655572+00:00"
   },
   {
    "id": "1105744",
@@ -1228,6 +1164,82 @@
    "resultat": 1.0,
    "pnl": 9.89,
    "cloture": "2026-12-09T21:04:44.410102+00:00"
+  },
+  {
+   "id": "682705",
+   "event": "81557",
+   "question": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
+   "regles": "Legislative elections are schedule to be held in Israel on October 27, 2026. \n\nThis market will resolve to the next individual who is officially appointed and sworn in as Prime Minister of Israel following the 2026 parliamentary election. If an election is called early, this market will immediately resolve to the individual who is officially appointed and sworn in after that election.\n\nTo count for resolution, the individual must be formally sworn in. Any interim or caretaker Prime Minister will not count toward the resolution of this market.\n\nIf no such Prime Minister is sworn in by December 31, 2027, 11:59 PM ET, this market will resolve to “Other”.\n\nThe primary resolution source for this market will be official information from the Government of Israel; however, a consensus of credible reporting may also be used.",
+   "p_yes": 0.275,
+   "fin": "2026-10-28T03:59:00+00:00",
+   "slug": "will-benjamin-netanyahu-be-the-next-prime-minister-of-israel",
+   "cote": "NO",
+   "prix": 0.735,
+   "mise": 50.0,
+   "p_ia": 0.12,
+   "categorie": "Sûr",
+   "raison": "Les sondages d’octobre montrent l’opposition de Gadi Eisenkot en avance sur Likud, et les analystes prévoient que Netanyahu ne pourra pas former une majorité, rendant son accession au poste de Premier ministre très improbable.",
+   "ouverture": "2026-10-18T07:22:11.984958+00:00",
+   "resultat": 0.0,
+   "pnl": 18.03,
+   "cloture": "2026-12-11T03:32:12.689173+00:00"
+  },
+  {
+   "id": "6935423",
+   "event": "1266253",
+   "question": "Next Israeli government formed by December 15, 2026?",
+   "regles": "This market will resolve to \"Yes\" if a new Government of Israel is officially sworn in by the specified date, 11:59 PM ET. Otherwise, this market will resolve to “No.”\n\nTo qualify, a newly formed government, headed by a Prime Minister and composed of appointed ministers must be sworn in before the Knesset within this market's timeframe.\n\nOnly a government formed as a result of the 2026 Knesset election or any subsequent election will qualify. Caretaker or transitional governments, including the outgoing government continuing to serve in a caretaker capacity, will not count.\n\nThe primary resolution source for this market will be official information from the Government of Israel or the Knesset; however, a consensus of credible reporting may also be used.",
+   "p_yes": 0.685,
+   "fin": "2026-12-16T04:59:00+00:00",
+   "slug": "next-israeli-government-formed-by-december-15-2026",
+   "cote": "YES",
+   "prix": 0.695,
+   "mise": 28.6,
+   "p_ia": 0.78,
+   "categorie": "Équilibré",
+   "raison": "Les négociations sont avancées, le mandat d’Eisenkot expire le 6 décembre et il vise déjà une investiture le 3 décembre, ce qui rend très probable une formation de gouvernement avant le 15 décembre.",
+   "ouverture": "2026-11-30T01:28:01.915786+00:00",
+   "resultat": 1.0,
+   "pnl": 12.55,
+   "cloture": "2026-12-11T03:32:12.849951+00:00"
+  },
+  {
+   "id": "6684992",
+   "event": "1314910",
+   "question": "Will FUT Win the PGL Major Singapore 2026?",
+   "regles": "This market will resolve according to the winner of the PGL Major Singapore 2026, currently scheduled for November 24, 2026 to December 13, 2026.\n\nIf this tournament is postponed after January 12, 2027, 11:59 PM ET, canceled, or a winner has not been declared within this timeframe, this market will resolve to \"Other.\"\n\nIf multiple teams are declared winner, this market will resolve in favor of the team whose listed team name comes first alphabetically.\n\nThe resolution source for this market will be HLTV (https://www.hltv.org/events/8302/pgl-major-singapore-2026); however, a consensus of credible reporting may also be used.",
+   "p_yes": 0.1475,
+   "fin": "2026-12-15T04:59:00+00:00",
+   "slug": "will-fut-win-the-pgl-major-singapore-2026-1793811600000",
+   "cote": "YES",
+   "prix": 0.158,
+   "mise": 10.23,
+   "p_ia": 0.35,
+   "categorie": "Outsider",
+   "raison": "FUT a déjà battu G2 et Spirit, mais devra affronter des équipes de haut niveau, donc probabilité modérée",
+   "ouverture": "2026-12-06T08:55:20.749178+00:00",
+   "resultat": 0.0,
+   "pnl": -10.23,
+   "cloture": "2026-12-11T03:32:12.924411+00:00"
+  },
+  {
+   "id": "6723714",
+   "event": "528018",
+   "question": "Will Abdul El-Sayed be TIME Person of the Year 2026?",
+   "regles": "This market will resolve to “Yes” if the listed person, group, entity, or thing is TIME Person of the Year for 2026. Otherwise, this market will resolve to “No”.\n\nA listed option will be considered TIME Person of the Year if they/it are explicitly named as Person of the Year. \n\nAdditionally, the following rules apply:\n\nIf multiple people are explicitly named person of the year, both people will be considered TIME Person of the Year.\n\nIf the TIME Person of the Year is a concept, group or thing, a person may still be considered Person of the Year if they are also explicitly named person of the year, or if they are directly associated with the concept, group or thing named as person of the Year and are pictured on any official TIME cover announcing the Person of the Year. For example, in 2025 when TIME Person of the Year was “Architects of AI” the option for Sam Altman would have resolved to “Yes” as he was associated with the concept and is pictured on the Cover. However, if Sam Altman were Person of the Year, and ChatGPT was shown on the cover, this would not qualify for ChatGPT because ChatGPT is not a person.\n\nIf the TIME Person of the Year is a specific concept, group, entity, or thing (e.g. artificial intelligence), listed concepts or entities will be considered Person of the Year only if they are synonymous with the announced TIME Person of the Year. For example, if ChatGPT were Person of the Year, options for AI or LLMs would resolve to “No” because, while they are conce",
+   "p_yes": 0.13,
+   "fin": "2027-01-01T04:59:00+00:00",
+   "slug": "will-abdul-el-sayed-be-time-person-of-the-year-2026",
+   "cote": "NO",
+   "prix": 0.88,
+   "mise": 50.27,
+   "p_ia": 0.07,
+   "categorie": "Sûr",
+   "raison": "Les marchés montraient Zohran Mamdani à 82 % et Abdul El‑Sayed à 34 % avant l’annonce du 10 décembre, et les tendances historiques indiquent que le favori dominant remporte généralement le titre, rendant improbable qu'Abdul El‑Sayed soit nommé Person of the Year.",
+   "ouverture": "2026-12-10T09:42:30.655572+00:00",
+   "resultat": 0.0,
+   "pnl": 6.85,
+   "cloture": "2026-12-11T03:32:12.969773+00:00"
   }
  ],
  "predictions": [
@@ -1238,7 +1250,8 @@
    "p_yes": 0.275,
    "fin": "2026-10-28T03:59:00+00:00",
    "date": "2026-10-18T07:22:11.984795+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "4641065",
@@ -1367,7 +1380,8 @@
    "p_yes": 0.145,
    "fin": "2026-10-28T03:59:00+00:00",
    "date": "2026-10-18T16:01:25.821403+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "2589813",
@@ -1446,7 +1460,8 @@
    "p_yes": 0.4595,
    "fin": "2026-10-28T03:59:00+00:00",
    "date": "2026-10-19T00:03:18.639543+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 1.0
   },
   {
    "id": "3128888",
@@ -1755,7 +1770,8 @@
    "p_yes": 0.033,
    "fin": "2026-10-28T03:59:00+00:00",
    "date": "2026-10-20T07:02:14.261835+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "2243896",
@@ -4068,6 +4084,24 @@
    "p_yes": 0.968,
    "fin": "2027-01-01T04:59:00+00:00",
    "date": "2026-12-10T09:43:18.092938+00:00",
+   "recherche": true
+  },
+  {
+   "id": "7581389",
+   "question": "Will FC Barcelona win on 2026-12-12?",
+   "p_ia": 0.88,
+   "p_yes": 0.885,
+   "fin": "2026-12-12T17:30:00+00:00",
+   "date": "2026-12-11T03:32:25.868117+00:00",
+   "recherche": true
+  },
+  {
+   "id": "6831497",
+   "question": "US x Iran Effective Ceasefire by December 31?",
+   "p_ia": 0.22,
+   "p_yes": 0.9375,
+   "fin": "2026-12-31T20:29:00+00:00",
+   "date": "2026-12-11T03:32:57.348377+00:00",
    "recherche": true
   }
  ]
