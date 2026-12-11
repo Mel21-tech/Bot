@@ -4103,6 +4103,15 @@
    "fin": "2026-12-31T20:29:00+00:00",
    "date": "2026-12-11T03:32:57.348377+00:00",
    "recherche": true
+  },
+  {
+   "id": "2243897",
+   "question": "Russia x Ukraine ceasefire agreement by December 31, 2026?",
+   "p_ia": 0.05,
+   "p_yes": 0.964,
+   "fin": "2027-01-01T04:59:00+00:00",
+   "date": "2026-12-11T20:56:49.884448+00:00",
+   "recherche": true
   }
  ]
 }
