@@ -1,13 +1,13 @@
 # 📊 Rapport du bot (argent FICTIF)
-_Version 2 · départ le 18/10/2026 · mis à jour le 12/12/2026 11:11 UTC_
+_Version 2 · départ le 18/10/2026 · mis à jour le 13/12/2026 02:58 UTC_
 
 ## 💰 Résumé
 
 | | |
 |---|---|
 | **Capital total** | **1032.64 $** (+3.3 %) |
-| Disponible | 852.82 $ |
-| Engagé | 179.82 $ sur 6 positions |
+| Disponible | 821.84 $ |
+| Engagé | 210.80 $ sur 7 positions |
 | Trades clôturés | 60 · gagnés 33 (55 %) |
 | Gains/pertes réalisés | +32.63 $ |
 
@@ -16,14 +16,14 @@ _Version 2 · départ le 18/10/2026 · mis à jour le 12/12/2026 11:11 UTC_
 | Catégorie | Clôturés | Gagnés | Misé | Gain/perte | ROI | En cours |
 |---|---|---|---|---|---|---|
 | 🛡️ Sûr | 23 | 22 (96 %) | 1123.37 $ | +181.20 $ | +16.1 % | 2 (100 $) |
-| ⚖️ Équilibré | 17 | 8 (47 %) | 454.10 $ | -14.15 $ | -3.1 % | 2 (60 $) |
+| ⚖️ Équilibré | 17 | 8 (47 %) | 454.10 $ | -14.15 $ | -3.1 % | 3 (91 $) |
 | 🎲 Outsider | 20 | 3 (15 %) | 260.72 $ | -134.42 $ | -51.6 % | 2 (20 $) |
 
 _🛡️ Sûr = on achète le favori (prix ≥ 0,70), mise max 5 % du capital · ⚖️ Équilibré = 0,35 à 0,70, mise max 3 % · 🎲 Outsider = prix < 0,35, rapporte gros mais gagne rarement, mise 0,5 à 1 % (et 20 % du capital au total)._
 
 ## 🧠 L'IA bat-elle le marché ?
 
-Prédictions résolues : **251** · Score Brier IA **0.2610** vs marché **0.1359** (plus bas = meilleur)
+Prédictions résolues : **252** · Score Brier IA **0.2600** vs marché **0.1354** (plus bas = meilleur)
 
 ❌ Le marché est plus précis que l'IA. Pas d'edge pour l'instant.
 
@@ -36,11 +36,12 @@ Prédictions résolues : **251** · Score Brier IA **0.2610** vs marché **0.135
 | Will the Democratic Progressive Party (DPP) win the most head of local | 29/11 | NO | 0.78 | 49.58 $ | +14.23 $ | 15% | 23% |
 | Will Nicolás Maduro be the leader of Venezuela end of 2026? | 01/01 | YES | 0.96 | 50.27 $ | +2.26 $ | 99% | 95% |
 
-### ⚖️ Équilibré (2)
+### ⚖️ Équilibré (3)
 
 | Marché | Fin | Pari | Prix | Mise | Gain si ✅ | IA (YES) | Marché (YES) |
 |---|---|---|---|---|---|---|---|
 | Will Aleksandar Vučić be the next Prime Minister of Serbia? | 25/10 | YES | 0.67 | 30.11 $ | +14.70 $ | 78% | 66% |
+| Will Natus Vincere Win the PGL Major Singapore 2026? | 15/12 | NO | 0.61 | 30.98 $ | +19.39 $ | 23% | 40% |
 | Will Avengers: Doomsday be the top grossing movie of 2026? | 08/01 | NO | 0.67 | 30.16 $ | +14.59 $ | 4% | 34% |
 
 ### 🎲 Outsider (2)
