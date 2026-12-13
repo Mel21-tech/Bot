@@ -1,29 +1,29 @@
 # 📊 Rapport du bot (argent FICTIF)
-_Version 2 · départ le 18/10/2026 · mis à jour le 13/12/2026 02:58 UTC_
+_Version 2 · départ le 18/10/2026 · mis à jour le 13/12/2026 17:49 UTC_
 
 ## 💰 Résumé
 
 | | |
 |---|---|
-| **Capital total** | **1032.64 $** (+3.3 %) |
-| Disponible | 821.84 $ |
-| Engagé | 210.80 $ sur 7 positions |
-| Trades clôturés | 60 · gagnés 33 (55 %) |
-| Gains/pertes réalisés | +32.63 $ |
+| **Capital total** | **1052.03 $** (+5.2 %) |
+| Disponible | 872.21 $ |
+| Engagé | 179.82 $ sur 6 positions |
+| Trades clôturés | 61 · gagnés 34 (56 %) |
+| Gains/pertes réalisés | +52.02 $ |
 
 ## 📈 Rentabilité par catégorie
 
 | Catégorie | Clôturés | Gagnés | Misé | Gain/perte | ROI | En cours |
 |---|---|---|---|---|---|---|
 | 🛡️ Sûr | 23 | 22 (96 %) | 1123.37 $ | +181.20 $ | +16.1 % | 2 (100 $) |
-| ⚖️ Équilibré | 17 | 8 (47 %) | 454.10 $ | -14.15 $ | -3.1 % | 3 (91 $) |
+| ⚖️ Équilibré | 18 | 9 (50 %) | 485.08 $ | +5.24 $ | +1.1 % | 2 (60 $) |
 | 🎲 Outsider | 20 | 3 (15 %) | 260.72 $ | -134.42 $ | -51.6 % | 2 (20 $) |
 
 _🛡️ Sûr = on achète le favori (prix ≥ 0,70), mise max 5 % du capital · ⚖️ Équilibré = 0,35 à 0,70, mise max 3 % · 🎲 Outsider = prix < 0,35, rapporte gros mais gagne rarement, mise 0,5 à 1 % (et 20 % du capital au total)._
 
 ## 🧠 L'IA bat-elle le marché ?
 
-Prédictions résolues : **252** · Score Brier IA **0.2600** vs marché **0.1354** (plus bas = meilleur)
+Prédictions résolues : **253** · Score Brier IA **0.2594** vs marché **0.1352** (plus bas = meilleur)
 
 ❌ Le marché est plus précis que l'IA. Pas d'edge pour l'instant.
 
@@ -36,12 +36,11 @@ Prédictions résolues : **252** · Score Brier IA **0.2600** vs marché **0.135
 | Will the Democratic Progressive Party (DPP) win the most head of local | 29/11 | NO | 0.78 | 49.58 $ | +14.23 $ | 15% | 23% |
 | Will Nicolás Maduro be the leader of Venezuela end of 2026? | 01/01 | YES | 0.96 | 50.27 $ | +2.26 $ | 99% | 95% |
 
-### ⚖️ Équilibré (3)
+### ⚖️ Équilibré (2)
 
 | Marché | Fin | Pari | Prix | Mise | Gain si ✅ | IA (YES) | Marché (YES) |
 |---|---|---|---|---|---|---|---|
 | Will Aleksandar Vučić be the next Prime Minister of Serbia? | 25/10 | YES | 0.67 | 30.11 $ | +14.70 $ | 78% | 66% |
-| Will Natus Vincere Win the PGL Major Singapore 2026? | 15/12 | NO | 0.61 | 30.98 $ | +19.39 $ | 23% | 40% |
 | Will Avengers: Doomsday be the top grossing movie of 2026? | 08/01 | NO | 0.67 | 30.16 $ | +14.59 $ | 4% | 34% |
 
 ### 🎲 Outsider (2)
@@ -55,6 +54,7 @@ Prédictions résolues : **252** · Score Brier IA **0.2600** vs marché **0.135
 
 | | Marché | Cat. | Pari | Mise | Gain/perte |
 |---|---|---|---|---|---|
+| ✅ | Will Natus Vincere Win the PGL Major Singapore 2026? | ⚖️ | NO | 30.98 $ | +19.39 $ |
 | ✅ | Will Abdul El-Sayed be TIME Person of the Year 2026? | 🛡️ | NO | 50.27 $ | +6.85 $ |
 | ❌ | Will FUT Win the PGL Major Singapore 2026? | 🎲 | YES | 10.23 $ | -10.23 $ |
 | ✅ | Next Israeli government formed by December 15, 2026? | ⚖️ | YES | 28.60 $ | +12.55 $ |
@@ -69,4 +69,3 @@ Prédictions résolues : **252** · Score Brier IA **0.2600** vs marché **0.135
 | ❌ | Marco Rubio out as Secretary of State by November 30, 2026? | 🎲 | YES | 9.92 $ | -9.92 $ |
 | ❌ | Howard Lutnick out as Secretary of Commerce by November 30? | 🎲 | YES | 10.34 $ | -10.34 $ |
 | ✅ | Russia x Ukraine energy ceasefire agreement by November 30, 2026? | 🛡️ | NO | 51.18 $ | +9.39 $ |
-| ✅ | Will Anthropic have the best AI model at the end of November 2026? | 🛡️ | NO | 50.07 $ | +12.52 $ |
