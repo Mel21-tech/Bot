@@ -1,13 +1,13 @@
 # 📊 Rapport du bot (argent FICTIF)
-_Version 2 · départ le 18/10/2026 · mis à jour le 13/12/2026 17:49 UTC_
+_Version 2 · départ le 18/10/2026 · mis à jour le 14/12/2026 07:58 UTC_
 
 ## 💰 Résumé
 
 | | |
 |---|---|
 | **Capital total** | **1052.03 $** (+5.2 %) |
-| Disponible | 872.21 $ |
-| Engagé | 179.82 $ sur 6 positions |
+| Disponible | 819.61 $ |
+| Engagé | 232.42 $ sur 7 positions |
 | Trades clôturés | 61 · gagnés 34 (56 %) |
 | Gains/pertes réalisés | +52.02 $ |
 
@@ -15,7 +15,7 @@ _Version 2 · départ le 18/10/2026 · mis à jour le 13/12/2026 17:49 UTC_
 
 | Catégorie | Clôturés | Gagnés | Misé | Gain/perte | ROI | En cours |
 |---|---|---|---|---|---|---|
-| 🛡️ Sûr | 23 | 22 (96 %) | 1123.37 $ | +181.20 $ | +16.1 % | 2 (100 $) |
+| 🛡️ Sûr | 23 | 22 (96 %) | 1123.37 $ | +181.20 $ | +16.1 % | 3 (152 $) |
 | ⚖️ Équilibré | 18 | 9 (50 %) | 485.08 $ | +5.24 $ | +1.1 % | 2 (60 $) |
 | 🎲 Outsider | 20 | 3 (15 %) | 260.72 $ | -134.42 $ | -51.6 % | 2 (20 $) |
 
@@ -29,11 +29,12 @@ Prédictions résolues : **253** · Score Brier IA **0.2594** vs marché **0.135
 
 ## 📂 Positions ouvertes
 
-### 🛡️ Sûr (2)
+### 🛡️ Sûr (3)
 
 | Marché | Fin | Pari | Prix | Mise | Gain si ✅ | IA (YES) | Marché (YES) |
 |---|---|---|---|---|---|---|---|
 | Will the Democratic Progressive Party (DPP) win the most head of local | 29/11 | NO | 0.78 | 49.58 $ | +14.23 $ | 15% | 23% |
+| US x Iran effective ceasefire continues through December 15, 2026? | 16/12 | YES | 0.78 | 52.60 $ | +15.27 $ | 82% | 76% |
 | Will Nicolás Maduro be the leader of Venezuela end of 2026? | 01/01 | YES | 0.96 | 50.27 $ | +2.26 $ | 99% | 95% |
 
 ### ⚖️ Équilibré (2)
