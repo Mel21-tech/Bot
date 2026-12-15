@@ -1,7 +1,7 @@
 {
  "version": 2,
  "debut": "2026-10-18T07:20:33.263693+00:00",
- "capital": 819.6122072760093,
+ "capital": 883.4217310855331,
  "positions": [
   {
    "id": "2757891",
@@ -18,22 +18,6 @@
    "categorie": "Équilibré",
    "raison": "Les sondages récents de 2026 montrent le parti de Vučić (SNS) menant avec 44‑48 % des voix, suffisantes pour former une coalition majoritaire et permettre à Vučić d’être nommé Premier avant le 30 juin 2028.",
    "ouverture": "2026-10-21T22:01:14.075248+00:00"
-  },
-  {
-   "id": "814613",
-   "event": "96786",
-   "question": "Will the Democratic Progressive Party (DPP) win the most head of local government elections in the 2026 Taiwan local elections?",
-   "regles": "Taiwanese local elections are scheduled to be held on November 28, 2026. \n\nThis market will resolve according to the party whose official candidates win the most head of local government (mayor or magistrate) elections for Taiwan’s major special municipalities, counties, and cities during these elections.\n\nA candidate will be considered an official candidate of a party if they are officially nominated by that party and are registered for the relevant election in affiliation with that party. Independent candidates will not count for any party.\n\nTaiwan’s local governments include the following cities, special municipalities, and counties:\n\nCities/special municipalities (mayoral elections): Taipei City, New Taipei City, Taoyuan City, Taichung City, Tainan City, Kaohsiung City, Keelung City, Hsinchu City, Chiayi City\n\nCounties (magistrate elections): Yilan County, Hsinchu County, Miaoli County, Changhua County, Nantou County, Yunlin County, Chiayi County, Pingtung County, Taitung County, Hualien County, Penghu County, Lienchiang County, Kinmen County\n\nOnly elections for the listed cities, special municipalities or counties will be counted for this market. A party will have won as soon as it becomes mathematically impossible for any other party to equal or surpass its number of wins in these elections.\n\nIn the case of a tie between two or more parties for the greatest number of relevant head of local government elections won, this market will resolve in favor of the party whose En",
-   "p_yes": 0.233,
-   "fin": "2026-11-29T04:59:00+00:00",
-   "slug": "will-the-democratic-progressive-party-dpp-win-the-most-head-of-local-government-elections-in-the-2026-taiwan-local-elections",
-   "cote": "NO",
-   "prix": 0.777,
-   "mise": 49.58,
-   "p_ia": 0.15,
-   "categorie": "Sûr",
-   "raison": "Les sondages récents montrent le DPP en tête seulement dans quelques localités du sud et à Taoyuan, tandis que le KMT domine la plupart des grandes villes du nord et plusieurs comtés, et le DPP n’a remporté que 5 postes sur 22 en 2022 ; il est donc peu probable qu’il obtienne la majorité des 22 chefs locaux en 2026.",
-   "ouverture": "2026-11-21T23:20:13.269437+00:00"
   },
   {
    "id": "7287077",
@@ -1275,6 +1259,25 @@
    "resultat": 0.0,
    "pnl": 19.39,
    "cloture": "2026-12-13T17:49:09.675770+00:00"
+  },
+  {
+   "id": "814613",
+   "event": "96786",
+   "question": "Will the Democratic Progressive Party (DPP) win the most head of local government elections in the 2026 Taiwan local elections?",
+   "regles": "Taiwanese local elections are scheduled to be held on November 28, 2026. \n\nThis market will resolve according to the party whose official candidates win the most head of local government (mayor or magistrate) elections for Taiwan’s major special municipalities, counties, and cities during these elections.\n\nA candidate will be considered an official candidate of a party if they are officially nominated by that party and are registered for the relevant election in affiliation with that party. Independent candidates will not count for any party.\n\nTaiwan’s local governments include the following cities, special municipalities, and counties:\n\nCities/special municipalities (mayoral elections): Taipei City, New Taipei City, Taoyuan City, Taichung City, Tainan City, Kaohsiung City, Keelung City, Hsinchu City, Chiayi City\n\nCounties (magistrate elections): Yilan County, Hsinchu County, Miaoli County, Changhua County, Nantou County, Yunlin County, Chiayi County, Pingtung County, Taitung County, Hualien County, Penghu County, Lienchiang County, Kinmen County\n\nOnly elections for the listed cities, special municipalities or counties will be counted for this market. A party will have won as soon as it becomes mathematically impossible for any other party to equal or surpass its number of wins in these elections.\n\nIn the case of a tie between two or more parties for the greatest number of relevant head of local government elections won, this market will resolve in favor of the party whose En",
+   "p_yes": 0.233,
+   "fin": "2026-11-29T04:59:00+00:00",
+   "slug": "will-the-democratic-progressive-party-dpp-win-the-most-head-of-local-government-elections-in-the-2026-taiwan-local-elections",
+   "cote": "NO",
+   "prix": 0.777,
+   "mise": 49.58,
+   "p_ia": 0.15,
+   "categorie": "Sûr",
+   "raison": "Les sondages récents montrent le DPP en tête seulement dans quelques localités du sud et à Taoyuan, tandis que le KMT domine la plupart des grandes villes du nord et plusieurs comtés, et le DPP n’a remporté que 5 postes sur 22 en 2022 ; il est donc peu probable qu’il obtienne la majorité des 22 chefs locaux en 2026.",
+   "ouverture": "2026-11-21T23:20:13.269437+00:00",
+   "resultat": 0.0,
+   "pnl": 14.23,
+   "cloture": "2026-12-15T05:12:52.956166+00:00"
   }
  ],
  "predictions": [
@@ -3629,7 +3632,8 @@
    "p_yes": 0.233,
    "fin": "2026-11-29T04:59:00+00:00",
    "date": "2026-11-21T23:20:13.269275+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "6896266",
@@ -3658,7 +3662,8 @@
    "p_yes": 0.155,
    "fin": "2026-12-15T04:59:00+00:00",
    "date": "2026-11-23T02:47:42.986580+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 1.0
   },
   {
    "id": "7158208",
@@ -3797,7 +3802,8 @@
    "p_yes": 0.93,
    "fin": "2026-11-29T04:59:00+00:00",
    "date": "2026-11-28T11:51:15.662808+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 1.0
   },
   {
    "id": "7353144",
@@ -3992,7 +3998,8 @@
    "p_yes": 0.1475,
    "fin": "2026-12-15T04:59:00+00:00",
    "date": "2026-12-06T08:55:20.749031+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "1163699",
@@ -4037,7 +4044,8 @@
    "p_yes": 0.345,
    "fin": "2026-12-15T04:59:00+00:00",
    "date": "2026-12-07T22:54:59.415977+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "7324450",
@@ -4157,7 +4165,8 @@
    "p_yes": 0.0645,
    "fin": "2026-12-15T04:59:00+00:00",
    "date": "2026-12-12T11:10:59.584186+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "7393476",
@@ -4184,7 +4193,8 @@
    "p_yes": 0.395,
    "fin": "2026-12-15T04:59:00+00:00",
    "date": "2026-12-13T02:58:04.354929+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "2264328",
@@ -4211,6 +4221,33 @@
    "p_yes": 0.765,
    "fin": "2026-12-16T04:59:00+00:00",
    "date": "2026-12-14T07:57:56.831257+00:00",
+   "recherche": true
+  },
+  {
+   "id": "7373971",
+   "question": "Russia x Ukraine prisoner exchange by December 15, 2026?",
+   "p_ia": 0.35,
+   "p_yes": 0.937,
+   "fin": "2026-12-16T04:59:00+00:00",
+   "date": "2026-12-15T05:13:11.749289+00:00",
+   "recherche": true
+  },
+  {
+   "id": "7612997",
+   "question": "Will FC Barcelona win on 2026-12-15?",
+   "p_ia": 0.84,
+   "p_yes": 0.875,
+   "fin": "2026-12-15T20:00:00+00:00",
+   "date": "2026-12-15T05:13:30.728434+00:00",
+   "recherche": true
+  },
+  {
+   "id": "7373957",
+   "question": "Russia x Ukraine major prisoner exchange by December 15, 2026?",
+   "p_ia": 0.05,
+   "p_yes": 0.345,
+   "fin": "2026-12-16T04:59:00+00:00",
+   "date": "2026-12-15T05:14:10.292735+00:00",
    "recherche": true
   }
  ]
