@@ -4309,6 +4309,15 @@
    "fin": "2027-01-01T04:59:00+00:00",
    "date": "2026-12-16T12:31:55.019641+00:00",
    "recherche": true
+  },
+  {
+   "id": "2431414",
+   "question": "Will OpenAI have the best AI model at the end of December 2026?",
+   "p_ia": 0.94,
+   "p_yes": 0.634,
+   "fin": "2027-01-01T04:59:00+00:00",
+   "date": "2026-12-16T21:46:09.324620+00:00",
+   "recherche": true
   }
  ]
 }
