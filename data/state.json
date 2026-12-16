@@ -1,7 +1,7 @@
 {
  "version": 2,
  "debut": "2026-10-18T07:20:33.263693+00:00",
- "capital": 883.4217310855331,
+ "capital": 832.3817310855331,
  "positions": [
   {
    "id": "2757891",
@@ -98,6 +98,22 @@
    "categorie": "Sûr",
    "raison": "Le pause de frappes US sur l'Iran tient depuis le 7 décembre et les déclarations récentes de Washington indiquent aucune intention d'attaquer, rendant une reprise avant le 15 décembre peu probable.",
    "ouverture": "2026-12-14T07:57:56.831579+00:00"
+  },
+  {
+   "id": "5727014",
+   "event": "1193553",
+   "question": "Bank of England increases interest rates by 25 bps after December 2026 meeting?",
+   "regles": "This market will resolve according to the change in basis points in the Bank Rate resulting from the December 2026 meeting of the Bank of England’s Monetary Policy Committee, relative to the level it was prior to this meeting.\n\nThe resolution source will be official information from the Bank of England, including the statement or release from its December 2026 Monetary Policy Committee meeting, scheduled for December 17, 2026, as listed on the official Bank of England calendar (https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates). This market may resolve as soon as the statement or release of the Bank of England's December 2026 Monetary Policy Committee meeting with relevant data is issued.\n\nIf the specified rate is defined by an upper and lower bound, the relevant change will be the change to the upper bound.\n\nIf the specified rate is changed to a level not expressed in the displayed options, the change will be rounded according to the following guidelines. Increases or decreases of less than 25 bps will be rounded to 25 bps (e.g. an increase or decrease of 10 bps would be considered to be an increase or decrease of 25 bps). Increases or decreases of greater than 25 bps will be rounded to the nearest 25 bps and will be rounded away from 0 in cases of equidistance (e.g., an increase or decrease of 37.5 bps would be considered to be an increase or decrease of 50 bps). Displayed options of “Increase” or “Decrease” will include policy rate increases or decreases o",
+   "p_yes": 0.755,
+   "fin": "2026-12-17T23:59:00+00:00",
+   "slug": "bank-of-england-increases-interest-rates-by-25-bps-after-december-2026-meeting",
+   "cote": "YES",
+   "prix": 0.765,
+   "mise": 51.04,
+   "p_ia": 0.81,
+   "categorie": "Sûr",
+   "raison": "Les sondages Reuters et les prévisions d'Investing.com montrent plus de 75 % de chances d'une hausse de 25 bps, l'inflation restant au‑dessus de l'objectif, ce qui rend une hausse très probable.",
+   "ouverture": "2026-12-16T12:31:11.209041+00:00"
   }
  ],
  "historique": [
@@ -3604,7 +3620,8 @@
    "p_yes": 0.725,
    "fin": "2026-12-16T04:59:00+00:00",
    "date": "2026-11-17T14:27:58.166454+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 1.0
   },
   {
    "id": "7101623",
@@ -3833,7 +3850,8 @@
    "p_yes": 0.685,
    "fin": "2026-12-16T04:59:00+00:00",
    "date": "2026-11-30T01:28:01.915526+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 1.0
   },
   {
    "id": "7294261",
@@ -4233,7 +4251,8 @@
    "p_yes": 0.937,
    "fin": "2026-12-16T04:59:00+00:00",
    "date": "2026-12-15T05:13:11.749289+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 1.0
   },
   {
    "id": "7612997",
@@ -4252,7 +4271,8 @@
    "p_yes": 0.345,
    "fin": "2026-12-16T04:59:00+00:00",
    "date": "2026-12-15T05:14:10.292735+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 1.0
   },
   {
    "id": "7766409",
@@ -4270,6 +4290,24 @@
    "p_yes": 0.045,
    "fin": "2027-01-01T04:59:00+00:00",
    "date": "2026-12-16T01:15:57.902316+00:00",
+   "recherche": true
+  },
+  {
+   "id": "5727014",
+   "question": "Bank of England increases interest rates by 25 bps after December 2026 meeting?",
+   "p_ia": 0.81,
+   "p_yes": 0.755,
+   "fin": "2026-12-17T23:59:00+00:00",
+   "date": "2026-12-16T12:31:11.208840+00:00",
+   "recherche": true
+  },
+  {
+   "id": "6999516",
+   "question": "Will 4 Jensen Huang affairs be reported by December 31?",
+   "p_ia": 0.97,
+   "p_yes": 0.285,
+   "fin": "2027-01-01T04:59:00+00:00",
+   "date": "2026-12-16T12:31:55.019641+00:00",
    "recherche": true
   }
  ]
