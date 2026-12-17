@@ -1,13 +1,13 @@
 # 📊 Rapport du bot (argent FICTIF)
-_Version 2 · départ le 18/10/2026 · mis à jour le 17/12/2026 02:28 UTC_
+_Version 2 · départ le 18/10/2026 · mis à jour le 17/12/2026 09:55 UTC_
 
 ## 💰 Résumé
 
 | | |
 |---|---|
 | **Capital total** | **1066.26 $** (+6.6 %) |
-| Disponible | 821.72 $ |
-| Engagé | 244.54 $ sur 8 positions |
+| Disponible | 768.41 $ |
+| Engagé | 297.85 $ sur 9 positions |
 | Trades clôturés | 62 · gagnés 35 (56 %) |
 | Gains/pertes réalisés | +66.25 $ |
 
@@ -15,7 +15,7 @@ _Version 2 · départ le 18/10/2026 · mis à jour le 17/12/2026 02:28 UTC_
 
 | Catégorie | Clôturés | Gagnés | Misé | Gain/perte | ROI | En cours |
 |---|---|---|---|---|---|---|
-| 🛡️ Sûr | 24 | 23 (96 %) | 1172.95 $ | +195.43 $ | +16.7 % | 3 (154 $) |
+| 🛡️ Sûr | 24 | 23 (96 %) | 1172.95 $ | +195.43 $ | +16.7 % | 4 (207 $) |
 | ⚖️ Équilibré | 18 | 9 (50 %) | 485.08 $ | +5.24 $ | +1.1 % | 2 (60 $) |
 | 🎲 Outsider | 20 | 3 (15 %) | 260.72 $ | -134.42 $ | -51.6 % | 3 (30 $) |
 
@@ -23,18 +23,19 @@ _🛡️ Sûr = on achète le favori (prix ≥ 0,70), mise max 5 % du capital ·
 
 ## 🧠 L'IA bat-elle le marché ?
 
-Prédictions résolues : **268** · Score Brier IA **0.2595** vs marché **0.1360** (plus bas = meilleur)
+Prédictions résolues : **269** · Score Brier IA **0.2599** vs marché **0.1370** (plus bas = meilleur)
 
 ❌ Le marché est plus précis que l'IA. Pas d'edge pour l'instant.
 
 ## 📂 Positions ouvertes
 
-### 🛡️ Sûr (3)
+### 🛡️ Sûr (4)
 
 | Marché | Fin | Pari | Prix | Mise | Gain si ✅ | IA (YES) | Marché (YES) |
 |---|---|---|---|---|---|---|---|
 | US x Iran effective ceasefire continues through December 15, 2026? | 16/12 | YES | 0.78 | 52.60 $ | +15.27 $ | 82% | 76% |
 | Bank of England increases interest rates by 25 bps after December 2026 | 17/12 | YES | 0.77 | 51.04 $ | +15.68 $ | 81% | 76% |
+| Will Loki die in Avengers: Doomsday? | 19/12 | YES | 0.72 | 53.31 $ | +20.73 $ | 99% | 71% |
 | Will Nicolás Maduro be the leader of Venezuela end of 2026? | 01/01 | YES | 0.96 | 50.27 $ | +2.26 $ | 99% | 95% |
 
 ### ⚖️ Équilibré (2)

@@ -1,7 +1,7 @@
 {
  "version": 2,
  "debut": "2026-10-18T07:20:33.263693+00:00",
- "capital": 821.7217310855332,
+ "capital": 768.4117310855331,
  "positions": [
   {
    "id": "2757891",
@@ -130,6 +130,22 @@
    "categorie": "Outsider",
    "raison": "Après avoir quitté son poste de czar en mars 2026, Sacks reste co‑président d'un conseil consultatif, et aucune annonce récente ne prévoit son départ complet avant la fin de l'année, rendant la probabilité d'une sortie supplémentaire avant le 31 / 12 / 2026 relativement faible.",
    "ouverture": "2026-12-17T02:28:30.933640+00:00"
+  },
+  {
+   "id": "2772252",
+   "event": "659673",
+   "question": "Will Loki die in Avengers: Doomsday?",
+   "regles": "Avengers: Doomsday is scheduled to premiere on December 18, 2026.\n\nThis market will resolve to “Yes” if the specified character dies during \"Avengers: Doomsday\". Otherwise, this market will resolve to “No”.\n\nA qualifying death must show the specified character dead on screen, or otherwise that character’s death must clearly be stated to have occurred, even if offscreen (e.g., characters confirm their death in conversation, the funeral of a character occurs, etc.). \n\nIf a death is reversed through a revival, resurrection, or reanimation that occurs after the character has died, that death will still qualify. Deaths occurring in any timeline or dimension depicted in \"Avengers: Doomsday\" will count toward resolution.\n\nFlashback scenes showing a character alive before their death, as well as dream sequences, hallucinations, or visions of dead characters, will not affect resolution. Characters who are confirmed dead before \"Avengers: Doomsday\" begins during the film will not count toward this market’s resolution..\n\nIf a character’s fate is deliberately left ambiguous, it will not qualify toward the resolution of this market. Only deaths confirmed by the end of \"Avengers: Doomsday\" will qualify.\n\nOnly events depicted in the official \"Avengers: Doomsday\" film will count toward resolution. Post-credits scenes count if they are part of the official film, but supplementary materials such as podcasts, comics, books, or other media do not count unless they are explicitly referenced withi",
+   "p_yes": 0.71,
+   "fin": "2026-12-19T04:59:00+00:00",
+   "slug": "will-loki-die-in-avengers-doomsday-20260701214259193",
+   "cote": "YES",
+   "prix": 0.72,
+   "mise": 53.31,
+   "p_ia": 0.99,
+   "categorie": "Sûr",
+   "raison": "Plusieurs sources fiables (9to5Marvel, GameRant, etc.) confirment que Loki meurt dans Avengers: Doomsday, même si la scène est off‑screen.",
+   "ouverture": "2026-12-17T09:55:04.258943+00:00"
   }
  ],
  "historique": [
@@ -4212,7 +4228,8 @@
    "p_yes": 0.6215,
    "fin": "2026-12-16T04:59:00+00:00",
    "date": "2026-12-12T11:11:18.530331+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "678414",
@@ -4351,6 +4368,24 @@
    "p_yes": 0.0505,
    "fin": "2027-01-01T04:59:00+00:00",
    "date": "2026-12-17T02:28:30.933450+00:00",
+   "recherche": true
+  },
+  {
+   "id": "2772252",
+   "question": "Will Loki die in Avengers: Doomsday?",
+   "p_ia": 0.99,
+   "p_yes": 0.71,
+   "fin": "2026-12-19T04:59:00+00:00",
+   "date": "2026-12-17T09:55:04.258760+00:00",
+   "recherche": true
+  },
+  {
+   "id": "7491736",
+   "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
+   "p_ia": 0.05,
+   "p_yes": 0.7595,
+   "fin": "2026-12-20T12:00:00+00:00",
+   "date": "2026-12-17T09:55:25.358727+00:00",
    "recherche": true
   }
  ]
