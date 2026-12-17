@@ -1,13 +1,13 @@
 # 📊 Rapport du bot (argent FICTIF)
-_Version 2 · départ le 18/10/2026 · mis à jour le 16/12/2026 21:46 UTC_
+_Version 2 · départ le 18/10/2026 · mis à jour le 17/12/2026 02:28 UTC_
 
 ## 💰 Résumé
 
 | | |
 |---|---|
 | **Capital total** | **1066.26 $** (+6.6 %) |
-| Disponible | 832.38 $ |
-| Engagé | 233.88 $ sur 7 positions |
+| Disponible | 821.72 $ |
+| Engagé | 244.54 $ sur 8 positions |
 | Trades clôturés | 62 · gagnés 35 (56 %) |
 | Gains/pertes réalisés | +66.25 $ |
 
@@ -17,7 +17,7 @@ _Version 2 · départ le 18/10/2026 · mis à jour le 16/12/2026 21:46 UTC_
 |---|---|---|---|---|---|---|
 | 🛡️ Sûr | 24 | 23 (96 %) | 1172.95 $ | +195.43 $ | +16.7 % | 3 (154 $) |
 | ⚖️ Équilibré | 18 | 9 (50 %) | 485.08 $ | +5.24 $ | +1.1 % | 2 (60 $) |
-| 🎲 Outsider | 20 | 3 (15 %) | 260.72 $ | -134.42 $ | -51.6 % | 2 (20 $) |
+| 🎲 Outsider | 20 | 3 (15 %) | 260.72 $ | -134.42 $ | -51.6 % | 3 (30 $) |
 
 _🛡️ Sûr = on achète le favori (prix ≥ 0,70), mise max 5 % du capital · ⚖️ Équilibré = 0,35 à 0,70, mise max 3 % · 🎲 Outsider = prix < 0,35, rapporte gros mais gagne rarement, mise 0,5 à 1 % (et 20 % du capital au total)._
 
@@ -44,12 +44,13 @@ Prédictions résolues : **268** · Score Brier IA **0.2595** vs marché **0.136
 | Will Aleksandar Vučić be the next Prime Minister of Serbia? | 25/10 | YES | 0.67 | 30.11 $ | +14.70 $ | 78% | 66% |
 | Will Avengers: Doomsday be the top grossing movie of 2026? | 08/01 | NO | 0.67 | 30.16 $ | +14.59 $ | 4% | 34% |
 
-### 🎲 Outsider (2)
+### 🎲 Outsider (3)
 
 | Marché | Fin | Pari | Prix | Mise | Gain si ✅ | IA (YES) | Marché (YES) |
 |---|---|---|---|---|---|---|---|
 | Jensen Huang announced resignation or removal again by December 31, 20 | 01/01 | YES | 0.06 | 9.56 $ | +152.47 $ | 15% | 5% |
 | Will the U.S. invade Iran before 2027? | 01/01 | YES | 0.04 | 10.14 $ | +225.67 $ | 15% | 3% |
+| Will David Sacks leave the Trump administration before 2027? | 01/01 | YES | 0.06 | 10.66 $ | +164.09 $ | 22% | 5% |
 
 ## 🧾 15 derniers trades clôturés
 

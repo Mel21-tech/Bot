@@ -1,7 +1,7 @@
 {
  "version": 2,
  "debut": "2026-10-18T07:20:33.263693+00:00",
- "capital": 832.3817310855331,
+ "capital": 821.7217310855332,
  "positions": [
   {
    "id": "2757891",
@@ -114,6 +114,22 @@
    "categorie": "Sûr",
    "raison": "Les sondages Reuters et les prévisions d'Investing.com montrent plus de 75 % de chances d'une hausse de 25 bps, l'inflation restant au‑dessus de l'objectif, ce qui rend une hausse très probable.",
    "ouverture": "2026-12-16T12:31:11.209041+00:00"
+  },
+  {
+   "id": "948639",
+   "event": "73897",
+   "question": "Will David Sacks leave the Trump administration before 2027?",
+   "regles": "This market will resolve to “Yes” if it is announced that that the listed individual will leave the Trump Administration, or otherwise ceases to be a member of administration by December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to “No”.\n\nAn announcement of the listed individual's resignation/removal before this market's end date will immediately resolve this market to \"Yes\", regardless of when the announced resignation/removal goes into effect.\n\nThe Trump administration includes individuals formally appointed by Donald Trump to roles within the U.S. federal government, such as Cabinet members, Executive Office staff, senior policy advisors, ambassadors, or White House staff whose appointments are publicly announced by official government channels.\n\nThe primary resolution source will be official information from the Trump administration, however a consensus of credible reopening may also be used.",
+   "p_yes": 0.0505,
+   "fin": "2027-01-01T04:59:00+00:00",
+   "slug": "will-david-sacks-leave-the-trump-administration-before-2027",
+   "cote": "YES",
+   "prix": 0.061,
+   "mise": 10.66,
+   "p_ia": 0.22,
+   "categorie": "Outsider",
+   "raison": "Après avoir quitté son poste de czar en mars 2026, Sacks reste co‑président d'un conseil consultatif, et aucune annonce récente ne prévoit son départ complet avant la fin de l'année, rendant la probabilité d'une sortie supplémentaire avant le 31 / 12 / 2026 relativement faible.",
+   "ouverture": "2026-12-17T02:28:30.933640+00:00"
   }
  ],
  "historique": [
@@ -4317,6 +4333,24 @@
    "p_yes": 0.634,
    "fin": "2027-01-01T04:59:00+00:00",
    "date": "2026-12-16T21:46:09.324620+00:00",
+   "recherche": true
+  },
+  {
+   "id": "2431412",
+   "question": "Will Google have the best AI model at the end of December 2026?",
+   "p_ia": 0.12,
+   "p_yes": 0.155,
+   "fin": "2027-01-01T04:59:00+00:00",
+   "date": "2026-12-17T02:28:22.261804+00:00",
+   "recherche": true
+  },
+  {
+   "id": "948639",
+   "question": "Will David Sacks leave the Trump administration before 2027?",
+   "p_ia": 0.22,
+   "p_yes": 0.0505,
+   "fin": "2027-01-01T04:59:00+00:00",
+   "date": "2026-12-17T02:28:30.933450+00:00",
    "recherche": true
   }
  ]
