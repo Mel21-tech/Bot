@@ -1,21 +1,21 @@
 # 📊 Rapport du bot (argent FICTIF)
-_Version 2 · départ le 18/10/2026 · mis à jour le 17/12/2026 09:55 UTC_
+_Version 2 · départ le 18/10/2026 · mis à jour le 17/12/2026 16:37 UTC_
 
 ## 💰 Résumé
 
 | | |
 |---|---|
-| **Capital total** | **1066.26 $** (+6.6 %) |
+| **Capital total** | **1015.22 $** (+1.5 %) |
 | Disponible | 768.41 $ |
-| Engagé | 297.85 $ sur 9 positions |
-| Trades clôturés | 62 · gagnés 35 (56 %) |
-| Gains/pertes réalisés | +66.25 $ |
+| Engagé | 246.81 $ sur 8 positions |
+| Trades clôturés | 63 · gagnés 35 (56 %) |
+| Gains/pertes réalisés | +15.21 $ |
 
 ## 📈 Rentabilité par catégorie
 
 | Catégorie | Clôturés | Gagnés | Misé | Gain/perte | ROI | En cours |
 |---|---|---|---|---|---|---|
-| 🛡️ Sûr | 24 | 23 (96 %) | 1172.95 $ | +195.43 $ | +16.7 % | 4 (207 $) |
+| 🛡️ Sûr | 25 | 23 (92 %) | 1223.99 $ | +144.39 $ | +11.8 % | 3 (156 $) |
 | ⚖️ Équilibré | 18 | 9 (50 %) | 485.08 $ | +5.24 $ | +1.1 % | 2 (60 $) |
 | 🎲 Outsider | 20 | 3 (15 %) | 260.72 $ | -134.42 $ | -51.6 % | 3 (30 $) |
 
@@ -29,12 +29,11 @@ Prédictions résolues : **269** · Score Brier IA **0.2599** vs marché **0.137
 
 ## 📂 Positions ouvertes
 
-### 🛡️ Sûr (4)
+### 🛡️ Sûr (3)
 
 | Marché | Fin | Pari | Prix | Mise | Gain si ✅ | IA (YES) | Marché (YES) |
 |---|---|---|---|---|---|---|---|
 | US x Iran effective ceasefire continues through December 15, 2026? | 16/12 | YES | 0.78 | 52.60 $ | +15.27 $ | 82% | 76% |
-| Bank of England increases interest rates by 25 bps after December 2026 | 17/12 | YES | 0.77 | 51.04 $ | +15.68 $ | 81% | 76% |
 | Will Loki die in Avengers: Doomsday? | 19/12 | YES | 0.72 | 53.31 $ | +20.73 $ | 99% | 71% |
 | Will Nicolás Maduro be the leader of Venezuela end of 2026? | 01/01 | YES | 0.96 | 50.27 $ | +2.26 $ | 99% | 95% |
 
@@ -57,6 +56,7 @@ Prédictions résolues : **269** · Score Brier IA **0.2599** vs marché **0.137
 
 | | Marché | Cat. | Pari | Mise | Gain/perte |
 |---|---|---|---|---|---|
+| ❌ | Bank of England increases interest rates by 25 bps after December 2026 | 🛡️ | YES | 51.04 $ | -51.04 $ |
 | ✅ | Will the Democratic Progressive Party (DPP) win the most head of local | 🛡️ | NO | 49.58 $ | +14.23 $ |
 | ✅ | Will Natus Vincere Win the PGL Major Singapore 2026? | ⚖️ | NO | 30.98 $ | +19.39 $ |
 | ✅ | Will Abdul El-Sayed be TIME Person of the Year 2026? | 🛡️ | NO | 50.27 $ | +6.85 $ |
@@ -71,4 +71,3 @@ Prédictions résolues : **269** · Score Brier IA **0.2599** vs marché **0.137
 | ✅ | Will India win? | 🛡️ | NO | 47.67 $ | +2.56 $ |
 | ✅ | Will it be confirmed that a software or configuration error caused the | 🛡️ | NO | 49.58 $ | +17.78 $ |
 | ❌ | Marco Rubio out as Secretary of State by November 30, 2026? | 🎲 | YES | 9.92 $ | -9.92 $ |
-| ❌ | Howard Lutnick out as Secretary of Commerce by November 30? | 🎲 | YES | 10.34 $ | -10.34 $ |

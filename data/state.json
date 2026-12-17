@@ -100,22 +100,6 @@
    "ouverture": "2026-12-14T07:57:56.831579+00:00"
   },
   {
-   "id": "5727014",
-   "event": "1193553",
-   "question": "Bank of England increases interest rates by 25 bps after December 2026 meeting?",
-   "regles": "This market will resolve according to the change in basis points in the Bank Rate resulting from the December 2026 meeting of the Bank of England’s Monetary Policy Committee, relative to the level it was prior to this meeting.\n\nThe resolution source will be official information from the Bank of England, including the statement or release from its December 2026 Monetary Policy Committee meeting, scheduled for December 17, 2026, as listed on the official Bank of England calendar (https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates). This market may resolve as soon as the statement or release of the Bank of England's December 2026 Monetary Policy Committee meeting with relevant data is issued.\n\nIf the specified rate is defined by an upper and lower bound, the relevant change will be the change to the upper bound.\n\nIf the specified rate is changed to a level not expressed in the displayed options, the change will be rounded according to the following guidelines. Increases or decreases of less than 25 bps will be rounded to 25 bps (e.g. an increase or decrease of 10 bps would be considered to be an increase or decrease of 25 bps). Increases or decreases of greater than 25 bps will be rounded to the nearest 25 bps and will be rounded away from 0 in cases of equidistance (e.g., an increase or decrease of 37.5 bps would be considered to be an increase or decrease of 50 bps). Displayed options of “Increase” or “Decrease” will include policy rate increases or decreases o",
-   "p_yes": 0.755,
-   "fin": "2026-12-17T23:59:00+00:00",
-   "slug": "bank-of-england-increases-interest-rates-by-25-bps-after-december-2026-meeting",
-   "cote": "YES",
-   "prix": 0.765,
-   "mise": 51.04,
-   "p_ia": 0.81,
-   "categorie": "Sûr",
-   "raison": "Les sondages Reuters et les prévisions d'Investing.com montrent plus de 75 % de chances d'une hausse de 25 bps, l'inflation restant au‑dessus de l'objectif, ce qui rend une hausse très probable.",
-   "ouverture": "2026-12-16T12:31:11.209041+00:00"
-  },
-  {
    "id": "948639",
    "event": "73897",
    "question": "Will David Sacks leave the Trump administration before 2027?",
@@ -1326,6 +1310,25 @@
    "resultat": 0.0,
    "pnl": 14.23,
    "cloture": "2026-12-15T05:12:52.956166+00:00"
+  },
+  {
+   "id": "5727014",
+   "event": "1193553",
+   "question": "Bank of England increases interest rates by 25 bps after December 2026 meeting?",
+   "regles": "This market will resolve according to the change in basis points in the Bank Rate resulting from the December 2026 meeting of the Bank of England’s Monetary Policy Committee, relative to the level it was prior to this meeting.\n\nThe resolution source will be official information from the Bank of England, including the statement or release from its December 2026 Monetary Policy Committee meeting, scheduled for December 17, 2026, as listed on the official Bank of England calendar (https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates). This market may resolve as soon as the statement or release of the Bank of England's December 2026 Monetary Policy Committee meeting with relevant data is issued.\n\nIf the specified rate is defined by an upper and lower bound, the relevant change will be the change to the upper bound.\n\nIf the specified rate is changed to a level not expressed in the displayed options, the change will be rounded according to the following guidelines. Increases or decreases of less than 25 bps will be rounded to 25 bps (e.g. an increase or decrease of 10 bps would be considered to be an increase or decrease of 25 bps). Increases or decreases of greater than 25 bps will be rounded to the nearest 25 bps and will be rounded away from 0 in cases of equidistance (e.g., an increase or decrease of 37.5 bps would be considered to be an increase or decrease of 50 bps). Displayed options of “Increase” or “Decrease” will include policy rate increases or decreases o",
+   "p_yes": 0.755,
+   "fin": "2026-12-17T23:59:00+00:00",
+   "slug": "bank-of-england-increases-interest-rates-by-25-bps-after-december-2026-meeting",
+   "cote": "YES",
+   "prix": 0.765,
+   "mise": 51.04,
+   "p_ia": 0.81,
+   "categorie": "Sûr",
+   "raison": "Les sondages Reuters et les prévisions d'Investing.com montrent plus de 75 % de chances d'une hausse de 25 bps, l'inflation restant au‑dessus de l'objectif, ce qui rend une hausse très probable.",
+   "ouverture": "2026-12-16T12:31:11.209041+00:00",
+   "resultat": 0.0,
+   "pnl": -51.04,
+   "cloture": "2026-12-17T16:37:40.079077+00:00"
   }
  ],
  "predictions": [
