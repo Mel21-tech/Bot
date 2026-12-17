@@ -1,13 +1,13 @@
 # 📊 Rapport du bot (argent FICTIF)
-_Version 2 · départ le 18/10/2026 · mis à jour le 17/12/2026 16:37 UTC_
+_Version 2 · départ le 18/10/2026 · mis à jour le 17/12/2026 21:15 UTC_
 
 ## 💰 Résumé
 
 | | |
 |---|---|
 | **Capital total** | **1015.22 $** (+1.5 %) |
-| Disponible | 768.41 $ |
-| Engagé | 246.81 $ sur 8 positions |
+| Disponible | 717.65 $ |
+| Engagé | 297.57 $ sur 9 positions |
 | Trades clôturés | 63 · gagnés 35 (56 %) |
 | Gains/pertes réalisés | +15.21 $ |
 
@@ -15,7 +15,7 @@ _Version 2 · départ le 18/10/2026 · mis à jour le 17/12/2026 16:37 UTC_
 
 | Catégorie | Clôturés | Gagnés | Misé | Gain/perte | ROI | En cours |
 |---|---|---|---|---|---|---|
-| 🛡️ Sûr | 25 | 23 (92 %) | 1223.99 $ | +144.39 $ | +11.8 % | 3 (156 $) |
+| 🛡️ Sûr | 25 | 23 (92 %) | 1223.99 $ | +144.39 $ | +11.8 % | 4 (207 $) |
 | ⚖️ Équilibré | 18 | 9 (50 %) | 485.08 $ | +5.24 $ | +1.1 % | 2 (60 $) |
 | 🎲 Outsider | 20 | 3 (15 %) | 260.72 $ | -134.42 $ | -51.6 % | 3 (30 $) |
 
@@ -29,12 +29,13 @@ Prédictions résolues : **269** · Score Brier IA **0.2599** vs marché **0.137
 
 ## 📂 Positions ouvertes
 
-### 🛡️ Sûr (3)
+### 🛡️ Sûr (4)
 
 | Marché | Fin | Pari | Prix | Mise | Gain si ✅ | IA (YES) | Marché (YES) |
 |---|---|---|---|---|---|---|---|
 | US x Iran effective ceasefire continues through December 15, 2026? | 16/12 | YES | 0.78 | 52.60 $ | +15.27 $ | 82% | 76% |
 | Will Loki die in Avengers: Doomsday? | 19/12 | YES | 0.72 | 53.31 $ | +20.73 $ | 99% | 71% |
+| Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | 20/12 | NO | 0.95 | 50.76 $ | +2.73 $ | 2% | 6% |
 | Will Nicolás Maduro be the leader of Venezuela end of 2026? | 01/01 | YES | 0.96 | 50.27 $ | +2.26 $ | 99% | 95% |
 
 ### ⚖️ Équilibré (2)

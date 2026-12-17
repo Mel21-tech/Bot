@@ -1,7 +1,7 @@
 {
  "version": 2,
  "debut": "2026-10-18T07:20:33.263693+00:00",
- "capital": 768.4117310855331,
+ "capital": 717.6517310855331,
  "positions": [
   {
    "id": "2757891",
@@ -130,6 +130,22 @@
    "categorie": "Sûr",
    "raison": "Plusieurs sources fiables (9to5Marvel, GameRant, etc.) confirment que Loki meurt dans Avengers: Doomsday, même si la scène est off‑screen.",
    "ouverture": "2026-12-17T09:55:04.258943+00:00"
+  },
+  {
+   "id": "6439064",
+   "event": "1285841",
+   "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
+   "regles": "This market will resolve according to how much \"Avengers: Doomsday\" will gross domestically on its 3-day opening weekend (December 18 - 20).\n\nThis market will resolve as soon as a final (i.e., not studio estimates) opening weekend figure is available, and no later than January 20, 2027, 11:59 PM ET. The primary resolution source is the opening weekend figure in the \"Weekend Box Office Performance\" table on the \"Box Office\" tab of this movie's The Numbers (https://www.the-numbers.com/) page. If The Numbers does not have a final figure by January 20, 2027, 11:59 PM ET, this market will resolve according to the \"Weekend\" figure for the movie's first weekend on the \"Domestic Weekend\" tab of this movie's Box Office Mojo (https://www.boxofficemojo.com/) release page.\n\nIf neither source has a final figure by January 20, 2027, 11:59 PM ET, this market will resolve according to the figure The Numbers reports at that time, or, if The Numbers reports none, the figure Box Office Mojo reports at that time. If neither source reports any figure by January 20, 2027, 11:59 PM ET, this market will resolve to the lowest bracket. If \"Avengers: Doomsday\" is not released by January 20, 2027, 11:59 PM ET, this market will resolve to the lowest bracket.\n\nIf the reported value falls exactly between two brackets, then this market will resolve to the higher range bracket.\n\nThis market will resolve according to the figure for the 3-day weekend (which typically includes Thursday's previews), regardless o",
+   "p_yes": 0.0615,
+   "fin": "2026-12-20T12:00:00+00:00",
+   "slug": "will-avengers-doomsday-opening-weekend-box-office-be-at-least-400m",
+   "cote": "NO",
+   "prix": 0.949,
+   "mise": 50.76,
+   "p_ia": 0.02,
+   "categorie": "Sûr",
+   "raison": "Même le record historique d'ouverture domestique est de 357 M$, $400 M$ reste très improbable",
+   "ouverture": "2026-12-17T21:15:42.588724+00:00"
   }
  ],
  "historique": [
@@ -4389,6 +4405,15 @@
    "p_yes": 0.7595,
    "fin": "2026-12-20T12:00:00+00:00",
    "date": "2026-12-17T09:55:25.358727+00:00",
+   "recherche": true
+  },
+  {
+   "id": "6439064",
+   "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
+   "p_ia": 0.02,
+   "p_yes": 0.0615,
+   "fin": "2026-12-20T12:00:00+00:00",
+   "date": "2026-12-17T21:15:42.588550+00:00",
    "recherche": true
   }
  ]
