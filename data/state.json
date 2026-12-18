@@ -1,7 +1,7 @@
 {
  "version": 2,
  "debut": "2026-10-18T07:20:33.263693+00:00",
- "capital": 717.6517310855331,
+ "capital": 734.0026988274686,
  "positions": [
   {
    "id": "2757891",
@@ -84,22 +84,6 @@
    "ouverture": "2026-12-10T09:42:39.280024+00:00"
   },
   {
-   "id": "7488574",
-   "event": "1486517",
-   "question": "US x Iran effective ceasefire continues through December 15, 2026?",
-   "regles": "This market will resolve to “No” if the United States takes a qualifying military action against Iran between market creation and the specified date, 11:59 PM Iran Standard Time. Otherwise this market will resolve to “Yes.”\n\nA qualifying military action refers to an air strike or a surface-to-surface missile strike, initiated by the United States, that directly impacts Iran. An air strike includes bombs, air-to-surface missiles, and air-launched drones. A surface-to-surface missile strike includes one-way attack drones and surface-to-surface missiles such as cruise or ballistic missiles.\n\nThe following actions do not constitute a qualifying military action:\nMunitions destroyed or intercepted before impact;\nSurface-to-air missile strikes;\nSmall-arms fire;\nGround incursions;\nCyber operations;\nNaval gunfire and artillery fire;\nHowitzers, artillery pieces, mortars, and rocket artillery (e.g. MLRS systems);\nMinor surface-to-surface strikes, including short range loitering munitions, FPV drones, and ATGM strikes;\nAny threat, authorization, or announcement of force that has not been executed.\n\nAny munition that is intercepted or destroyed before impact does not constitute a qualifying military action. Debris, fragments, or any wreckage from intercepted munitions that land on Iran do not constitute a military action regardless of any damage incurred.\n\n“Iran” refers to the terrestrial territory of Iran, including its internal waters. Iran’s maritime territory and airspace are not enco",
-   "p_yes": 0.765,
-   "fin": "2026-12-16T04:59:00+00:00",
-   "slug": "us-x-iran-effective-ceasefire-continues-through-december-15-20261130",
-   "cote": "YES",
-   "prix": 0.775,
-   "mise": 52.6,
-   "p_ia": 0.82,
-   "categorie": "Sûr",
-   "raison": "Le pause de frappes US sur l'Iran tient depuis le 7 décembre et les déclarations récentes de Washington indiquent aucune intention d'attaquer, rendant une reprise avant le 15 décembre peu probable.",
-   "ouverture": "2026-12-14T07:57:56.831579+00:00"
-  },
-  {
    "id": "948639",
    "event": "73897",
    "question": "Will David Sacks leave the Trump administration before 2027?",
@@ -146,6 +130,22 @@
    "categorie": "Sûr",
    "raison": "Même le record historique d'ouverture domestique est de 357 M$, $400 M$ reste très improbable",
    "ouverture": "2026-12-17T21:15:42.588724+00:00"
+  },
+  {
+   "id": "1107582",
+   "event": "143669",
+   "question": "US strike on Cuba by December 31?",
+   "regles": "This market will resolve to \"Yes\" if a US-initiated drone, missile, or air strike on the soil of Cuba is announced or credibly reported to have occurred by the listed date, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nFor the purposes of this market, a qualifying \"strike\" is defined as the use of aerial bombs, drones, or missiles (including FPV and ATGM strikes as well as cruise or ballistic missiles) launched by any United States operatives, including military forces, intelligence agencies, or other U.S. government operatives, that physically impact ground territory within the listed country.\n\nA strike on any area within the terrestrial territory (including rivers, lakes, ports, but excluding territorial sea) of the listed country counts.\n\nMissiles or drones that are intercepted and surface-to-air missile strikes will not be sufficient for a \"Yes\" resolution, regardless of whether they land territory or cause damage.\n\nActions such as artillery fire, small arms fire, ground incursions, naval shelling, or cyberattacks will not qualify.\n\nAny strike occurring during this market’s timeframe that is claimed by either Donald Trump or the U.S. government will qualify.\n\nThe primary resolution source will be a consensus of credible reporting.\n\nThis market will remain open until the end of the second day after the resolution time. If the date/time of a qualifying strike cannot be confirmed by a consensus of credible reporting by that time, it will resolve to \"No\" regardle",
+   "p_yes": 0.1095,
+   "fin": "2027-01-01T04:59:00+00:00",
+   "slug": "us-strike-on-cuba-by-december-31",
+   "cote": "NO",
+   "prix": 0.9,
+   "mise": 51.52,
+   "p_ia": 0.04,
+   "categorie": "Sûr",
+   "raison": "Aucun rapport crédible d’une frappe américaine sur Cuba n’a été confirmé avant le 31 décembre, et aucune décision d’exécution n’a été annoncée.",
+   "ouverture": "2026-12-18T22:50:17.968884+00:00"
   }
  ],
  "historique": [
@@ -1345,6 +1345,25 @@
    "resultat": 0.0,
    "pnl": -51.04,
    "cloture": "2026-12-17T16:37:40.079077+00:00"
+  },
+  {
+   "id": "7488574",
+   "event": "1486517",
+   "question": "US x Iran effective ceasefire continues through December 15, 2026?",
+   "regles": "This market will resolve to “No” if the United States takes a qualifying military action against Iran between market creation and the specified date, 11:59 PM Iran Standard Time. Otherwise this market will resolve to “Yes.”\n\nA qualifying military action refers to an air strike or a surface-to-surface missile strike, initiated by the United States, that directly impacts Iran. An air strike includes bombs, air-to-surface missiles, and air-launched drones. A surface-to-surface missile strike includes one-way attack drones and surface-to-surface missiles such as cruise or ballistic missiles.\n\nThe following actions do not constitute a qualifying military action:\nMunitions destroyed or intercepted before impact;\nSurface-to-air missile strikes;\nSmall-arms fire;\nGround incursions;\nCyber operations;\nNaval gunfire and artillery fire;\nHowitzers, artillery pieces, mortars, and rocket artillery (e.g. MLRS systems);\nMinor surface-to-surface strikes, including short range loitering munitions, FPV drones, and ATGM strikes;\nAny threat, authorization, or announcement of force that has not been executed.\n\nAny munition that is intercepted or destroyed before impact does not constitute a qualifying military action. Debris, fragments, or any wreckage from intercepted munitions that land on Iran do not constitute a military action regardless of any damage incurred.\n\n“Iran” refers to the terrestrial territory of Iran, including its internal waters. Iran’s maritime territory and airspace are not enco",
+   "p_yes": 0.765,
+   "fin": "2026-12-16T04:59:00+00:00",
+   "slug": "us-x-iran-effective-ceasefire-continues-through-december-15-20261130",
+   "cote": "YES",
+   "prix": 0.775,
+   "mise": 52.6,
+   "p_ia": 0.82,
+   "categorie": "Sûr",
+   "raison": "Le pause de frappes US sur l'Iran tient depuis le 7 décembre et les déclarations récentes de Washington indiquent aucune intention d'attaquer, rendant une reprise avant le 15 décembre peu probable.",
+   "ouverture": "2026-12-14T07:57:56.831579+00:00",
+   "resultat": 1.0,
+   "pnl": 15.27,
+   "cloture": "2026-12-18T22:49:34.411334+00:00"
   }
  ],
  "predictions": [
@@ -4294,7 +4313,8 @@
    "p_yes": 0.765,
    "fin": "2026-12-16T04:59:00+00:00",
    "date": "2026-12-14T07:57:56.831257+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 1.0
   },
   {
    "id": "7373971",
@@ -4451,7 +4471,8 @@
    "p_yes": 0.735,
    "fin": "2026-12-18T19:30:00+00:00",
    "date": "2026-12-18T06:38:36.635340+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 1.0
   },
   {
    "id": "1117222",
@@ -4469,6 +4490,24 @@
    "p_yes": 0.8565,
    "fin": "2026-12-31T17:00:00+00:00",
    "date": "2026-12-18T06:40:04.839549+00:00",
+   "recherche": true
+  },
+  {
+   "id": "7745883",
+   "question": "Will Manchester City FC win on 2026-12-19?",
+   "p_ia": 0.78,
+   "p_yes": 0.785,
+   "fin": "2026-12-19T15:00:00+00:00",
+   "date": "2026-12-18T22:49:56.671562+00:00",
+   "recherche": true
+  },
+  {
+   "id": "1107582",
+   "question": "US strike on Cuba by December 31?",
+   "p_ia": 0.04,
+   "p_yes": 0.1095,
+   "fin": "2027-01-01T04:59:00+00:00",
+   "date": "2026-12-18T22:50:17.968711+00:00",
    "recherche": true
   }
  ]

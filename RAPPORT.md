@@ -1,21 +1,21 @@
 # 📊 Rapport du bot (argent FICTIF)
-_Version 2 · départ le 18/10/2026 · mis à jour le 18/12/2026 18:56 UTC_
+_Version 2 · départ le 18/10/2026 · mis à jour le 18/12/2026 22:50 UTC_
 
 ## 💰 Résumé
 
 | | |
 |---|---|
-| **Capital total** | **1015.22 $** (+1.5 %) |
-| Disponible | 717.65 $ |
-| Engagé | 297.57 $ sur 9 positions |
-| Trades clôturés | 63 · gagnés 35 (56 %) |
-| Gains/pertes réalisés | +15.21 $ |
+| **Capital total** | **1030.49 $** (+3.0 %) |
+| Disponible | 734.00 $ |
+| Engagé | 296.49 $ sur 9 positions |
+| Trades clôturés | 64 · gagnés 36 (56 %) |
+| Gains/pertes réalisés | +30.48 $ |
 
 ## 📈 Rentabilité par catégorie
 
 | Catégorie | Clôturés | Gagnés | Misé | Gain/perte | ROI | En cours |
 |---|---|---|---|---|---|---|
-| 🛡️ Sûr | 25 | 23 (92 %) | 1223.99 $ | +144.39 $ | +11.8 % | 4 (207 $) |
+| 🛡️ Sûr | 26 | 24 (92 %) | 1276.59 $ | +159.66 $ | +12.5 % | 4 (206 $) |
 | ⚖️ Équilibré | 18 | 9 (50 %) | 485.08 $ | +5.24 $ | +1.1 % | 2 (60 $) |
 | 🎲 Outsider | 20 | 3 (15 %) | 260.72 $ | -134.42 $ | -51.6 % | 3 (30 $) |
 
@@ -23,7 +23,7 @@ _🛡️ Sûr = on achète le favori (prix ≥ 0,70), mise max 5 % du capital ·
 
 ## 🧠 L'IA bat-elle le marché ?
 
-Prédictions résolues : **270** · Score Brier IA **0.2614** vs marché **0.1386** (plus bas = meilleur)
+Prédictions résolues : **272** · Score Brier IA **0.2599** vs marché **0.1380** (plus bas = meilleur)
 
 ❌ Le marché est plus précis que l'IA. Pas d'edge pour l'instant.
 
@@ -33,10 +33,10 @@ Prédictions résolues : **270** · Score Brier IA **0.2614** vs marché **0.138
 
 | Marché | Fin | Pari | Prix | Mise | Gain si ✅ | IA (YES) | Marché (YES) |
 |---|---|---|---|---|---|---|---|
-| US x Iran effective ceasefire continues through December 15, 2026? | 16/12 | YES | 0.78 | 52.60 $ | +15.27 $ | 82% | 76% |
 | Will Loki die in Avengers: Doomsday? | 19/12 | YES | 0.72 | 53.31 $ | +20.73 $ | 99% | 71% |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | 20/12 | NO | 0.95 | 50.76 $ | +2.73 $ | 2% | 6% |
 | Will Nicolás Maduro be the leader of Venezuela end of 2026? | 01/01 | YES | 0.96 | 50.27 $ | +2.26 $ | 99% | 95% |
+| US strike on Cuba by December 31? | 01/01 | NO | 0.90 | 51.52 $ | +5.72 $ | 4% | 11% |
 
 ### ⚖️ Équilibré (2)
 
@@ -57,6 +57,7 @@ Prédictions résolues : **270** · Score Brier IA **0.2614** vs marché **0.138
 
 | | Marché | Cat. | Pari | Mise | Gain/perte |
 |---|---|---|---|---|---|
+| ✅ | US x Iran effective ceasefire continues through December 15, 2026? | 🛡️ | YES | 52.60 $ | +15.27 $ |
 | ❌ | Bank of England increases interest rates by 25 bps after December 2026 | 🛡️ | YES | 51.04 $ | -51.04 $ |
 | ✅ | Will the Democratic Progressive Party (DPP) win the most head of local | 🛡️ | NO | 49.58 $ | +14.23 $ |
 | ✅ | Will Natus Vincere Win the PGL Major Singapore 2026? | ⚖️ | NO | 30.98 $ | +19.39 $ |
@@ -71,4 +72,3 @@ Prédictions résolues : **270** · Score Brier IA **0.2614** vs marché **0.138
 | ✅ | Iran full airspace closure by November 30, 2026? | 🛡️ | NO | 50.55 $ | +12.64 $ |
 | ✅ | Will India win? | 🛡️ | NO | 47.67 $ | +2.56 $ |
 | ✅ | Will it be confirmed that a software or configuration error caused the | 🛡️ | NO | 49.58 $ | +17.78 $ |
-| ❌ | Marco Rubio out as Secretary of State by November 30, 2026? | 🎲 | YES | 9.92 $ | -9.92 $ |
