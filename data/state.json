@@ -4351,7 +4351,8 @@
    "p_yes": 0.755,
    "fin": "2026-12-17T23:59:00+00:00",
    "date": "2026-12-16T12:31:11.208840+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "6999516",
@@ -4414,6 +4415,24 @@
    "p_yes": 0.0615,
    "fin": "2026-12-20T12:00:00+00:00",
    "date": "2026-12-17T21:15:42.588550+00:00",
+   "recherche": true
+  },
+  {
+   "id": "6439063",
+   "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 360m and 400m?",
+   "p_ia": 0.25,
+   "p_yes": 0.388,
+   "fin": "2026-12-20T12:00:00+00:00",
+   "date": "2026-12-18T00:45:29.710232+00:00",
+   "recherche": true
+  },
+  {
+   "id": "3860600",
+   "question": "Will Russia announce a new forced mobilization by December 31, 2026?",
+   "p_ia": 0.99,
+   "p_yes": 0.219,
+   "fin": "2027-01-01T04:59:00+00:00",
+   "date": "2026-12-18T00:45:45.129730+00:00",
    "recherche": true
   }
  ]
