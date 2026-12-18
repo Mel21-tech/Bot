@@ -4434,6 +4434,42 @@
    "fin": "2027-01-01T04:59:00+00:00",
    "date": "2026-12-18T00:45:45.129730+00:00",
    "recherche": true
+  },
+  {
+   "id": "6439062",
+   "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 340m and 360m?",
+   "p_ia": 0.25,
+   "p_yes": 0.2345,
+   "fin": "2026-12-20T12:00:00+00:00",
+   "date": "2026-12-18T06:38:06.048349+00:00",
+   "recherche": true
+  },
+  {
+   "id": "7733224",
+   "question": "Will FC Bayern München win on 2026-12-18?",
+   "p_ia": 0.71,
+   "p_yes": 0.735,
+   "fin": "2026-12-18T19:30:00+00:00",
+   "date": "2026-12-18T06:38:36.635340+00:00",
+   "recherche": true
+  },
+  {
+   "id": "1117222",
+   "question": "Miguel Díaz-Canel out as leader of Cuba by December 31?",
+   "p_ia": 0.04,
+   "p_yes": 0.0705,
+   "fin": "2027-01-01T04:59:00+00:00",
+   "date": "2026-12-18T06:38:59.058245+00:00",
+   "recherche": true
+  },
+  {
+   "id": "7107374",
+   "question": "Marine Le Pen French presidential odds leader on December 31?",
+   "p_ia": 0.8,
+   "p_yes": 0.8565,
+   "fin": "2026-12-31T17:00:00+00:00",
+   "date": "2026-12-18T06:40:04.839549+00:00",
+   "recherche": true
   }
  ]
 }
