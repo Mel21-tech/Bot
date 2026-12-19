@@ -1,5 +1,5 @@
 # 📊 Rapport du bot (argent FICTIF)
-_Version 2 · départ le 18/10/2026 · mis à jour le 18/12/2026 22:50 UTC_
+_Version 2 · départ le 18/10/2026 · mis à jour le 19/12/2026 02:14 UTC_
 
 ## 💰 Résumé
 
