@@ -1,29 +1,29 @@
 # 📊 Rapport du bot (argent FICTIF)
-_Version 2 · départ le 18/10/2026 · mis à jour le 20/12/2026 13:22 UTC_
+_Version 2 · départ le 18/10/2026 · mis à jour le 20/12/2026 18:25 UTC_
 
 ## 💰 Résumé
 
 | | |
 |---|---|
-| **Capital total** | **1030.49 $** (+3.0 %) |
-| Disponible | 703.09 $ |
-| Engagé | 327.40 $ sur 10 positions |
-| Trades clôturés | 64 · gagnés 36 (56 %) |
-| Gains/pertes réalisés | +30.48 $ |
+| **Capital total** | **1044.06 $** (+4.4 %) |
+| Disponible | 747.57 $ |
+| Engagé | 296.49 $ sur 9 positions |
+| Trades clôturés | 65 · gagnés 37 (57 %) |
+| Gains/pertes réalisés | +44.04 $ |
 
 ## 📈 Rentabilité par catégorie
 
 | Catégorie | Clôturés | Gagnés | Misé | Gain/perte | ROI | En cours |
 |---|---|---|---|---|---|---|
 | 🛡️ Sûr | 26 | 24 (92 %) | 1276.59 $ | +159.66 $ | +12.5 % | 4 (206 $) |
-| ⚖️ Équilibré | 18 | 9 (50 %) | 485.08 $ | +5.24 $ | +1.1 % | 3 (91 $) |
+| ⚖️ Équilibré | 19 | 10 (53 %) | 515.99 $ | +18.80 $ | +3.6 % | 2 (60 $) |
 | 🎲 Outsider | 20 | 3 (15 %) | 260.72 $ | -134.42 $ | -51.6 % | 3 (30 $) |
 
 _🛡️ Sûr = on achète le favori (prix ≥ 0,70), mise max 5 % du capital · ⚖️ Équilibré = 0,35 à 0,70, mise max 3 % · 🎲 Outsider = prix < 0,35, rapporte gros mais gagne rarement, mise 0,5 à 1 % (et 20 % du capital au total)._
 
 ## 🧠 L'IA bat-elle le marché ?
 
-Prédictions résolues : **274** · Score Brier IA **0.2598** vs marché **0.1390** (plus bas = meilleur)
+Prédictions résolues : **275** · Score Brier IA **0.2590** vs marché **0.1388** (plus bas = meilleur)
 
 ❌ Le marché est plus précis que l'IA. Pas d'edge pour l'instant.
 
@@ -38,12 +38,11 @@ Prédictions résolues : **274** · Score Brier IA **0.2598** vs marché **0.139
 | Will Nicolás Maduro be the leader of Venezuela end of 2026? | 01/01 | YES | 0.96 | 50.27 $ | +2.26 $ | 99% | 95% |
 | US strike on Cuba by December 31? | 01/01 | NO | 0.90 | 51.52 $ | +5.72 $ | 4% | 11% |
 
-### ⚖️ Équilibré (3)
+### ⚖️ Équilibré (2)
 
 | Marché | Fin | Pari | Prix | Mise | Gain si ✅ | IA (YES) | Marché (YES) |
 |---|---|---|---|---|---|---|---|
 | Will Aleksandar Vučić be the next Prime Minister of Serbia? | 25/10 | YES | 0.67 | 30.11 $ | +14.70 $ | 78% | 66% |
-| Will Crystal Palace FC win on 2026-12-20? | 20/12 | NO | 0.69 | 30.91 $ | +13.56 $ | 18% | 32% |
 | Will Avengers: Doomsday be the top grossing movie of 2026? | 08/01 | NO | 0.67 | 30.16 $ | +14.59 $ | 4% | 34% |
 
 ### 🎲 Outsider (3)
@@ -58,6 +57,7 @@ Prédictions résolues : **274** · Score Brier IA **0.2598** vs marché **0.139
 
 | | Marché | Cat. | Pari | Mise | Gain/perte |
 |---|---|---|---|---|---|
+| ✅ | Will Crystal Palace FC win on 2026-12-20? | ⚖️ | NO | 30.91 $ | +13.56 $ |
 | ✅ | US x Iran effective ceasefire continues through December 15, 2026? | 🛡️ | YES | 52.60 $ | +15.27 $ |
 | ❌ | Bank of England increases interest rates by 25 bps after December 2026 | 🛡️ | YES | 51.04 $ | -51.04 $ |
 | ✅ | Will the Democratic Progressive Party (DPP) win the most head of local | 🛡️ | NO | 49.58 $ | +14.23 $ |
@@ -72,4 +72,3 @@ Prédictions résolues : **274** · Score Brier IA **0.2598** vs marché **0.139
 | ✅ | Will Nottingham Forest FC win on 2026-12-02? | ⚖️ | NO | 29.26 $ | +25.43 $ |
 | ✅ | Iran full airspace closure by November 30, 2026? | 🛡️ | NO | 50.55 $ | +12.64 $ |
 | ✅ | Will India win? | 🛡️ | NO | 47.67 $ | +2.56 $ |
-| ✅ | Will it be confirmed that a software or configuration error caused the | 🛡️ | NO | 49.58 $ | +17.78 $ |
