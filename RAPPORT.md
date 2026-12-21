@@ -1,21 +1,21 @@
 # 📊 Rapport du bot (argent FICTIF)
-_Version 2 · départ le 18/10/2026 · mis à jour le 20/12/2026 22:26 UTC_
+_Version 2 · départ le 18/10/2026 · mis à jour le 21/12/2026 02:09 UTC_
 
 ## 💰 Résumé
 
 | | |
 |---|---|
-| **Capital total** | **1044.06 $** (+4.4 %) |
-| Disponible | 747.57 $ |
-| Engagé | 296.49 $ sur 9 positions |
-| Trades clôturés | 65 · gagnés 37 (57 %) |
-| Gains/pertes réalisés | +44.04 $ |
+| **Capital total** | **1064.79 $** (+6.5 %) |
+| Disponible | 821.61 $ |
+| Engagé | 243.18 $ sur 8 positions |
+| Trades clôturés | 66 · gagnés 38 (58 %) |
+| Gains/pertes réalisés | +64.77 $ |
 
 ## 📈 Rentabilité par catégorie
 
 | Catégorie | Clôturés | Gagnés | Misé | Gain/perte | ROI | En cours |
 |---|---|---|---|---|---|---|
-| 🛡️ Sûr | 26 | 24 (92 %) | 1276.59 $ | +159.66 $ | +12.5 % | 4 (206 $) |
+| 🛡️ Sûr | 27 | 25 (93 %) | 1329.90 $ | +180.39 $ | +13.6 % | 3 (153 $) |
 | ⚖️ Équilibré | 19 | 10 (53 %) | 515.99 $ | +18.80 $ | +3.6 % | 2 (60 $) |
 | 🎲 Outsider | 20 | 3 (15 %) | 260.72 $ | -134.42 $ | -51.6 % | 3 (30 $) |
 
@@ -23,17 +23,16 @@ _🛡️ Sûr = on achète le favori (prix ≥ 0,70), mise max 5 % du capital ·
 
 ## 🧠 L'IA bat-elle le marché ?
 
-Prédictions résolues : **275** · Score Brier IA **0.2590** vs marché **0.1388** (plus bas = meilleur)
+Prédictions résolues : **276** · Score Brier IA **0.2580** vs marché **0.1386** (plus bas = meilleur)
 
 ❌ Le marché est plus précis que l'IA. Pas d'edge pour l'instant.
 
 ## 📂 Positions ouvertes
 
-### 🛡️ Sûr (4)
+### 🛡️ Sûr (3)
 
 | Marché | Fin | Pari | Prix | Mise | Gain si ✅ | IA (YES) | Marché (YES) |
 |---|---|---|---|---|---|---|---|
-| Will Loki die in Avengers: Doomsday? | 19/12 | YES | 0.72 | 53.31 $ | +20.73 $ | 99% | 71% |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | 20/12 | NO | 0.95 | 50.76 $ | +2.73 $ | 2% | 6% |
 | Will Nicolás Maduro be the leader of Venezuela end of 2026? | 01/01 | YES | 0.96 | 50.27 $ | +2.26 $ | 99% | 95% |
 | US strike on Cuba by December 31? | 01/01 | NO | 0.90 | 51.52 $ | +5.72 $ | 4% | 11% |
@@ -57,6 +56,7 @@ Prédictions résolues : **275** · Score Brier IA **0.2590** vs marché **0.138
 
 | | Marché | Cat. | Pari | Mise | Gain/perte |
 |---|---|---|---|---|---|
+| ✅ | Will Loki die in Avengers: Doomsday? | 🛡️ | YES | 53.31 $ | +20.73 $ |
 | ✅ | Will Crystal Palace FC win on 2026-12-20? | ⚖️ | NO | 30.91 $ | +13.56 $ |
 | ✅ | US x Iran effective ceasefire continues through December 15, 2026? | 🛡️ | YES | 52.60 $ | +15.27 $ |
 | ❌ | Bank of England increases interest rates by 25 bps after December 2026 | 🛡️ | YES | 51.04 $ | -51.04 $ |
@@ -71,4 +71,3 @@ Prédictions résolues : **275** · Score Brier IA **0.2590** vs marché **0.138
 | ✅ | Will FC Barcelona win on 2026-12-05? | 🛡️ | YES | 50.68 $ | +9.30 $ |
 | ✅ | Will Nottingham Forest FC win on 2026-12-02? | ⚖️ | NO | 29.26 $ | +25.43 $ |
 | ✅ | Iran full airspace closure by November 30, 2026? | 🛡️ | NO | 50.55 $ | +12.64 $ |
-| ✅ | Will India win? | 🛡️ | NO | 47.67 $ | +2.56 $ |
