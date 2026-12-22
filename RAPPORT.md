@@ -1,47 +1,47 @@
 # 📊 Rapport du bot (argent FICTIF)
-_Version 2 · départ le 18/10/2026 · mis à jour le 21/12/2026 18:59 UTC_
+_Version 2 · départ le 18/10/2026 · mis à jour le 22/12/2026 01:28 UTC_
 
 ## 💰 Résumé
 
 | | |
 |---|---|
-| **Capital total** | **1064.79 $** (+6.5 %) |
-| Disponible | 821.61 $ |
-| Engagé | 243.18 $ sur 8 positions |
-| Trades clôturés | 66 · gagnés 38 (58 %) |
-| Gains/pertes réalisés | +64.77 $ |
+| **Capital total** | **1067.52 $** (+6.8 %) |
+| Disponible | 843.07 $ |
+| Engagé | 224.45 $ sur 8 positions |
+| Trades clôturés | 67 · gagnés 39 (58 %) |
+| Gains/pertes réalisés | +67.50 $ |
 
 ## 📈 Rentabilité par catégorie
 
 | Catégorie | Clôturés | Gagnés | Misé | Gain/perte | ROI | En cours |
 |---|---|---|---|---|---|---|
-| 🛡️ Sûr | 27 | 25 (93 %) | 1329.90 $ | +180.39 $ | +13.6 % | 3 (153 $) |
-| ⚖️ Équilibré | 19 | 10 (53 %) | 515.99 $ | +18.80 $ | +3.6 % | 2 (60 $) |
+| 🛡️ Sûr | 28 | 26 (93 %) | 1380.66 $ | +183.12 $ | +13.3 % | 2 (102 $) |
+| ⚖️ Équilibré | 19 | 10 (53 %) | 515.99 $ | +18.80 $ | +3.6 % | 3 (92 $) |
 | 🎲 Outsider | 20 | 3 (15 %) | 260.72 $ | -134.42 $ | -51.6 % | 3 (30 $) |
 
 _🛡️ Sûr = on achète le favori (prix ≥ 0,70), mise max 5 % du capital · ⚖️ Équilibré = 0,35 à 0,70, mise max 3 % · 🎲 Outsider = prix < 0,35, rapporte gros mais gagne rarement, mise 0,5 à 1 % (et 20 % du capital au total)._
 
 ## 🧠 L'IA bat-elle le marché ?
 
-Prédictions résolues : **276** · Score Brier IA **0.2580** vs marché **0.1386** (plus bas = meilleur)
+Prédictions résolues : **279** · Score Brier IA **0.2575** vs marché **0.1387** (plus bas = meilleur)
 
 ❌ Le marché est plus précis que l'IA. Pas d'edge pour l'instant.
 
 ## 📂 Positions ouvertes
 
-### 🛡️ Sûr (3)
+### 🛡️ Sûr (2)
 
 | Marché | Fin | Pari | Prix | Mise | Gain si ✅ | IA (YES) | Marché (YES) |
 |---|---|---|---|---|---|---|---|
-| Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | 20/12 | NO | 0.95 | 50.76 $ | +2.73 $ | 2% | 6% |
 | Will Nicolás Maduro be the leader of Venezuela end of 2026? | 01/01 | YES | 0.96 | 50.27 $ | +2.26 $ | 99% | 95% |
 | US strike on Cuba by December 31? | 01/01 | NO | 0.90 | 51.52 $ | +5.72 $ | 4% | 11% |
 
-### ⚖️ Équilibré (2)
+### ⚖️ Équilibré (3)
 
 | Marché | Fin | Pari | Prix | Mise | Gain si ✅ | IA (YES) | Marché (YES) |
 |---|---|---|---|---|---|---|---|
 | Will Aleksandar Vučić be the next Prime Minister of Serbia? | 25/10 | YES | 0.67 | 30.11 $ | +14.70 $ | 78% | 66% |
+| Will Anthropic have the best AI model at the end of December 2026? | 01/01 | NO | 0.70 | 32.03 $ | +13.40 $ | 3% | 30% |
 | Will Avengers: Doomsday be the top grossing movie of 2026? | 08/01 | NO | 0.67 | 30.16 $ | +14.59 $ | 4% | 34% |
 
 ### 🎲 Outsider (3)
@@ -56,6 +56,7 @@ Prédictions résolues : **276** · Score Brier IA **0.2580** vs marché **0.138
 
 | | Marché | Cat. | Pari | Mise | Gain/perte |
 |---|---|---|---|---|---|
+| ✅ | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | 🛡️ | NO | 50.76 $ | +2.73 $ |
 | ✅ | Will Loki die in Avengers: Doomsday? | 🛡️ | YES | 53.31 $ | +20.73 $ |
 | ✅ | Will Crystal Palace FC win on 2026-12-20? | ⚖️ | NO | 30.91 $ | +13.56 $ |
 | ✅ | US x Iran effective ceasefire continues through December 15, 2026? | 🛡️ | YES | 52.60 $ | +15.27 $ |
@@ -70,4 +71,3 @@ Prédictions résolues : **276** · Score Brier IA **0.2580** vs marché **0.138
 | ❌ | US x Iran Effective Ceasefire by November 22? | ⚖️ | YES | 27.26 $ | -27.26 $ |
 | ✅ | Will FC Barcelona win on 2026-12-05? | 🛡️ | YES | 50.68 $ | +9.30 $ |
 | ✅ | Will Nottingham Forest FC win on 2026-12-02? | ⚖️ | NO | 29.26 $ | +25.43 $ |
-| ✅ | Iran full airspace closure by November 30, 2026? | 🛡️ | NO | 50.55 $ | +12.64 $ |

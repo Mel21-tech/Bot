@@ -1,7 +1,7 @@
 {
  "version": 2,
  "debut": "2026-10-18T07:20:33.263693+00:00",
- "capital": 821.6091856380202,
+ "capital": 843.0670676190529,
  "positions": [
   {
    "id": "2757891",
@@ -100,22 +100,6 @@
    "ouverture": "2026-12-17T02:28:30.933640+00:00"
   },
   {
-   "id": "6439064",
-   "event": "1285841",
-   "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
-   "regles": "This market will resolve according to how much \"Avengers: Doomsday\" will gross domestically on its 3-day opening weekend (December 18 - 20).\n\nThis market will resolve as soon as a final (i.e., not studio estimates) opening weekend figure is available, and no later than January 20, 2027, 11:59 PM ET. The primary resolution source is the opening weekend figure in the \"Weekend Box Office Performance\" table on the \"Box Office\" tab of this movie's The Numbers (https://www.the-numbers.com/) page. If The Numbers does not have a final figure by January 20, 2027, 11:59 PM ET, this market will resolve according to the \"Weekend\" figure for the movie's first weekend on the \"Domestic Weekend\" tab of this movie's Box Office Mojo (https://www.boxofficemojo.com/) release page.\n\nIf neither source has a final figure by January 20, 2027, 11:59 PM ET, this market will resolve according to the figure The Numbers reports at that time, or, if The Numbers reports none, the figure Box Office Mojo reports at that time. If neither source reports any figure by January 20, 2027, 11:59 PM ET, this market will resolve to the lowest bracket. If \"Avengers: Doomsday\" is not released by January 20, 2027, 11:59 PM ET, this market will resolve to the lowest bracket.\n\nIf the reported value falls exactly between two brackets, then this market will resolve to the higher range bracket.\n\nThis market will resolve according to the figure for the 3-day weekend (which typically includes Thursday's previews), regardless o",
-   "p_yes": 0.0615,
-   "fin": "2026-12-20T12:00:00+00:00",
-   "slug": "will-avengers-doomsday-opening-weekend-box-office-be-at-least-400m",
-   "cote": "NO",
-   "prix": 0.949,
-   "mise": 50.76,
-   "p_ia": 0.02,
-   "categorie": "Sûr",
-   "raison": "Même le record historique d'ouverture domestique est de 357 M$, $400 M$ reste très improbable",
-   "ouverture": "2026-12-17T21:15:42.588724+00:00"
-  },
-  {
    "id": "1107582",
    "event": "143669",
    "question": "US strike on Cuba by December 31?",
@@ -130,6 +114,22 @@
    "categorie": "Sûr",
    "raison": "Aucun rapport crédible d’une frappe américaine sur Cuba n’a été confirmé avant le 31 décembre, et aucune décision d’exécution n’a été annoncée.",
    "ouverture": "2026-12-18T22:50:17.968884+00:00"
+  },
+  {
+   "id": "2431413",
+   "event": "556382",
+   "question": "Will Anthropic have the best AI model at the end of December 2026?",
+   "regles": "This market will resolve according to the company which owns the model which has the highest arena rank based off the Chatbot Arena LLM Leaderboard (https://lmarena.ai/) when the table under the \"Leaderboard\" tab is checked on December 31, 2026, 12:00 PM ET.\n\nResults from the \"Rank\" section on the Leaderboard tab of https://lmarena.ai/leaderboard/text with the style control off will be used to resolve this market.\n\nModels will be ordered primarily by their leaderboard rank at the market’s check time. If two or more models are tied on rank, they will be ordered by their Arena score, including any underlying, unrounded, granular values reflected in the data below the leaderboard. If a tie remains, alphabetical order of company names as listed in this market group will be used as a final tiebreaker (e.g., if the two models are tied by exact arena score, “Google” would be ranked ahead of “xAI”). This market will resolve based on the company that occupies first place under this ranking system.\n\nThe resolution source for this market is the Chatbot Arena LLM Leaderboard found at https://lmarena.ai/. If this resolution source is unavailable at check time, this market will remain open until the leaderboard comes back online and resolve based on the first check after it becomes available. If it becomes permanently unavailable, this market will resolve based on another resolution source.",
+   "p_yes": 0.305,
+   "fin": "2027-01-01T04:59:00+00:00",
+   "slug": "will-anthropic-have-the-best-ai-model-at-the-end-of-december-2026",
+   "cote": "NO",
+   "prix": 0.705,
+   "mise": 32.03,
+   "p_ia": 0.03,
+   "categorie": "Équilibré",
+   "raison": "Le prochain modèle d'Anthropic (Claude 6) est reporté à 2027, et GPT‑6.3 Astra reste en tête du leaderboard en décembre 2026.",
+   "ouverture": "2026-12-22T01:28:12.257674+00:00"
   }
  ],
  "historique": [
@@ -1386,6 +1386,25 @@
    "resultat": 1.0,
    "pnl": 20.73,
    "cloture": "2026-12-21T02:09:02.018053+00:00"
+  },
+  {
+   "id": "6439064",
+   "event": "1285841",
+   "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
+   "regles": "This market will resolve according to how much \"Avengers: Doomsday\" will gross domestically on its 3-day opening weekend (December 18 - 20).\n\nThis market will resolve as soon as a final (i.e., not studio estimates) opening weekend figure is available, and no later than January 20, 2027, 11:59 PM ET. The primary resolution source is the opening weekend figure in the \"Weekend Box Office Performance\" table on the \"Box Office\" tab of this movie's The Numbers (https://www.the-numbers.com/) page. If The Numbers does not have a final figure by January 20, 2027, 11:59 PM ET, this market will resolve according to the \"Weekend\" figure for the movie's first weekend on the \"Domestic Weekend\" tab of this movie's Box Office Mojo (https://www.boxofficemojo.com/) release page.\n\nIf neither source has a final figure by January 20, 2027, 11:59 PM ET, this market will resolve according to the figure The Numbers reports at that time, or, if The Numbers reports none, the figure Box Office Mojo reports at that time. If neither source reports any figure by January 20, 2027, 11:59 PM ET, this market will resolve to the lowest bracket. If \"Avengers: Doomsday\" is not released by January 20, 2027, 11:59 PM ET, this market will resolve to the lowest bracket.\n\nIf the reported value falls exactly between two brackets, then this market will resolve to the higher range bracket.\n\nThis market will resolve according to the figure for the 3-day weekend (which typically includes Thursday's previews), regardless o",
+   "p_yes": 0.0615,
+   "fin": "2026-12-20T12:00:00+00:00",
+   "slug": "will-avengers-doomsday-opening-weekend-box-office-be-at-least-400m",
+   "cote": "NO",
+   "prix": 0.949,
+   "mise": 50.76,
+   "p_ia": 0.02,
+   "categorie": "Sûr",
+   "raison": "Même le record historique d'ouverture domestique est de 357 M$, $400 M$ reste très improbable",
+   "ouverture": "2026-12-17T21:15:42.588724+00:00",
+   "resultat": 0.0,
+   "pnl": 2.73,
+   "cloture": "2026-12-22T01:27:50.474746+00:00"
   }
  ],
  "predictions": [
@@ -4459,7 +4478,8 @@
    "p_yes": 0.0615,
    "fin": "2026-12-20T12:00:00+00:00",
    "date": "2026-12-17T21:15:42.588550+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "6439063",
@@ -4468,7 +4488,8 @@
    "p_yes": 0.388,
    "fin": "2026-12-20T12:00:00+00:00",
    "date": "2026-12-18T00:45:29.710232+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 1.0
   },
   {
    "id": "3860600",
@@ -4486,7 +4507,8 @@
    "p_yes": 0.2345,
    "fin": "2026-12-20T12:00:00+00:00",
    "date": "2026-12-18T06:38:06.048349+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "7733224",
@@ -4553,6 +4575,24 @@
    "date": "2026-12-19T22:13:04.622009+00:00",
    "recherche": true,
    "resultat": 0.0
+  },
+  {
+   "id": "7503886",
+   "question": "US x Iran effective ceasefire continues through December 22, 2026?",
+   "p_ia": 0.87,
+   "p_yes": 0.928,
+   "fin": "2026-12-23T04:59:00+00:00",
+   "date": "2026-12-22T01:27:57.796168+00:00",
+   "recherche": true
+  },
+  {
+   "id": "2431413",
+   "question": "Will Anthropic have the best AI model at the end of December 2026?",
+   "p_ia": 0.03,
+   "p_yes": 0.305,
+   "fin": "2027-01-01T04:59:00+00:00",
+   "date": "2026-12-22T01:28:12.257510+00:00",
+   "recherche": true
   }
  ]
 }
