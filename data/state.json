@@ -1,7 +1,7 @@
 {
  "version": 2,
  "debut": "2026-10-18T07:20:33.263693+00:00",
- "capital": 843.0670676190529,
+ "capital": 789.6870676190529,
  "positions": [
   {
    "id": "2757891",
@@ -130,6 +130,22 @@
    "categorie": "Équilibré",
    "raison": "Le prochain modèle d'Anthropic (Claude 6) est reporté à 2027, et GPT‑6.3 Astra reste en tête du leaderboard en décembre 2026.",
    "ouverture": "2026-12-22T01:28:12.257674+00:00"
+  },
+  {
+   "id": "7488575",
+   "event": "1486517",
+   "question": "US x Iran effective ceasefire continues through December 31, 2026?",
+   "regles": "This market will resolve to “No” if the United States takes a qualifying military action against Iran between market creation and the specified date, 11:59 PM Iran Standard Time. Otherwise this market will resolve to “Yes.”\n\nA qualifying military action refers to an air strike or a surface-to-surface missile strike, initiated by the United States, that directly impacts Iran. An air strike includes bombs, air-to-surface missiles, and air-launched drones. A surface-to-surface missile strike includes one-way attack drones and surface-to-surface missiles such as cruise or ballistic missiles.\n\nThe following actions do not constitute a qualifying military action:\nMunitions destroyed or intercepted before impact;\nSurface-to-air missile strikes;\nSmall-arms fire;\nGround incursions;\nCyber operations;\nNaval gunfire and artillery fire;\nHowitzers, artillery pieces, mortars, and rocket artillery (e.g. MLRS systems);\nMinor surface-to-surface strikes, including short range loitering munitions, FPV drones, and ATGM strikes;\nAny threat, authorization, or announcement of force that has not been executed.\n\nAny munition that is intercepted or destroyed before impact does not constitute a qualifying military action. Debris, fragments, or any wreckage from intercepted munitions that land on Iran do not constitute a military action regardless of any damage incurred.\n\n“Iran” refers to the terrestrial territory of Iran, including its internal waters. Iran’s maritime territory and airspace are not enco",
+   "p_yes": 0.75,
+   "fin": "2027-01-01T04:59:00+00:00",
+   "slug": "us-x-iran-effective-ceasefire-continues-through-december-31-20261130",
+   "cote": "YES",
+   "prix": 0.76,
+   "mise": 53.38,
+   "p_ia": 0.92,
+   "categorie": "Sûr",
+   "raison": "Avec peu de tensions immédiates et aucune provocation récente, les États‑Unis ont très peu de raisons de lancer une frappe qualifiée contre l'Iran avant la fin du mois.",
+   "ouverture": "2026-12-22T08:57:15.342316+00:00"
   }
  ],
  "historique": [
@@ -4592,6 +4608,15 @@
    "p_yes": 0.305,
    "fin": "2027-01-01T04:59:00+00:00",
    "date": "2026-12-22T01:28:12.257510+00:00",
+   "recherche": true
+  },
+  {
+   "id": "7488575",
+   "question": "US x Iran effective ceasefire continues through December 31, 2026?",
+   "p_ia": 0.92,
+   "p_yes": 0.75,
+   "fin": "2027-01-01T04:59:00+00:00",
+   "date": "2026-12-22T08:57:15.342011+00:00",
    "recherche": true
   }
  ]

@@ -1,13 +1,13 @@
 # 📊 Rapport du bot (argent FICTIF)
-_Version 2 · départ le 18/10/2026 · mis à jour le 22/12/2026 01:28 UTC_
+_Version 2 · départ le 18/10/2026 · mis à jour le 22/12/2026 08:57 UTC_
 
 ## 💰 Résumé
 
 | | |
 |---|---|
 | **Capital total** | **1067.52 $** (+6.8 %) |
-| Disponible | 843.07 $ |
-| Engagé | 224.45 $ sur 8 positions |
+| Disponible | 789.69 $ |
+| Engagé | 277.83 $ sur 9 positions |
 | Trades clôturés | 67 · gagnés 39 (58 %) |
 | Gains/pertes réalisés | +67.50 $ |
 
@@ -15,7 +15,7 @@ _Version 2 · départ le 18/10/2026 · mis à jour le 22/12/2026 01:28 UTC_
 
 | Catégorie | Clôturés | Gagnés | Misé | Gain/perte | ROI | En cours |
 |---|---|---|---|---|---|---|
-| 🛡️ Sûr | 28 | 26 (93 %) | 1380.66 $ | +183.12 $ | +13.3 % | 2 (102 $) |
+| 🛡️ Sûr | 28 | 26 (93 %) | 1380.66 $ | +183.12 $ | +13.3 % | 3 (155 $) |
 | ⚖️ Équilibré | 19 | 10 (53 %) | 515.99 $ | +18.80 $ | +3.6 % | 3 (92 $) |
 | 🎲 Outsider | 20 | 3 (15 %) | 260.72 $ | -134.42 $ | -51.6 % | 3 (30 $) |
 
@@ -29,12 +29,13 @@ Prédictions résolues : **279** · Score Brier IA **0.2575** vs marché **0.138
 
 ## 📂 Positions ouvertes
 
-### 🛡️ Sûr (2)
+### 🛡️ Sûr (3)
 
 | Marché | Fin | Pari | Prix | Mise | Gain si ✅ | IA (YES) | Marché (YES) |
 |---|---|---|---|---|---|---|---|
 | Will Nicolás Maduro be the leader of Venezuela end of 2026? | 01/01 | YES | 0.96 | 50.27 $ | +2.26 $ | 99% | 95% |
 | US strike on Cuba by December 31? | 01/01 | NO | 0.90 | 51.52 $ | +5.72 $ | 4% | 11% |
+| US x Iran effective ceasefire continues through December 31, 2026? | 01/01 | YES | 0.76 | 53.38 $ | +16.86 $ | 92% | 75% |
 
 ### ⚖️ Équilibré (3)
 
