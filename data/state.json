@@ -4627,6 +4627,15 @@
    "fin": "2026-12-26T04:59:00+00:00",
    "date": "2026-12-22T16:49:29.975628+00:00",
    "recherche": true
+  },
+  {
+   "id": "7519803",
+   "question": "Will the Houthis successfully target shipping by December 31, 2026?",
+   "p_ia": 0.97,
+   "p_yes": 0.585,
+   "fin": "2027-01-01T04:59:00+00:00",
+   "date": "2026-12-22T21:59:49.534096+00:00",
+   "recherche": true
   }
  ]
 }
