@@ -1,7 +1,7 @@
 {
  "version": 2,
  "debut": "2026-10-18T07:20:33.263693+00:00",
- "capital": 789.6870676190529,
+ "capital": 736.3070676190529,
  "positions": [
   {
    "id": "2757891",
@@ -146,6 +146,22 @@
    "categorie": "Sûr",
    "raison": "Avec peu de tensions immédiates et aucune provocation récente, les États‑Unis ont très peu de raisons de lancer une frappe qualifiée contre l'Iran avant la fin du mois.",
    "ouverture": "2026-12-22T08:57:15.342316+00:00"
+  },
+  {
+   "id": "1390948",
+   "event": "213550",
+   "question": "Will Tesla sell a Cybercab for 30k or less in 2026?",
+   "regles": "This market will resolve to “Yes” if Tesla sells at least one Cybercab vehicle to a qualifying retail customer for a base purchase price of $30,000 USD or less by December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to “No.”\n\n“Cybercab” refers to the specific autonomous vehicle unveiled by Tesla in October 2024 under the Cybercab name, or a clearly designated successor product marketed by Tesla as the same vehicle model.\n\nA qualifying retail customer must be a member of the general public purchasing the vehicle in a bona fide retail transaction under publicly available terms. Sales to employees, executives, family members, subsidiaries, internal entities, or for promotional, testing, or internal fleet purposes will not qualify.\n\nThe base purchase price refers to the vehicle’s listed retail price before taxes, registration fees, delivery fees, financing costs, or third-party incentives. Official Tesla discounts or manufacturer incentives count toward the base price.\n\nPreorders, deposits, announced pricing targets, prototype deliveries, or internal fleet deployments will not qualify unless a completed retail sale meeting the above criteria occurs.\n\nThe primary resolution source will be official information from Tesla, however a consensus of credible reporting may also be used.",
+   "p_yes": 0.8705,
+   "fin": "2027-01-01T04:59:00+00:00",
+   "slug": "will-tesla-sell-a-cybercab-for-30k-or-less-in-2026",
+   "cote": "YES",
+   "prix": 0.881,
+   "mise": 53.38,
+   "p_ia": 0.99,
+   "categorie": "Sûr",
+   "raison": "Tesla a vendu un Cybercab à un client privé le 23 décembre 2026 à 29 990 USD, répondant aux critères de prix et de client.",
+   "ouverture": "2026-12-23T22:59:15.578487+00:00"
   }
  ],
  "historique": [
@@ -4636,6 +4652,15 @@
    "p_yes": 0.585,
    "fin": "2027-01-01T04:59:00+00:00",
    "date": "2026-12-22T21:59:49.534096+00:00",
+   "recherche": true
+  },
+  {
+   "id": "1390948",
+   "question": "Will Tesla sell a Cybercab for 30k or less in 2026?",
+   "p_ia": 0.99,
+   "p_yes": 0.8705,
+   "fin": "2027-01-01T04:59:00+00:00",
+   "date": "2026-12-23T22:59:15.578311+00:00",
    "recherche": true
   }
  ]
