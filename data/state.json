@@ -4662,6 +4662,15 @@
    "fin": "2027-01-01T04:59:00+00:00",
    "date": "2026-12-23T22:59:15.578311+00:00",
    "recherche": true
+  },
+  {
+   "id": "2749439",
+   "question": "Cuba leader Miguel Diaz-Canel in US custody by December 31?",
+   "p_ia": 0.02,
+   "p_yes": 0.0465,
+   "fin": "2027-01-01T04:59:00+00:00",
+   "date": "2026-12-24T11:30:28.328707+00:00",
+   "recherche": true
   }
  ]
 }
