@@ -1,21 +1,21 @@
 # 📊 Rapport du bot (argent FICTIF)
-_Version 2 · départ le 18/10/2026 · mis à jour le 26/12/2026 21:52 UTC_
+_Version 2 · départ le 18/10/2026 · mis à jour le 27/12/2026 01:31 UTC_
 
 ## 💰 Résumé
 
 | | |
 |---|---|
-| **Capital total** | **1067.52 $** (+6.8 %) |
-| Disponible | 736.31 $ |
-| Engagé | 331.21 $ sur 10 positions |
-| Trades clôturés | 67 · gagnés 39 (58 %) |
-| Gains/pertes réalisés | +67.50 $ |
+| **Capital total** | **1074.73 $** (+7.5 %) |
+| Disponible | 796.90 $ |
+| Engagé | 277.83 $ sur 9 positions |
+| Trades clôturés | 68 · gagnés 40 (59 %) |
+| Gains/pertes réalisés | +74.71 $ |
 
 ## 📈 Rentabilité par catégorie
 
 | Catégorie | Clôturés | Gagnés | Misé | Gain/perte | ROI | En cours |
 |---|---|---|---|---|---|---|
-| 🛡️ Sûr | 28 | 26 (93 %) | 1380.66 $ | +183.12 $ | +13.3 % | 4 (209 $) |
+| 🛡️ Sûr | 29 | 27 (93 %) | 1434.04 $ | +190.33 $ | +13.3 % | 3 (155 $) |
 | ⚖️ Équilibré | 19 | 10 (53 %) | 515.99 $ | +18.80 $ | +3.6 % | 3 (92 $) |
 | 🎲 Outsider | 20 | 3 (15 %) | 260.72 $ | -134.42 $ | -51.6 % | 3 (30 $) |
 
@@ -29,14 +29,13 @@ Prédictions résolues : **282** · Score Brier IA **0.2581** vs marché **0.137
 
 ## 📂 Positions ouvertes
 
-### 🛡️ Sûr (4)
+### 🛡️ Sûr (3)
 
 | Marché | Fin | Pari | Prix | Mise | Gain si ✅ | IA (YES) | Marché (YES) |
 |---|---|---|---|---|---|---|---|
 | Will Nicolás Maduro be the leader of Venezuela end of 2026? | 01/01 | YES | 0.96 | 50.27 $ | +2.26 $ | 99% | 95% |
 | US strike on Cuba by December 31? | 01/01 | NO | 0.90 | 51.52 $ | +5.72 $ | 4% | 11% |
 | US x Iran effective ceasefire continues through December 31, 2026? | 01/01 | YES | 0.76 | 53.38 $ | +16.86 $ | 92% | 75% |
-| Will Tesla sell a Cybercab for 30k or less in 2026? | 01/01 | YES | 0.88 | 53.38 $ | +7.21 $ | 99% | 87% |
 
 ### ⚖️ Équilibré (3)
 
@@ -58,6 +57,7 @@ Prédictions résolues : **282** · Score Brier IA **0.2581** vs marché **0.137
 
 | | Marché | Cat. | Pari | Mise | Gain/perte |
 |---|---|---|---|---|---|
+| ✅ | Will Tesla sell a Cybercab for 30k or less in 2026? | 🛡️ | YES | 53.38 $ | +7.21 $ |
 | ✅ | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | 🛡️ | NO | 50.76 $ | +2.73 $ |
 | ✅ | Will Loki die in Avengers: Doomsday? | 🛡️ | YES | 53.31 $ | +20.73 $ |
 | ✅ | Will Crystal Palace FC win on 2026-12-20? | ⚖️ | NO | 30.91 $ | +13.56 $ |
@@ -72,4 +72,3 @@ Prédictions résolues : **282** · Score Brier IA **0.2581** vs marché **0.137
 | ✅ | Another Fed rate hike in 2026? | 🛡️ | YES | 50.07 $ | +9.89 $ |
 | ❌ | US x Iran Effective Ceasefire by November 22? | ⚖️ | YES | 27.26 $ | -27.26 $ |
 | ✅ | Will FC Barcelona win on 2026-12-05? | 🛡️ | YES | 50.68 $ | +9.30 $ |
-| ✅ | Will Nottingham Forest FC win on 2026-12-02? | ⚖️ | NO | 29.26 $ | +25.43 $ |
