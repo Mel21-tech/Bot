@@ -4730,6 +4730,15 @@
    "fin": "2027-01-01T04:59:00+00:00",
    "date": "2026-12-27T16:13:58.681812+00:00",
    "recherche": true
+  },
+  {
+   "id": "7745901",
+   "question": "US x Iran effective ceasefire continues through January 8, 2027?",
+   "p_ia": 0.85,
+   "p_yes": 0.745,
+   "fin": "2027-01-09T04:59:00+00:00",
+   "date": "2026-12-27T20:42:03.687892+00:00",
+   "recherche": true
   }
  ]
 }
