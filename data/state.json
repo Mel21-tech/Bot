@@ -4712,6 +4712,24 @@
    "fin": "2027-01-01T04:59:00+00:00",
    "date": "2026-12-27T01:31:52.316636+00:00",
    "recherche": true
+  },
+  {
+   "id": "1426259",
+   "question": "Will Export-control chip security become law this year?",
+   "p_ia": 0.8,
+   "p_yes": 0.0865,
+   "fin": "2027-01-01T04:59:00+00:00",
+   "date": "2026-12-27T16:13:18.248642+00:00",
+   "recherche": true
+  },
+  {
+   "id": "7506658",
+   "question": "Will Sheikh Hasina return to Bangladesh by December 31?",
+   "p_ia": 0.6,
+   "p_yes": 0.205,
+   "fin": "2027-01-01T04:59:00+00:00",
+   "date": "2026-12-27T16:13:58.681812+00:00",
+   "recherche": true
   }
  ]
 }
