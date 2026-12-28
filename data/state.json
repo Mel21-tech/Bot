@@ -100,22 +100,6 @@
    "ouverture": "2026-12-17T02:28:30.933640+00:00"
   },
   {
-   "id": "1107582",
-   "event": "143669",
-   "question": "US strike on Cuba by December 31?",
-   "regles": "This market will resolve to \"Yes\" if a US-initiated drone, missile, or air strike on the soil of Cuba is announced or credibly reported to have occurred by the listed date, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nFor the purposes of this market, a qualifying \"strike\" is defined as the use of aerial bombs, drones, or missiles (including FPV and ATGM strikes as well as cruise or ballistic missiles) launched by any United States operatives, including military forces, intelligence agencies, or other U.S. government operatives, that physically impact ground territory within the listed country.\n\nA strike on any area within the terrestrial territory (including rivers, lakes, ports, but excluding territorial sea) of the listed country counts.\n\nMissiles or drones that are intercepted and surface-to-air missile strikes will not be sufficient for a \"Yes\" resolution, regardless of whether they land territory or cause damage.\n\nActions such as artillery fire, small arms fire, ground incursions, naval shelling, or cyberattacks will not qualify.\n\nAny strike occurring during this market’s timeframe that is claimed by either Donald Trump or the U.S. government will qualify.\n\nThe primary resolution source will be a consensus of credible reporting.\n\nThis market will remain open until the end of the second day after the resolution time. If the date/time of a qualifying strike cannot be confirmed by a consensus of credible reporting by that time, it will resolve to \"No\" regardle",
-   "p_yes": 0.1095,
-   "fin": "2027-01-01T04:59:00+00:00",
-   "slug": "us-strike-on-cuba-by-december-31",
-   "cote": "NO",
-   "prix": 0.9,
-   "mise": 51.52,
-   "p_ia": 0.04,
-   "categorie": "Sûr",
-   "raison": "Aucun rapport crédible d’une frappe américaine sur Cuba n’a été confirmé avant le 31 décembre, et aucune décision d’exécution n’a été annoncée.",
-   "ouverture": "2026-12-18T22:50:17.968884+00:00"
-  },
-  {
    "id": "2431413",
    "event": "556382",
    "question": "Will Anthropic have the best AI model at the end of December 2026?",
@@ -1440,6 +1424,25 @@
    "resultat": 1.0,
    "pnl": 7.21,
    "cloture": "2026-12-27T01:31:35.628639+00:00"
+  },
+  {
+   "id": "1107582",
+   "event": "143669",
+   "question": "US strike on Cuba by December 31?",
+   "regles": "This market will resolve to \"Yes\" if a US-initiated drone, missile, or air strike on the soil of Cuba is announced or credibly reported to have occurred by the listed date, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nFor the purposes of this market, a qualifying \"strike\" is defined as the use of aerial bombs, drones, or missiles (including FPV and ATGM strikes as well as cruise or ballistic missiles) launched by any United States operatives, including military forces, intelligence agencies, or other U.S. government operatives, that physically impact ground territory within the listed country.\n\nA strike on any area within the terrestrial territory (including rivers, lakes, ports, but excluding territorial sea) of the listed country counts.\n\nMissiles or drones that are intercepted and surface-to-air missile strikes will not be sufficient for a \"Yes\" resolution, regardless of whether they land territory or cause damage.\n\nActions such as artillery fire, small arms fire, ground incursions, naval shelling, or cyberattacks will not qualify.\n\nAny strike occurring during this market’s timeframe that is claimed by either Donald Trump or the U.S. government will qualify.\n\nThe primary resolution source will be a consensus of credible reporting.\n\nThis market will remain open until the end of the second day after the resolution time. If the date/time of a qualifying strike cannot be confirmed by a consensus of credible reporting by that time, it will resolve to \"No\" regardle",
+   "p_yes": 0.1095,
+   "fin": "2027-01-01T04:59:00+00:00",
+   "slug": "us-strike-on-cuba-by-december-31",
+   "cote": "NO",
+   "prix": 0.9,
+   "mise": 51.52,
+   "p_ia": 0.04,
+   "categorie": "Sûr",
+   "raison": "Aucun rapport crédible d’une frappe américaine sur Cuba n’a été confirmé avant le 31 décembre, et aucune décision d’exécution n’a été annoncée.",
+   "ouverture": "2026-12-18T22:50:17.968884+00:00",
+   "resultat": 1.0,
+   "pnl": -51.52,
+   "cloture": "2026-12-28T19:04:41.851490+00:00"
   }
  ],
  "predictions": [
