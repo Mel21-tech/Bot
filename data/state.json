@@ -4739,6 +4739,24 @@
    "fin": "2027-01-09T04:59:00+00:00",
    "date": "2026-12-27T20:42:03.687892+00:00",
    "recherche": true
+  },
+  {
+   "id": "676992",
+   "question": "Will Frank Ocean release a new song in 2026?",
+   "p_ia": 0.15,
+   "p_yes": 0.18,
+   "fin": "2027-01-02T07:59:00+00:00",
+   "date": "2026-12-28T01:08:59.753809+00:00",
+   "recherche": true
+  },
+  {
+   "id": "8040899",
+   "question": "Will FC Barcelona win on 2027-01-02?",
+   "p_ia": 0.82,
+   "p_yes": 0.835,
+   "fin": "2027-01-02T20:00:00+00:00",
+   "date": "2026-12-28T01:09:18.944647+00:00",
+   "recherche": true
   }
  ]
 }
