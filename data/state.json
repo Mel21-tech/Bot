@@ -4826,6 +4826,24 @@
    "fin": "2027-01-16T04:59:00+00:00",
    "date": "2026-12-30T00:41:26.131242+00:00",
    "recherche": true
+  },
+  {
+   "id": "8102653",
+   "question": "US x Cuba effective ceasefire continues through December 30, 2026?",
+   "p_ia": 0.96,
+   "p_yes": 0.962,
+   "fin": "2026-12-31T04:59:00+00:00",
+   "date": "2026-12-30T07:56:02.205967+00:00",
+   "recherche": true
+  },
+  {
+   "id": "8070087",
+   "question": "Will Magnus Carlsen win the 2026 FIDE World Blitz Open Championship?",
+   "p_ia": 0.42,
+   "p_yes": 0.45,
+   "fin": "2026-12-31T04:59:00+00:00",
+   "date": "2026-12-30T07:56:53.029947+00:00",
+   "recherche": true
   }
  ]
 }
