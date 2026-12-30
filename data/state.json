@@ -4844,6 +4844,24 @@
    "fin": "2026-12-31T04:59:00+00:00",
    "date": "2026-12-30T07:56:53.029947+00:00",
    "recherche": true
+  },
+  {
+   "id": "7183273",
+   "question": "EU country blames Russia for new sabotage attack by December 31, 2026?",
+   "p_ia": 0.99,
+   "p_yes": 0.35,
+   "fin": "2027-01-01T04:59:00+00:00",
+   "date": "2026-12-30T16:09:55.968250+00:00",
+   "recherche": true
+  },
+  {
+   "id": "8113831",
+   "question": "Israel x Iran ceasefire continues through January 5, 2027?",
+   "p_ia": 0.78,
+   "p_yes": 0.855,
+   "fin": "2027-01-06T04:59:00+00:00",
+   "date": "2026-12-30T16:10:01.005431+00:00",
+   "recherche": true
   }
  ]
 }
