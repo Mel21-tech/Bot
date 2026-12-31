@@ -4019,7 +4019,8 @@
    "p_yes": 0.0575,
    "fin": "2026-12-31T00:00:00+00:00",
    "date": "2026-12-01T02:10:53.093773+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "7323752",
@@ -4194,7 +4195,8 @@
    "p_yes": 0.2755,
    "fin": "2026-12-31T00:00:00+00:00",
    "date": "2026-12-07T08:33:20.225853+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "1090496",
@@ -4271,7 +4273,8 @@
    "p_yes": 0.895,
    "fin": "2026-12-31T00:00:00+00:00",
    "date": "2026-12-09T21:06:24.554341+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "6723714",
@@ -4870,6 +4873,24 @@
    "p_yes": 0.935,
    "fin": "2027-01-01T04:59:00+00:00",
    "date": "2026-12-30T22:07:16.715375+00:00",
+   "recherche": true
+  },
+  {
+   "id": "7503885",
+   "question": "US x Iran effective ceasefire continues through January 15, 2027?",
+   "p_ia": 0.85,
+   "p_yes": 0.07,
+   "fin": "2027-01-16T04:59:00+00:00",
+   "date": "2026-12-31T02:45:18.248488+00:00",
+   "recherche": true
+  },
+  {
+   "id": "8123291",
+   "question": "US x Cuba effective ceasefire continues through January 5, 2027?",
+   "p_ia": 0.01,
+   "p_yes": 0.795,
+   "fin": "2027-01-06T04:59:00+00:00",
+   "date": "2026-12-31T02:45:25.148954+00:00",
    "recherche": true
   }
  ]
