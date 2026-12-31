@@ -4918,6 +4918,15 @@
    "fin": "2027-01-03T04:59:00+00:00",
    "date": "2026-12-31T11:00:02.159250+00:00",
    "recherche": true
+  },
+  {
+   "id": "8139999",
+   "question": "Israel x Iran ceasefire continues through January 1, 2027?",
+   "p_ia": 0.32,
+   "p_yes": 0.87,
+   "fin": "2027-01-02T04:59:00+00:00",
+   "date": "2026-12-31T18:48:04.644825+00:00",
+   "recherche": true
   }
  ]
 }
