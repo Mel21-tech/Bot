@@ -1,13 +1,13 @@
 # 📊 Rapport du bot (argent FICTIF)
-_Version 2 · départ le 18/10/2026 · mis à jour le 31/12/2026 02:45 UTC_
+_Version 2 · départ le 18/10/2026 · mis à jour le 31/12/2026 11:00 UTC_
 
 ## 💰 Résumé
 
 | | |
 |---|---|
 | **Capital total** | **1023.21 $** (+2.3 %) |
-| Disponible | 796.90 $ |
-| Engagé | 226.31 $ sur 8 positions |
+| Disponible | 786.67 $ |
+| Engagé | 236.54 $ sur 9 positions |
 | Trades clôturés | 69 · gagnés 40 (58 %) |
 | Gains/pertes réalisés | +23.19 $ |
 
@@ -17,13 +17,13 @@ _Version 2 · départ le 18/10/2026 · mis à jour le 31/12/2026 02:45 UTC_
 |---|---|---|---|---|---|---|
 | 🛡️ Sûr | 30 | 27 (90 %) | 1485.56 $ | +138.81 $ | +9.3 % | 2 (104 $) |
 | ⚖️ Équilibré | 19 | 10 (53 %) | 515.99 $ | +18.80 $ | +3.6 % | 3 (92 $) |
-| 🎲 Outsider | 20 | 3 (15 %) | 260.72 $ | -134.42 $ | -51.6 % | 3 (30 $) |
+| 🎲 Outsider | 20 | 3 (15 %) | 260.72 $ | -134.42 $ | -51.6 % | 4 (41 $) |
 
 _🛡️ Sûr = on achète le favori (prix ≥ 0,70), mise max 5 % du capital · ⚖️ Équilibré = 0,35 à 0,70, mise max 3 % · 🎲 Outsider = prix < 0,35, rapporte gros mais gagne rarement, mise 0,5 à 1 % (et 20 % du capital au total)._
 
 ## 🧠 L'IA bat-elle le marché ?
 
-Prédictions résolues : **288** · Score Brier IA **0.2573** vs marché **0.1396** (plus bas = meilleur)
+Prédictions résolues : **289** · Score Brier IA **0.2576** vs marché **0.1402** (plus bas = meilleur)
 
 ❌ Le marché est plus précis que l'IA. Pas d'edge pour l'instant.
 
@@ -44,13 +44,14 @@ Prédictions résolues : **288** · Score Brier IA **0.2573** vs marché **0.139
 | Will Anthropic have the best AI model at the end of December 2026? | 01/01 | NO | 0.70 | 32.03 $ | +13.40 $ | 3% | 30% |
 | Will Avengers: Doomsday be the top grossing movie of 2026? | 08/01 | NO | 0.67 | 30.16 $ | +14.59 $ | 4% | 34% |
 
-### 🎲 Outsider (3)
+### 🎲 Outsider (4)
 
 | Marché | Fin | Pari | Prix | Mise | Gain si ✅ | IA (YES) | Marché (YES) |
 |---|---|---|---|---|---|---|---|
 | Jensen Huang announced resignation or removal again by December 31, 20 | 01/01 | YES | 0.06 | 9.56 $ | +152.47 $ | 15% | 5% |
 | Will the U.S. invade Iran before 2027? | 01/01 | YES | 0.04 | 10.14 $ | +225.67 $ | 15% | 3% |
 | Will David Sacks leave the Trump administration before 2027? | 01/01 | YES | 0.06 | 10.66 $ | +164.09 $ | 22% | 5% |
+| Israel x Iran ceasefire continues through January 2, 2027? | 03/01 | NO | 0.18 | 10.23 $ | +45.07 $ | 65% | 82% |
 
 ## 🧾 15 derniers trades clôturés
 
