@@ -1,7 +1,7 @@
 {
  "version": 2,
  "debut": "2026-10-18T07:20:33.263693+00:00",
- "capital": 786.6673059845466,
+ "capital": 884.6286657302057,
  "positions": [
   {
    "id": "2757891",
@@ -68,22 +68,6 @@
    "ouverture": "2026-12-09T21:04:53.520780+00:00"
   },
   {
-   "id": "1105744",
-   "event": "143443",
-   "question": "Will Nicolás Maduro be the leader of Venezuela end of 2026?",
-   "regles": "This market will resolve to the individual who officially holds the position of the head of state of Venezuela on Dec 31, 2026 at 12 PM ET.\n\nFor the purposes of this market, \"officially holds\" refers to the individual that was formally appointed, confirmed (if confirmation is required), and sworn in as the head of state of Venezuela or otherwise confirmed by official government information as being the head of state of Venezuela. \n\nIf the Venezuelan government does not clearly state who is the head of state, the market will resolve to the individual who is listed as the Head of State by the UN (see: https://www.un.org/dgacm/en/content/protocol/hshgnfa).  \n\nIn the event that more than one official head of state is listed by the Venezuelan  government, this market will resolve to the individual who is listed as having primary status. If no distinction is made, the market will resolve to the individual who first assumed the position. \n\nIf no individual holds the position this market will resolve to “No Head of State”. \n\nThe following do NOT constitute \"officially holding\" the role: nominated, announced, or designated as the head of state of Venezuela but appointment not yet effective; appointed with an effective date after Dec 31, 2026; previously served as the head of state of Venezuela but term has expired, resigned, or been terminated before Dec 31, 2026; serving as the head of state of Venezuela in a consultant, contractor, or unofficial capacity; named as successor or heir ",
-   "p_yes": 0.9465,
-   "fin": "2027-01-01T04:59:00+00:00",
-   "slug": "will-nicols-maduro-be-the-leader-of-venezuela-end-of-2026",
-   "cote": "YES",
-   "prix": 0.957,
-   "mise": 50.27,
-   "p_ia": 0.99,
-   "categorie": "Sûr",
-   "raison": "Aucune source fiable indique un changement de président ; Maduro reste officiellement chef d'État jusqu'en 2026.",
-   "ouverture": "2026-12-10T09:42:39.280024+00:00"
-  },
-  {
    "id": "948639",
    "event": "73897",
    "question": "Will David Sacks leave the Trump administration before 2027?",
@@ -98,22 +82,6 @@
    "categorie": "Outsider",
    "raison": "Après avoir quitté son poste de czar en mars 2026, Sacks reste co‑président d'un conseil consultatif, et aucune annonce récente ne prévoit son départ complet avant la fin de l'année, rendant la probabilité d'une sortie supplémentaire avant le 31 / 12 / 2026 relativement faible.",
    "ouverture": "2026-12-17T02:28:30.933640+00:00"
-  },
-  {
-   "id": "2431413",
-   "event": "556382",
-   "question": "Will Anthropic have the best AI model at the end of December 2026?",
-   "regles": "This market will resolve according to the company which owns the model which has the highest arena rank based off the Chatbot Arena LLM Leaderboard (https://lmarena.ai/) when the table under the \"Leaderboard\" tab is checked on December 31, 2026, 12:00 PM ET.\n\nResults from the \"Rank\" section on the Leaderboard tab of https://lmarena.ai/leaderboard/text with the style control off will be used to resolve this market.\n\nModels will be ordered primarily by their leaderboard rank at the market’s check time. If two or more models are tied on rank, they will be ordered by their Arena score, including any underlying, unrounded, granular values reflected in the data below the leaderboard. If a tie remains, alphabetical order of company names as listed in this market group will be used as a final tiebreaker (e.g., if the two models are tied by exact arena score, “Google” would be ranked ahead of “xAI”). This market will resolve based on the company that occupies first place under this ranking system.\n\nThe resolution source for this market is the Chatbot Arena LLM Leaderboard found at https://lmarena.ai/. If this resolution source is unavailable at check time, this market will remain open until the leaderboard comes back online and resolve based on the first check after it becomes available. If it becomes permanently unavailable, this market will resolve based on another resolution source.",
-   "p_yes": 0.305,
-   "fin": "2027-01-01T04:59:00+00:00",
-   "slug": "will-anthropic-have-the-best-ai-model-at-the-end-of-december-2026",
-   "cote": "NO",
-   "prix": 0.705,
-   "mise": 32.03,
-   "p_ia": 0.03,
-   "categorie": "Équilibré",
-   "raison": "Le prochain modèle d'Anthropic (Claude 6) est reporté à 2027, et GPT‑6.3 Astra reste en tête du leaderboard en décembre 2026.",
-   "ouverture": "2026-12-22T01:28:12.257674+00:00"
   },
   {
    "id": "7488575",
@@ -1459,6 +1427,44 @@
    "resultat": 1.0,
    "pnl": -51.52,
    "cloture": "2026-12-28T19:04:41.851490+00:00"
+  },
+  {
+   "id": "1105744",
+   "event": "143443",
+   "question": "Will Nicolás Maduro be the leader of Venezuela end of 2026?",
+   "regles": "This market will resolve to the individual who officially holds the position of the head of state of Venezuela on Dec 31, 2026 at 12 PM ET.\n\nFor the purposes of this market, \"officially holds\" refers to the individual that was formally appointed, confirmed (if confirmation is required), and sworn in as the head of state of Venezuela or otherwise confirmed by official government information as being the head of state of Venezuela. \n\nIf the Venezuelan government does not clearly state who is the head of state, the market will resolve to the individual who is listed as the Head of State by the UN (see: https://www.un.org/dgacm/en/content/protocol/hshgnfa).  \n\nIn the event that more than one official head of state is listed by the Venezuelan  government, this market will resolve to the individual who is listed as having primary status. If no distinction is made, the market will resolve to the individual who first assumed the position. \n\nIf no individual holds the position this market will resolve to “No Head of State”. \n\nThe following do NOT constitute \"officially holding\" the role: nominated, announced, or designated as the head of state of Venezuela but appointment not yet effective; appointed with an effective date after Dec 31, 2026; previously served as the head of state of Venezuela but term has expired, resigned, or been terminated before Dec 31, 2026; serving as the head of state of Venezuela in a consultant, contractor, or unofficial capacity; named as successor or heir ",
+   "p_yes": 0.9465,
+   "fin": "2027-01-01T04:59:00+00:00",
+   "slug": "will-nicols-maduro-be-the-leader-of-venezuela-end-of-2026",
+   "cote": "YES",
+   "prix": 0.957,
+   "mise": 50.27,
+   "p_ia": 0.99,
+   "categorie": "Sûr",
+   "raison": "Aucune source fiable indique un changement de président ; Maduro reste officiellement chef d'État jusqu'en 2026.",
+   "ouverture": "2026-12-10T09:42:39.280024+00:00",
+   "resultat": 1.0,
+   "pnl": 2.26,
+   "cloture": "2027-01-01T00:40:13.768692+00:00"
+  },
+  {
+   "id": "2431413",
+   "event": "556382",
+   "question": "Will Anthropic have the best AI model at the end of December 2026?",
+   "regles": "This market will resolve according to the company which owns the model which has the highest arena rank based off the Chatbot Arena LLM Leaderboard (https://lmarena.ai/) when the table under the \"Leaderboard\" tab is checked on December 31, 2026, 12:00 PM ET.\n\nResults from the \"Rank\" section on the Leaderboard tab of https://lmarena.ai/leaderboard/text with the style control off will be used to resolve this market.\n\nModels will be ordered primarily by their leaderboard rank at the market’s check time. If two or more models are tied on rank, they will be ordered by their Arena score, including any underlying, unrounded, granular values reflected in the data below the leaderboard. If a tie remains, alphabetical order of company names as listed in this market group will be used as a final tiebreaker (e.g., if the two models are tied by exact arena score, “Google” would be ranked ahead of “xAI”). This market will resolve based on the company that occupies first place under this ranking system.\n\nThe resolution source for this market is the Chatbot Arena LLM Leaderboard found at https://lmarena.ai/. If this resolution source is unavailable at check time, this market will remain open until the leaderboard comes back online and resolve based on the first check after it becomes available. If it becomes permanently unavailable, this market will resolve based on another resolution source.",
+   "p_yes": 0.305,
+   "fin": "2027-01-01T04:59:00+00:00",
+   "slug": "will-anthropic-have-the-best-ai-model-at-the-end-of-december-2026",
+   "cote": "NO",
+   "prix": 0.705,
+   "mise": 32.03,
+   "p_ia": 0.03,
+   "categorie": "Équilibré",
+   "raison": "Le prochain modèle d'Anthropic (Claude 6) est reporté à 2027, et GPT‑6.3 Astra reste en tête du leaderboard en décembre 2026.",
+   "ouverture": "2026-12-22T01:28:12.257674+00:00",
+   "resultat": 0.0,
+   "pnl": 13.4,
+   "cloture": "2027-01-01T00:40:14.037110+00:00"
   }
  ],
  "predictions": [
@@ -4055,7 +4061,8 @@
    "p_yes": 0.785,
    "fin": "2026-12-31T20:29:00+00:00",
    "date": "2026-12-02T16:10:03.914939+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 1.0
   },
   {
    "id": "7287077",
@@ -4336,7 +4343,8 @@
    "p_yes": 0.9375,
    "fin": "2026-12-31T20:29:00+00:00",
    "date": "2026-12-11T03:32:57.348377+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 1.0
   },
   {
    "id": "2243897",
@@ -4595,7 +4603,8 @@
    "p_yes": 0.8565,
    "fin": "2026-12-31T17:00:00+00:00",
    "date": "2026-12-18T06:40:04.839549+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 1.0
   },
   {
    "id": "7745883",
@@ -4926,6 +4935,15 @@
    "p_yes": 0.87,
    "fin": "2027-01-02T04:59:00+00:00",
    "date": "2026-12-31T18:48:04.644825+00:00",
+   "recherche": true
+  },
+  {
+   "id": "8139994",
+   "question": "Israel x Iran ceasefire continues through January 3, 2027?",
+   "p_ia": 0.73,
+   "p_yes": 0.745,
+   "fin": "2027-01-04T04:59:00+00:00",
+   "date": "2027-01-01T00:40:23.158593+00:00",
    "recherche": true
   }
  ]
