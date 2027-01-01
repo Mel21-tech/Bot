@@ -1,7 +1,7 @@
 {
  "version": 2,
  "debut": "2026-10-18T07:20:33.263693+00:00",
- "capital": 884.6286657302057,
+ "capital": 837.1586657302057,
  "positions": [
   {
    "id": "2757891",
@@ -20,38 +20,6 @@
    "ouverture": "2026-10-21T22:01:14.075248+00:00"
   },
   {
-   "id": "7287077",
-   "event": "1448088",
-   "question": "Jensen Huang announced resignation or removal again by December 31, 2026?",
-   "regles": "On November 23, 2026, NVIDIA announced that its Board of Directors had reinstated Jensen Huang as President, Chief Executive Officer, and a member of the Board, effective immediately.\n\nThis market will resolve to “Yes” if Jensen Huang’s departure through resignation or removal as CEO of NVIDIA is officially announced between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to “No”.\n\nAnnouncements made before this market’s creation, including NVIDIA’s November 12, 2026 announcement of Jensen Huang’s resignation, will not qualify.\n\nThe departure will be considered to be announced when Jensen Huang, NVIDIA, or their authorized representatives publicly and definitively announce that Huang has resigned or been removed, or will resign or be removed, as CEO of NVIDIA. Such an announcement will qualify regardless of when the specified person formally leaves the position; resignation includes retiring or stepping down as CEO, including to take another role at NVIDIA, and removal includes dismissal or termination by NVIDIA’s Board of Directors.\n\nOnly announcements which are framed as announcing a departure through resignation or removal intended to be effective within 18 months of the date of the announcement will qualify (e.g., neither “I will leave office in 2 years,” nor “I will not be in office forever,” would qualify).\n\nAnnouncements of temporary leaves of absence, dated suspensions, indefinite suspensions, administrative leaves, or other te",
-   "p_yes": 0.049,
-   "fin": "2027-01-01T04:59:00+00:00",
-   "slug": "jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
-   "cote": "YES",
-   "prix": 0.059,
-   "mise": 9.56,
-   "p_ia": 0.15,
-   "categorie": "Outsider",
-   "raison": "les tensions politiques et de sécurité persistent, mais la récente réaffirmation du conseil et la visibilité publique de Huang rendent une nouvelle démission ou révocation d'ici fin décembre peu probable",
-   "ouverture": "2026-12-02T16:10:34.535434+00:00"
-  },
-  {
-   "id": "665374",
-   "event": "73130",
-   "question": "Will the U.S. invade Iran before 2027?",
-   "regles": "This market will resolve to \"Yes\" if the United States commences a military offensive intended to establish control over any portion of Iran by December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nFor the purposes of this market, land de facto controlled by Iran or the United States as of November 4, 2025 12:00 PM ET, will be considered the sovereign territory of that country.\n\nThe resolution source for this market will be a consensus of credible sources.",
-   "p_yes": 0.0325,
-   "fin": "2027-01-01T04:59:00+00:00",
-   "slug": "will-the-us-invade-iran-before-2027",
-   "cote": "YES",
-   "prix": 0.043,
-   "mise": 10.14,
-   "p_ia": 0.15,
-   "categorie": "Outsider",
-   "raison": "Des préparatifs de combats terrestres ont été signalés en mars 2026, mais aucune approbation définitive du président n’est confirmée et les précédents montrent surtout des frappes aériennes limitées, rendant une invasion complète peu probable.",
-   "ouverture": "2026-12-03T18:12:52.463566+00:00"
-  },
-  {
    "id": "678416",
    "event": "79831",
    "question": "Will Avengers: Doomsday be the top grossing movie of 2026?",
@@ -66,22 +34,6 @@
    "categorie": "Équilibré",
    "raison": "Avengers : Doomsday n’a que deux semaines avant la fin de l'année pour dépasser les ~964 M$ déjà accumulés par Spider‑Man : Brand New Day, ce qui est très improbable.",
    "ouverture": "2026-12-09T21:04:53.520780+00:00"
-  },
-  {
-   "id": "948639",
-   "event": "73897",
-   "question": "Will David Sacks leave the Trump administration before 2027?",
-   "regles": "This market will resolve to “Yes” if it is announced that that the listed individual will leave the Trump Administration, or otherwise ceases to be a member of administration by December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to “No”.\n\nAn announcement of the listed individual's resignation/removal before this market's end date will immediately resolve this market to \"Yes\", regardless of when the announced resignation/removal goes into effect.\n\nThe Trump administration includes individuals formally appointed by Donald Trump to roles within the U.S. federal government, such as Cabinet members, Executive Office staff, senior policy advisors, ambassadors, or White House staff whose appointments are publicly announced by official government channels.\n\nThe primary resolution source will be official information from the Trump administration, however a consensus of credible reopening may also be used.",
-   "p_yes": 0.0505,
-   "fin": "2027-01-01T04:59:00+00:00",
-   "slug": "will-david-sacks-leave-the-trump-administration-before-2027",
-   "cote": "YES",
-   "prix": 0.061,
-   "mise": 10.66,
-   "p_ia": 0.22,
-   "categorie": "Outsider",
-   "raison": "Après avoir quitté son poste de czar en mars 2026, Sacks reste co‑président d'un conseil consultatif, et aucune annonce récente ne prévoit son départ complet avant la fin de l'année, rendant la probabilité d'une sortie supplémentaire avant le 31 / 12 / 2026 relativement faible.",
-   "ouverture": "2026-12-17T02:28:30.933640+00:00"
   },
   {
    "id": "7488575",
@@ -114,6 +66,22 @@
    "categorie": "Outsider",
    "raison": "Le risque d'une attaque directe reste modéré malgré la tension, mais la courte période jusqu'au 2 janvier et les précédents indicateurs de marché suggèrent qu'une escalade immédiate est moins probable.",
    "ouverture": "2026-12-31T11:00:02.159472+00:00"
+  },
+  {
+   "id": "8165524",
+   "event": "1648333",
+   "question": "US x Iran effective ceasefire continues through January 2, 2027?",
+   "regles": "This market will resolve to “No” if the United States takes a qualifying military action against Iran between January 1, 2027, 12:00 AM Iran Standard Time, and the specified date, 11:59 PM Iran Standard Time. Otherwise this market will resolve to “Yes.”\n\nA qualifying military action refers to an air strike, a qualifying drone strike or a surface-to-surface missile strike, conducted by the United States, that directly impacts Iran. Strikes carried out by U.S. forces as part of a joint operation with another country will qualify. An air strike includes bombs and air-to-surface missiles. A surface-to-surface missile strike includes surface-to-surface missiles such as cruise or ballistic missiles. Drone strikes will qualify only if carried out by an armed medium- or large-size unmanned aerial vehicle firing missiles or dropping bombs (e.g. MQ-9 Reaper, Bayraktar TB2, Wing Loong), a long-range one-way attack drone (e.g. Shahed/Geran), or a long-range loitering munition (e.g. Harop). Strikes by first-person-view (FPV) drones, quadcopters, and short-range loitering munitions (e.g. Switchblade, Lancet) will not qualify, whether the drone detonates or releases a munition. A strike reported only as a “strike”, “air strike” or “drone strike”, without the drone type being specified, will be presumed to involve a qualifying drone unless the resolution sources indicate it was of a non-qualifying type.\n\nThe following actions do not constitute a qualifying military action:\nMunitions destroye",
+   "p_yes": 0.825,
+   "fin": "2027-01-03T04:59:00+00:00",
+   "slug": "us-x-iran-effective-ceasefire-continues-through-january-2-2027-20261231",
+   "cote": "YES",
+   "prix": 0.835,
+   "mise": 47.47,
+   "p_ia": 0.97,
+   "categorie": "Sûr",
+   "raison": "Aucune source fiable n’indique une frappe américaine qualifiée contre l’Iran entre le 1er et le 2 janvier 2027, donc le marché devrait se résoudre en « Oui ».",
+   "ouverture": "2027-01-01T08:24:07.817140+00:00"
   }
  ],
  "historique": [
@@ -1465,6 +1433,63 @@
    "resultat": 0.0,
    "pnl": 13.4,
    "cloture": "2027-01-01T00:40:14.037110+00:00"
+  },
+  {
+   "id": "7287077",
+   "event": "1448088",
+   "question": "Jensen Huang announced resignation or removal again by December 31, 2026?",
+   "regles": "On November 23, 2026, NVIDIA announced that its Board of Directors had reinstated Jensen Huang as President, Chief Executive Officer, and a member of the Board, effective immediately.\n\nThis market will resolve to “Yes” if Jensen Huang’s departure through resignation or removal as CEO of NVIDIA is officially announced between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to “No”.\n\nAnnouncements made before this market’s creation, including NVIDIA’s November 12, 2026 announcement of Jensen Huang’s resignation, will not qualify.\n\nThe departure will be considered to be announced when Jensen Huang, NVIDIA, or their authorized representatives publicly and definitively announce that Huang has resigned or been removed, or will resign or be removed, as CEO of NVIDIA. Such an announcement will qualify regardless of when the specified person formally leaves the position; resignation includes retiring or stepping down as CEO, including to take another role at NVIDIA, and removal includes dismissal or termination by NVIDIA’s Board of Directors.\n\nOnly announcements which are framed as announcing a departure through resignation or removal intended to be effective within 18 months of the date of the announcement will qualify (e.g., neither “I will leave office in 2 years,” nor “I will not be in office forever,” would qualify).\n\nAnnouncements of temporary leaves of absence, dated suspensions, indefinite suspensions, administrative leaves, or other te",
+   "p_yes": 0.049,
+   "fin": "2027-01-01T04:59:00+00:00",
+   "slug": "jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
+   "cote": "YES",
+   "prix": 0.059,
+   "mise": 9.56,
+   "p_ia": 0.15,
+   "categorie": "Outsider",
+   "raison": "les tensions politiques et de sécurité persistent, mais la récente réaffirmation du conseil et la visibilité publique de Huang rendent une nouvelle démission ou révocation d'ici fin décembre peu probable",
+   "ouverture": "2026-12-02T16:10:34.535434+00:00",
+   "resultat": 0.0,
+   "pnl": -9.56,
+   "cloture": "2027-01-01T08:23:47.602094+00:00"
+  },
+  {
+   "id": "665374",
+   "event": "73130",
+   "question": "Will the U.S. invade Iran before 2027?",
+   "regles": "This market will resolve to \"Yes\" if the United States commences a military offensive intended to establish control over any portion of Iran by December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nFor the purposes of this market, land de facto controlled by Iran or the United States as of November 4, 2025 12:00 PM ET, will be considered the sovereign territory of that country.\n\nThe resolution source for this market will be a consensus of credible sources.",
+   "p_yes": 0.0325,
+   "fin": "2027-01-01T04:59:00+00:00",
+   "slug": "will-the-us-invade-iran-before-2027",
+   "cote": "YES",
+   "prix": 0.043,
+   "mise": 10.14,
+   "p_ia": 0.15,
+   "categorie": "Outsider",
+   "raison": "Des préparatifs de combats terrestres ont été signalés en mars 2026, mais aucune approbation définitive du président n’est confirmée et les précédents montrent surtout des frappes aériennes limitées, rendant une invasion complète peu probable.",
+   "ouverture": "2026-12-03T18:12:52.463566+00:00",
+   "resultat": 0.0,
+   "pnl": -10.14,
+   "cloture": "2027-01-01T08:23:47.632185+00:00"
+  },
+  {
+   "id": "948639",
+   "event": "73897",
+   "question": "Will David Sacks leave the Trump administration before 2027?",
+   "regles": "This market will resolve to “Yes” if it is announced that that the listed individual will leave the Trump Administration, or otherwise ceases to be a member of administration by December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to “No”.\n\nAn announcement of the listed individual's resignation/removal before this market's end date will immediately resolve this market to \"Yes\", regardless of when the announced resignation/removal goes into effect.\n\nThe Trump administration includes individuals formally appointed by Donald Trump to roles within the U.S. federal government, such as Cabinet members, Executive Office staff, senior policy advisors, ambassadors, or White House staff whose appointments are publicly announced by official government channels.\n\nThe primary resolution source will be official information from the Trump administration, however a consensus of credible reopening may also be used.",
+   "p_yes": 0.0505,
+   "fin": "2027-01-01T04:59:00+00:00",
+   "slug": "will-david-sacks-leave-the-trump-administration-before-2027",
+   "cote": "YES",
+   "prix": 0.061,
+   "mise": 10.66,
+   "p_ia": 0.22,
+   "categorie": "Outsider",
+   "raison": "Après avoir quitté son poste de czar en mars 2026, Sacks reste co‑président d'un conseil consultatif, et aucune annonce récente ne prévoit son départ complet avant la fin de l'année, rendant la probabilité d'une sortie supplémentaire avant le 31 / 12 / 2026 relativement faible.",
+   "ouverture": "2026-12-17T02:28:30.933640+00:00",
+   "resultat": 0.0,
+   "pnl": -10.66,
+   "cloture": "2027-01-01T08:23:47.843994+00:00"
   }
  ],
  "predictions": [
@@ -4071,7 +4096,8 @@
    "p_yes": 0.049,
    "fin": "2027-01-01T04:59:00+00:00",
    "date": "2026-12-02T16:10:34.535252+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "6975336",
@@ -4080,7 +4106,8 @@
    "p_yes": 0.25,
    "fin": "2027-01-01T04:59:00+00:00",
    "date": "2026-12-02T16:10:49.719140+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "7492178",
@@ -4098,7 +4125,8 @@
    "p_yes": 0.077,
    "fin": "2027-01-01T04:59:00+00:00",
    "date": "2026-12-02T16:11:24.191588+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "1535973",
@@ -4107,7 +4135,8 @@
    "p_yes": 0.045,
    "fin": "2027-01-01T04:59:00+00:00",
    "date": "2026-12-02T16:12:01.901372+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "665374",
@@ -4116,7 +4145,8 @@
    "p_yes": 0.0325,
    "fin": "2027-01-01T04:59:00+00:00",
    "date": "2026-12-03T18:12:52.463346+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "7503285",
@@ -4144,7 +4174,8 @@
    "p_yes": 0.0765,
    "fin": "2027-01-01T04:59:00+00:00",
    "date": "2026-12-04T09:42:40.561244+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "1105742",
@@ -4153,7 +4184,8 @@
    "p_yes": 0.065,
    "fin": "2027-01-01T04:59:00+00:00",
    "date": "2026-12-04T09:43:06.052210+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "1796706",
@@ -4162,7 +4194,8 @@
    "p_yes": 0.145,
    "fin": "2027-01-01T04:59:00+00:00",
    "date": "2026-12-04T09:44:05.123416+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "4713962",
@@ -4200,7 +4233,8 @@
    "p_yes": 0.032,
    "fin": "2027-01-01T05:00:00+00:00",
    "date": "2026-12-06T17:54:52.265726+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "4418550",
@@ -4306,7 +4340,8 @@
    "p_yes": 0.13,
    "fin": "2027-01-01T04:59:00+00:00",
    "date": "2026-12-10T09:42:30.655379+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "1105744",
@@ -4315,7 +4350,8 @@
    "p_yes": 0.9465,
    "fin": "2027-01-01T04:59:00+00:00",
    "date": "2026-12-10T09:42:39.279844+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 1.0
   },
   {
    "id": "3344896",
@@ -4324,7 +4360,8 @@
    "p_yes": 0.968,
    "fin": "2027-01-01T04:59:00+00:00",
    "date": "2026-12-10T09:43:18.092938+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 1.0
   },
   {
    "id": "7581389",
@@ -4353,7 +4390,8 @@
    "p_yes": 0.964,
    "fin": "2027-01-01T04:59:00+00:00",
    "date": "2026-12-11T20:56:49.884448+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 1.0
   },
   {
    "id": "6684998",
@@ -4470,7 +4508,8 @@
    "p_yes": 0.045,
    "fin": "2027-01-01T04:59:00+00:00",
    "date": "2026-12-16T01:15:57.902316+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "5727014",
@@ -4489,7 +4528,8 @@
    "p_yes": 0.285,
    "fin": "2027-01-01T04:59:00+00:00",
    "date": "2026-12-16T12:31:55.019641+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 1.0
   },
   {
    "id": "2431414",
@@ -4498,7 +4538,8 @@
    "p_yes": 0.634,
    "fin": "2027-01-01T04:59:00+00:00",
    "date": "2026-12-16T21:46:09.324620+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 1.0
   },
   {
    "id": "2431412",
@@ -4507,7 +4548,8 @@
    "p_yes": 0.155,
    "fin": "2027-01-01T04:59:00+00:00",
    "date": "2026-12-17T02:28:22.261804+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "948639",
@@ -4516,7 +4558,8 @@
    "p_yes": 0.0505,
    "fin": "2027-01-01T04:59:00+00:00",
    "date": "2026-12-17T02:28:30.933450+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "2772252",
@@ -4594,7 +4637,8 @@
    "p_yes": 0.0705,
    "fin": "2027-01-01T04:59:00+00:00",
    "date": "2026-12-18T06:38:59.058245+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "7107374",
@@ -4623,7 +4667,8 @@
    "p_yes": 0.1095,
    "fin": "2027-01-01T04:59:00+00:00",
    "date": "2026-12-18T22:50:17.968711+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 1.0
   },
   {
    "id": "1553591",
@@ -4632,7 +4677,8 @@
    "p_yes": 0.03,
    "fin": "2027-01-01T04:59:00+00:00",
    "date": "2026-12-19T18:29:49.781765+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "7771189",
@@ -4661,7 +4707,8 @@
    "p_yes": 0.305,
    "fin": "2027-01-01T04:59:00+00:00",
    "date": "2026-12-22T01:28:12.257510+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "7488575",
@@ -4689,7 +4736,8 @@
    "p_yes": 0.585,
    "fin": "2027-01-01T04:59:00+00:00",
    "date": "2026-12-22T21:59:49.534096+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 1.0
   },
   {
    "id": "1390948",
@@ -4698,7 +4746,8 @@
    "p_yes": 0.8705,
    "fin": "2027-01-01T04:59:00+00:00",
    "date": "2026-12-23T22:59:15.578311+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 1.0
   },
   {
    "id": "2749439",
@@ -4707,7 +4756,8 @@
    "p_yes": 0.0465,
    "fin": "2027-01-01T04:59:00+00:00",
    "date": "2026-12-24T11:30:28.328707+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "7687065",
@@ -4763,7 +4813,8 @@
    "p_yes": 0.205,
    "fin": "2027-01-01T04:59:00+00:00",
    "date": "2026-12-27T16:13:58.681812+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "7745901",
@@ -4799,7 +4850,8 @@
    "p_yes": 0.0915,
    "fin": "2026-12-30T04:59:00+00:00",
    "date": "2026-12-29T02:25:42.193239+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "7504242",
@@ -4808,7 +4860,8 @@
    "p_yes": 0.175,
    "fin": "2027-01-01T04:59:00+00:00",
    "date": "2026-12-29T02:26:05.825348+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 1.0
   },
   {
    "id": "8102652",
@@ -4835,7 +4888,8 @@
    "p_yes": 0.03,
    "fin": "2027-01-01T04:59:00+00:00",
    "date": "2026-12-29T18:52:06.993466+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "3215012",
@@ -4881,7 +4935,8 @@
    "p_yes": 0.35,
    "fin": "2027-01-01T04:59:00+00:00",
    "date": "2026-12-30T16:09:55.968250+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "8113831",
@@ -4944,6 +4999,15 @@
    "p_yes": 0.745,
    "fin": "2027-01-04T04:59:00+00:00",
    "date": "2027-01-01T00:40:23.158593+00:00",
+   "recherche": true
+  },
+  {
+   "id": "8165524",
+   "question": "US x Iran effective ceasefire continues through January 2, 2027?",
+   "p_ia": 0.97,
+   "p_yes": 0.825,
+   "fin": "2027-01-03T04:59:00+00:00",
+   "date": "2027-01-01T08:24:07.816836+00:00",
    "recherche": true
   }
  ]
