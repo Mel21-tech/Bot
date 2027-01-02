@@ -4862,7 +4862,8 @@
    "p_yes": 0.18,
    "fin": "2027-01-02T07:59:00+00:00",
    "date": "2026-12-28T01:08:59.753809+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 0.0
   },
   {
    "id": "8040899",
@@ -4900,7 +4901,8 @@
    "p_yes": 0.9605,
    "fin": "2026-12-30T04:59:00+00:00",
    "date": "2026-12-29T11:02:36.975991+00:00",
-   "recherche": true
+   "recherche": true,
+   "resultat": 1.0
   },
   {
    "id": "3215013",
@@ -5137,6 +5139,15 @@
    "p_yes": 0.59,
    "fin": "2027-02-01T04:59:00+00:00",
    "date": "2027-01-02T06:26:06.317563+00:00",
+   "recherche": true
+  },
+  {
+   "id": "7519998",
+   "question": "Will Farsi, Hengam, Hormuz or Kharg Island no longer be under Iranian control by January 31, 2027?",
+   "p_ia": 0.07,
+   "p_yes": 0.0705,
+   "fin": "2027-02-01T04:59:00+00:00",
+   "date": "2027-01-02T14:30:56.180281+00:00",
    "recherche": true
   }
  ]
